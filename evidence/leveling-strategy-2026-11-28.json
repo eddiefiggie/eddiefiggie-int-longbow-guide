@@ -31,7 +31,8 @@
     "focused": "26 passed; stronger explicit endgame-block preservation assertion rerun successfully",
     "builders": "Four existing builders and new leveling renderer passed",
     "entry": "Local HTTP guide and linked preparation sheet returned200 and expected content; old port3000 server closed connections, fresh loopback3001 succeeded",
-    "visual": "Cloud browser failed before opening guide: Browser Use could not read requirements; desktop/mobile/print visual checks unavailable in this pass",
-    "full_suite": "In progress; actual result and exact-head CI to be recorded in PR"
+    "visual": "Initial interactive browser and recovery failed before navigation. Subsequent supported headless system Chromium passed Guide-to-preparation-sheet click flow at1440 and390 widths, no page-wide overflow. Mobile screenshot inspected; one-page A4 preparation PDF generated. No full-guide print re-review.",
+    "full_suite": "648 tests across all72 discovered modules passed in four local shards (164/162/169/153). Source-link additions occurred during the run; final exact-head hosted CI is recorded separately in PR52.",
+    "portability": "New preservation test changed from local git-history reads to a digest-pinned approved-base fixture for shallow CI; all four focused checks passed at d8183fbb7af146ad75be720cac7204b356c08814. Git push lacked credentials; connected GitHub tree/commit/ref flow succeeded with an identical tree and expected-head guard."
   }
 }
