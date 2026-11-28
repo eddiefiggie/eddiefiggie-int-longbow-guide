@@ -1,0 +1,1718 @@
+{
+  "classification": "User-authorized parent transfer and supported read-only Library tracker content; not original solver output",
+  "catalog_source": "Read-only saved tracker text, version 4, observed 2026-11-28; component catalog only, personal progress omitted; source claims not mechanics certification",
+  "dataset_prefix": "52a3974e",
+  "reported_optimal_stages": 54,
+  "items": [
+    {
+      "id": "Legendary Abyssal Compass",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Abyssal_Compass",
+      "slot": "Trinket",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Colorless",
+          "fill": "Diamond of Spot +22",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Spot_%2B22",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Green",
+          "fill": "Sapphire of False Life +60",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_False_Life_%2B60",
+          "acquisition": "Terror of Demogorgon [Randall Lyric (Gravenhollow)](<https://ddowiki.com/page/Randall_Lyric_(Gravenhollow)>)6,000 Mysterious Remnants or 48 Astral Shards"
+        },
+        {
+          "color": "Sun",
+          "fill": "Solar Gem of Imbuement (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Solar_Gem_of_Imbuement_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Magic of Myth Drannor (Legendary)](<https://ddowiki.com/page/Magic_of_Myth_Drannor_(Legendary)>)Elite and True Elite+ 5 alternate source s"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Construct Legendary Abyssal Compass",
+          "slot": "Trinket",
+          "acquisition": "Terror of Demogorgon [Strange Catalyst Forge](https://ddowiki.com/page/Catalyst_Crafting)Planar Compass + its catalyst + 5 gems",
+          "wiki_url": "https://ddowiki.com/page/Catalyst_Crafting"
+        }
+      ],
+      "acquisition": "Terror of Demogorgon [Strange Catalyst Forge](https://ddowiki.com/page/Catalyst_Crafting)Convert Planar Compass with its Catalyst and 5 Legendary Abyssal Gems",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary Coldlight Runners",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Coldlight_Runners",
+      "slot": "Boots",
+      "base_ml": 34,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Colorless",
+          "fill": "Essence of the Epic Litany of the Dead",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Essence_of_the_Epic_Litany_of_the_Dead",
+          "acquisition": "Hall of Heroes [Soulforge](https://ddowiki.com/page/Soulforge)Hall of Heroes ; (50) Thread of Fate ; (1) Empty Soul Vessel ; (1) Epic Litany of the Dead"
+        },
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Ranged Power (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Ranged_Power_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Times Long Past](https://ddowiki.com/page/Times_Long_Past)end chest+ 4 alternate source s"
+        },
+        {
+          "color": "Green",
+          "fill": "Ravil's Book of Legendary Recipes",
+          "ml": 32,
+          "wiki_url": "https://ddowiki.com/page/Item:Ravil%27s_Book_of_Legendary_Recipes",
+          "acquisition": "Vecna Unleashed [Vecna Unleashed](https://ddowiki.com/page/Vecna_Unleashed)Any quest end chest"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Dolorous Quality Accuracy (legendary)",
+          "slot": "Dolorous",
+          "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)50 each common Legendary Bleak material",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        },
+        {
+          "name": "Melancholic Doubleshot (legendary)",
+          "slot": "Melancholic",
+          "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)25 each common Legendary Bleak material",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        }
+      ],
+      "acquisition": "The Chill of Ravenloft [A Light in the Attic](https://ddowiki.com/page/A_Light_in_the_Attic)End chest",
+      "filled_ml": 34
+    },
+    {
+      "id": "Legendary Demogorgon's Sinew",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Demogorgon%27s_Sinew",
+      "slot": "Main Hand",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Orange",
+          "fill": "Ruby of Acid (10d6)",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Ruby_of_Acid_(10d6)",
+          "acquisition": "Terror of Demogorgon [Randall Lyric (Gravenhollow)](<https://ddowiki.com/page/Randall_Lyric_(Gravenhollow)>)6,000 Mysterious Remnants or 48 Astral Shards"
+        },
+        {
+          "color": "Purple",
+          "fill": "Ruby of Shock (10d6)",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Ruby_of_Shock_(10d6)",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "Terror of Demogorgon [Back to the Abyss](https://ddowiki.com/page/Back_to_the_Abyss)End chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary Downcast Vest",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Downcast_Vest",
+      "slot": "Armor",
+      "base_ml": 34,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Colorless",
+          "fill": "Diamond of Constitution +15",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Constitution_%2B15",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Green",
+          "fill": "Legendary Sapphire of Riposte",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Legendary_Sapphire_of_Riposte",
+          "acquisition": "The Temple of Elemental Evil [ToEE: Depths of the Temple](https://ddowiki.com/page/ToEE:_Depths_of_the_Temple)Any rare encounter chest+ 2 alternate source s"
+        },
+        {
+          "color": "Sun",
+          "fill": "Solar Gem of Damage (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Solar_Gem_of_Damage_(Legendary)",
+          "acquisition": "The Chill of Ravenloft [The Wish](https://ddowiki.com/page/The_Wish)end chest (rare)+ 2 alternate source s"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Dolorous Silencer (legendary)",
+          "slot": "Dolorous",
+          "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)50 each common Legendary Bleak material + 50 Legendary Bleak Transformers",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        },
+        {
+          "name": "Melancholic Plating (legendary)",
+          "slot": "Melancholic",
+          "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)25 each common Legendary Bleak material + 100 Legendary Bleak Wires",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        },
+        {
+          "name": "Miserable: Legendary Armor Piercing",
+          "slot": "Miserable",
+          "acquisition": "The Chill of Ravenloft [Wicked Viktranium device, Relentless / Wax Museum](https://ddowiki.com/page/Viktranium_Experiment_crafting)25 each of four common Legendary Bleak materials + 50 Legendary Bleak Transformers; station in Relentless or matching wilderness Wax Museum",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        },
+        {
+          "name": "Woeful: Quality Seeker",
+          "slot": "Woeful",
+          "acquisition": "The Chill of Ravenloft [Wicked Viktranium device, Relentless / Wax Museum](https://ddowiki.com/page/Viktranium_Experiment_crafting)50 each of four common Legendary Bleak materials + 50 Legendary Bleak Mementos (raid-only Relentless)",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        }
+      ],
+      "acquisition": "The Chill of Ravenloft [The Body Snatchers](https://ddowiki.com/page/The_Body_Snatchers)Rare end chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary Eyes of the Black Earth",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Eyes_of_the_Black_Earth",
+      "slot": "Goggles",
+      "base_ml": 31,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Yellow",
+          "fill": "Diamond of Festive Constitution +2",
+          "ml": 22,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Festive_Constitution_%2B2",
+          "acquisition": "Night Revels [Joe Candymaker](https://ddowiki.com/page/Joe_Candymaker)80 Darkest Chocolate and 60 each seasonal ingredient (see Wiki)"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "The Temple of Elemental Evil [ToEE: Earth Node](https://ddowiki.com/page/ToEE:_Earth_Node)End chest or random locked chest",
+      "filled_ml": 31
+    },
+    {
+      "id": "Legendary Helm of the Warblade",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Helm_of_the_Warblade",
+      "slot": "Helmet",
+      "base_ml": 33,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Colorless",
+          "fill": "Diamond of Festive Wisdom +2",
+          "ml": 22,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Festive_Wisdom_%2B2",
+          "acquisition": "Night Revels [Joe Candymaker](https://ddowiki.com/page/Joe_Candymaker)80 Darkest Chocolate and 60 each seasonal ingredient (see Wiki)"
+        },
+        {
+          "color": "Green",
+          "fill": "Sapphire of Accuracy +24",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Accuracy_%2B24",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Sun",
+          "fill": "Solar Gem of Doubleshot (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Solar_Gem_of_Doubleshot_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Portal to Below](https://ddowiki.com/page/Portal_to_Below)end chest+ 5 alternate source s"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "Magic of Myth Drannor [Ruins of Myth Drannor](https://ddowiki.com/page/Ruins_of_Myth_Drannor)Yegora’s chest or Romira and Juvian’s right chest (rare; latter requires Sleeping with the Fishes)",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary Ring of Unnatural Accuracy",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Ring_of_Unnatural_Accuracy",
+      "slot": "Ring",
+      "base_ml": 32,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Diamond of Spellcraft +22",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Spellcraft_%2B22",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Colorless",
+          "fill": "Diamond of Wisdom +15",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Wisdom_%2B15",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "Illithid Invasion [Pilgrims' Peril](https://ddowiki.com/page/Pilgrims%27_Peril)End chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary The Earth and the Sky",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_The_Earth_and_the_Sky",
+      "slot": "Ring",
+      "base_ml": 31,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Blue",
+          "fill": "Sapphire of Greater Heroism",
+          "ml": 28,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Greater_Heroism",
+          "acquisition": "Fables of the Feywild [Immortality Lessons](https://ddowiki.com/page/Immortality_Lessons)end chest and Sweet Granny's chest"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "The Temple of Elemental Evil [ToEE: Depths of the Temple](https://ddowiki.com/page/ToEE:_Depths_of_the_Temple)End chest",
+      "filled_ml": 31
+    },
+    {
+      "id": "Ophael's Cincture",
+      "wiki_url": "https://ddowiki.com/page/Item:Ophael%27s_Cincture",
+      "slot": "Belt",
+      "base_ml": 33,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Diamond of Festive Intelligence +2",
+          "ml": 22,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Festive_Intelligence_%2B2",
+          "acquisition": "Night Revels [Joe Candymaker](https://ddowiki.com/page/Joe_Candymaker)80 Darkest Chocolate and 60 each seasonal ingredient (see Wiki)"
+        },
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Intelligence (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Intelligence_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [The House of Gems](https://ddowiki.com/page/The_House_of_Gems)end chest+ 4 alternate source s"
+        },
+        {
+          "color": "Yellow",
+          "fill": "Topaz of Damage +12",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Topaz_of_Damage_%2B12",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Sealed in Undeath: Quality Constitution +3",
+          "slot": "Belt",
+          "acquisition": "Magic of Myth Drannor [Ritual Table, Threats Old and New](https://ddowiki.com/page/Ritual_Table)20 Barrier Fragments; table accessible once Threats Old and New raid completed",
+          "wiki_url": "https://ddowiki.com/page/Ritual_Table"
+        }
+      ],
+      "acquisition": "Magic of Myth Drannor [Threats Old and New](https://ddowiki.com/page/Threats_Old_and_New)Raid warded chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "Rocard, Champion's Cuffs",
+      "wiki_url": "https://ddowiki.com/page/Item:Rocard,_Champion%27s_Cuffs",
+      "slot": "Bracers",
+      "base_ml": 33,
+      "minor_artifact": true,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Emerald of Arcane Empowerment",
+          "ml": 28,
+          "wiki_url": "https://ddowiki.com/page/Item:Emerald_of_Arcane_Empowerment",
+          "acquisition": "Hunter and Hunted [Hunt or Be Hunted](https://ddowiki.com/page/Hunt_or_Be_Hunted)End chest+ 1 alternate source"
+        },
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Weapon Damage (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Weapon_Damage_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Secrets of the Red Wizards](https://ddowiki.com/page/Secrets_of_the_Red_Wizards)end chest+ 3 alternate source s"
+        },
+        {
+          "color": "Blue",
+          "fill": "Sapphire of Healing Amplification +63",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Healing_Amplification_%2B63",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Yellow",
+          "fill": "Topaz of Ranged Power +14",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Topaz_of_Ranged_Power_%2B14",
+          "acquisition": "Terror of Demogorgon [Randall Lyric (Gravenhollow)](<https://ddowiki.com/page/Randall_Lyric_(Gravenhollow)>)6,000 Mysterious Remnants or 48 Astral Shards"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Sealed in Gloom: Quality Intelligence +3",
+          "slot": "Bracers",
+          "acquisition": "Free to Play [Augmentation Altar, Den of Vipers](https://ddowiki.com/page/Augmentation_Altar)20 Hydra Scales from Den of Vipers raid chests",
+          "wiki_url": "https://ddowiki.com/page/Augmentation_Altar"
+        }
+      ],
+      "acquisition": "Free to Play [Den of Vipers](https://ddowiki.com/page/Den_of_Vipers)Raid end chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "The Queen of Rot",
+      "wiki_url": "https://ddowiki.com/page/Item:The_Queen_of_Rot",
+      "slot": "Cloak",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Sapphire of Good Luck +3",
+          "ml": 28,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Good_Luck_%2B3",
+          "acquisition": "Sinister Secret of Saltmarsh [The Haunting of Saltmarsh](https://ddowiki.com/page/The_Haunting_of_Saltmarsh)end chest"
+        },
+        {
+          "color": "Sun",
+          "fill": "Solar Gem of Sneak Attack Dice (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Solar_Gem_of_Sneak_Attack_Dice_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Magic of Myth Drannor (Legendary)](<https://ddowiki.com/page/Magic_of_Myth_Drannor_(Legendary)>)Elite and True Elite+ 7 alternate source s"
+        },
+        {
+          "color": "Yellow",
+          "fill": "Topaz of Blindness Immunity",
+          "ml": 8,
+          "wiki_url": "https://ddowiki.com/page/Item:Topaz_of_Blindness_Immunity",
+          "acquisition": "The Twelve [Lahar, The Twelve](https://ddowiki.com/page/Augment_Slot/Purchasable_Augments)20 Tokens of the Twelve"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Nearly Complete: Insight Constitution +7",
+          "slot": "Cloak",
+          "acquisition": "Terror of Demogorgon [Duergar Completion Forge](https://ddowiki.com/page/Nearly_Complete)25 Legendary Abyssal Gems; irreversible on that copy",
+          "wiki_url": "https://ddowiki.com/page/Nearly_Complete"
+        }
+      ],
+      "acquisition": "Terror of Demogorgon [Terror of the Demon Lords](https://ddowiki.com/page/Terror_of_the_Demon_Lords)Raid end chest",
+      "filled_ml": 35
+    },
+    {
+      "id": "The Unbreakable Divinity",
+      "wiki_url": "https://ddowiki.com/page/Item:The_Unbreakable_Divinity",
+      "slot": "Necklace",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Constitution (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Constitution_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Oghma's Song](https://ddowiki.com/page/Oghma%27s_Song)end chest+ 1 alternate source"
+        },
+        {
+          "color": "Green",
+          "fill": "Sapphire of Dodge +16%",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Dodge_%2B16%25",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Yellow",
+          "fill": "The Art of Sabotage, Vol. 3",
+          "ml": 32,
+          "wiki_url": "https://ddowiki.com/page/Item:The_Art_of_Sabotage,_Vol._3",
+          "acquisition": "Vecna Unleashed [Vecna Unleashed](https://ddowiki.com/page/Vecna_Unleashed)Any quest end chest"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Nearly Complete: Insight Intelligence +7",
+          "slot": "Necklace",
+          "acquisition": "Terror of Demogorgon [Duergar Completion Forge](https://ddowiki.com/page/Nearly_Complete)25 Legendary Abyssal Gems; irreversible on that copy",
+          "wiki_url": "https://ddowiki.com/page/Nearly_Complete"
+        }
+      ],
+      "acquisition": "Terror of Demogorgon [Terror of the Demon Lords](https://ddowiki.com/page/Terror_of_the_Demon_Lords)Raid end chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "The Volley's Aria",
+      "wiki_url": "https://ddowiki.com/page/Item:The_Volley%27s_Aria",
+      "slot": "Gloves",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Globe of True Imperial Blood",
+          "ml": 25,
+          "wiki_url": "https://ddowiki.com/page/Item:Globe_of_True_Imperial_Blood",
+          "acquisition": "Ruins of Gianthold [Return to Gianthold Tor](https://ddowiki.com/page/Return_to_Gianthold_Tor)Black Dragon (Epic Elite or higher) optional chest"
+        },
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Physical Protection (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Physical_Protection_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Portal to Below](https://ddowiki.com/page/Portal_to_Below)end chest+ 3 alternate source s"
+        },
+        {
+          "color": "Yellow",
+          "fill": "Topaz of Fear Immunity",
+          "ml": 8,
+          "wiki_url": "https://ddowiki.com/page/Item:Topaz_of_Fear_Immunity",
+          "acquisition": "The Twelve [Lahar, The Twelve](https://ddowiki.com/page/Augment_Slot/Purchasable_Augments)20 Tokens of the Twelve"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Nearly Complete: Enhancement Intelligence +16",
+          "slot": "Gloves",
+          "acquisition": "Terror of Demogorgon [Duergar Completion Forge](https://ddowiki.com/page/Nearly_Complete)25 Legendary Abyssal Gems; irreversible on that copy",
+          "wiki_url": "https://ddowiki.com/page/Nearly_Complete"
+        }
+      ],
+      "acquisition": "Terror of Demogorgon [Terror of the Demon Lords](https://ddowiki.com/page/Terror_of_the_Demon_Lords)Raid end chest",
+      "filled_ml": 35
+    }
+  ],
+  "reported_totals": {
+    "Ranged Power": 44,
+    "Doubleshot": 35,
+    "Sneak Attack Dice": 5,
+    "Imbue Dice": 4,
+    "Deception": 18,
+    "Deadly": 27,
+    "Seeker": 30,
+    "Armor-Piercing": 38,
+    "Intelligence": 33,
+    "Accuracy": 33,
+    "Constitution": 32,
+    "Physical Sheltering": 133,
+    "Magical Sheltering": 73,
+    "Fortification": 244,
+    "Healing Amplification": 78,
+    "Spellcraft": 39,
+    "False Life": 108,
+    "Reflex Save": 28,
+    "Fortitude Save": 29,
+    "Will Save": 28,
+    "Ranged Alacrity": 20,
+    "Spot": 29,
+    "Dodge": 16,
+    "Wisdom": 20,
+    "Corrosion": 30,
+    "Acid Lore": 22,
+    "Glaciation": 169,
+    "Magnetism": 169,
+    "Freedom of Movement": 1,
+    "Fear Immunity": 1,
+    "Blindness Immunity": 1,
+    "Improved Deception": 22,
+    "Paralyzing": 1,
+    "Disable Device": 7,
+    "Search": 7,
+    "Open Lock": 7,
+    "Sneak Attack Damage": 0,
+    "Damage to helpless enemies": 0,
+    "Conditioning": 0,
+    "MRR Cap": 0,
+    "Dodge Cap": 0,
+    "Maximum Dexterity Bonus": 0,
+    "Acid Intensity": 0,
+    "Ice Lore": 0,
+    "Ice Intensity": 0,
+    "Lightning Lore": 0,
+    "Lightning Intensity": 0,
+    "Combustion": 0,
+    "Fire Lore": 0,
+    "Fire Intensity": 0,
+    "Universal Spell Power": 0,
+    "Universal Spell Lore": 0
+  },
+  "limitations": [
+    "Transfer evidence, not original solver output or an optimizer replay. The reported 54 optimal stages apply only to the transferred finite model; no global optimality or mechanics certification.",
+    "Reported totals are gear-only and exclude the separate 15-filigree plan, ranks, ability modifiers, enhancements and other character contributions.",
+    "Current direct DDO Wiki access was blocked. Retained dated Wiki evidence and source-reported mechanics are distinguished from live verification.",
+    "Healing Amplification +63 procurement is conditional; generic common-loot labels are not verified guaranteed vendor availability.",
+    "No augment-set bonuses or event base gear. Three selected Festive ability diamonds are an explicit event-augment exception.",
+    "Sinew Anarchic imposes one negative level on a Lawful wearer. Paralyzing remains target/save dependent.",
+    "No quiver is selected or credited. Unlisted sockets are not asserted absent; the transferred recipe specifies 34 selected fills.",
+    "Nearly Complete choices are permanent on that copy. Source transfer selects Volley Enhancement INT +16 from its own-item correction; the former Skull INT and belt Deadly disputes do not apply to these replaced pieces."
+  ],
+  "catalog_rows": [
+    {
+      "component": "[Legendary Abyssal Compass](https://ddowiki.com/page/Item:Legendary_Abyssal_Compass)Trinket items · Finished ML 36",
+      "category": "Gear",
+      "host": "Trinket",
+      "minimum_level": "35",
+      "acquisition": "Terror of Demogorgon [Strange Catalyst Forge](https://ddowiki.com/page/Catalyst_Crafting)Convert Planar Compass with its Catalyst and 5 Legendary Abyssal Gems"
+    },
+    {
+      "component": "[Legendary Coldlight Runners](https://ddowiki.com/page/Item:Legendary_Coldlight_Runners)Feet items",
+      "category": "Gear",
+      "host": "Boots",
+      "minimum_level": "34",
+      "acquisition": "The Chill of Ravenloft [A Light in the Attic](https://ddowiki.com/page/A_Light_in_the_Attic)End chest"
+    },
+    {
+      "component": "[Legendary Demogorgon's Sinew](https://ddowiki.com/page/Item:Legendary_Demogorgon%27s_Sinew)Long Bows · Finished ML 36",
+      "category": "Gear",
+      "host": "Main Hand",
+      "minimum_level": "35",
+      "acquisition": "Terror of Demogorgon [Back to the Abyss](https://ddowiki.com/page/Back_to_the_Abyss)End chest"
+    },
+    {
+      "component": "[Legendary Downcast Vest](https://ddowiki.com/page/Item:Legendary_Downcast_Vest)Light armor · Finished ML 36",
+      "category": "Gear",
+      "host": "Armor",
+      "minimum_level": "34",
+      "acquisition": "The Chill of Ravenloft [The Body Snatchers](https://ddowiki.com/page/The_Body_Snatchers)Rare end chest"
+    },
+    {
+      "component": "[Legendary Eyes of the Black Earth](https://ddowiki.com/page/Item:Legendary_Eyes_of_the_Black_Earth)Eye items",
+      "category": "Gear",
+      "host": "Goggles",
+      "minimum_level": "31",
+      "acquisition": "The Temple of Elemental Evil [ToEE: Earth Node](https://ddowiki.com/page/ToEE:_Earth_Node)End chest or random locked chest"
+    },
+    {
+      "component": "[Legendary Helm of the Warblade](https://ddowiki.com/page/Item:Legendary_Helm_of_the_Warblade)Head items · Finished ML 36",
+      "category": "Gear",
+      "host": "Helmet",
+      "minimum_level": "33",
+      "acquisition": "Magic of Myth Drannor [Ruins of Myth Drannor](https://ddowiki.com/page/Ruins_of_Myth_Drannor)Yegora’s chest or Romira and Juvian’s right chest (rare; latter requires Sleeping with the Fishes)"
+    },
+    {
+      "component": "[Legendary Ring of Unnatural Accuracy](https://ddowiki.com/page/Item:Legendary_Ring_of_Unnatural_Accuracy)Finger items · Finished ML 36",
+      "category": "Gear",
+      "host": "Ring",
+      "minimum_level": "32",
+      "acquisition": "Illithid Invasion [Pilgrims' Peril](https://ddowiki.com/page/Pilgrims%27_Peril)End chest"
+    },
+    {
+      "component": "[Legendary The Earth and the Sky](https://ddowiki.com/page/Item:Legendary_The_Earth_and_the_Sky)Finger items",
+      "category": "Gear",
+      "host": "Ring",
+      "minimum_level": "31",
+      "acquisition": "The Temple of Elemental Evil [ToEE: Depths of the Temple](https://ddowiki.com/page/ToEE:_Depths_of_the_Temple)End chest"
+    },
+    {
+      "component": "[Ophael's Cincture](https://ddowiki.com/page/Item:Ophael%27s_Cincture)Waist items · Finished ML 36",
+      "category": "Gear",
+      "host": "Belt",
+      "minimum_level": "33",
+      "acquisition": "Magic of Myth Drannor [Threats Old and New](https://ddowiki.com/page/Threats_Old_and_New)Raid warded chest"
+    },
+    {
+      "component": "[Rocard, Champion's Cuffs](https://ddowiki.com/page/Item:Rocard,_Champion%27s_Cuffs)ArtifactWrist items · Finished ML 36",
+      "category": "Gear",
+      "host": "Bracers",
+      "minimum_level": "33",
+      "acquisition": "Free to Play [Den of Vipers](https://ddowiki.com/page/Den_of_Vipers)Raid end chest"
+    },
+    {
+      "component": "[The Queen of Rot](https://ddowiki.com/page/Item:The_Queen_of_Rot)Back items",
+      "category": "Gear",
+      "host": "Cloak",
+      "minimum_level": "35",
+      "acquisition": "Terror of Demogorgon [Terror of the Demon Lords](https://ddowiki.com/page/Terror_of_the_Demon_Lords)Raid end chest"
+    },
+    {
+      "component": "[The Unbreakable Divinity](https://ddowiki.com/page/Item:The_Unbreakable_Divinity)Neck items · Finished ML 36",
+      "category": "Gear",
+      "host": "Necklace",
+      "minimum_level": "35",
+      "acquisition": "Terror of Demogorgon [Terror of the Demon Lords](https://ddowiki.com/page/Terror_of_the_Demon_Lords)Raid end chest"
+    },
+    {
+      "component": "[The Volley's Aria](https://ddowiki.com/page/Item:The_Volley%27s_Aria)Hand items",
+      "category": "Gear",
+      "host": "Gloves",
+      "minimum_level": "35",
+      "acquisition": "Terror of Demogorgon [Terror of the Demon Lords](https://ddowiki.com/page/Terror_of_the_Demon_Lords)Raid end chest"
+    },
+    {
+      "component": "[Diamond of Constitution +15](https://ddowiki.com/page/Item:Diamond_of_Constitution_%2B15)Colorless augment",
+      "category": "Augment",
+      "host": "ColorlessLegendary Downcast Vest",
+      "minimum_level": "36",
+      "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+    },
+    {
+      "component": "[Diamond of Festive Constitution +2](https://ddowiki.com/page/Item:Diamond_of_Festive_Constitution_%2B2)Colorless augment",
+      "category": "Augment",
+      "host": "YellowLegendary Eyes of the Black Earth",
+      "minimum_level": "22",
+      "acquisition": "Night Revels [Joe Candymaker](https://ddowiki.com/page/Joe_Candymaker)80 Darkest Chocolate and 60 each seasonal ingredient (see Wiki)"
+    },
+    {
+      "component": "[Diamond of Festive Intelligence +2](https://ddowiki.com/page/Item:Diamond_of_Festive_Intelligence_%2B2)Colorless augment",
+      "category": "Augment",
+      "host": "GreenOphael's Cincture",
+      "minimum_level": "22",
+      "acquisition": "Night Revels [Joe Candymaker](https://ddowiki.com/page/Joe_Candymaker)80 Darkest Chocolate and 60 each seasonal ingredient (see Wiki)"
+    },
+    {
+      "component": "[Diamond of Festive Wisdom +2](https://ddowiki.com/page/Item:Diamond_of_Festive_Wisdom_%2B2)Colorless augment",
+      "category": "Augment",
+      "host": "ColorlessLegendary Helm of the Warblade",
+      "minimum_level": "22",
+      "acquisition": "Night Revels [Joe Candymaker](https://ddowiki.com/page/Joe_Candymaker)80 Darkest Chocolate and 60 each seasonal ingredient (see Wiki)"
+    },
+    {
+      "component": "[Diamond of Spellcraft +22](https://ddowiki.com/page/Item:Diamond_of_Spellcraft_%2B22)Colorless augment",
+      "category": "Augment",
+      "host": "GreenLegendary Ring of Unnatural Accuracy",
+      "minimum_level": "36",
+      "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+    },
+    {
+      "component": "[Diamond of Spot +22](https://ddowiki.com/page/Item:Diamond_of_Spot_%2B22)Colorless augment",
+      "category": "Augment",
+      "host": "ColorlessLegendary Abyssal Compass",
+      "minimum_level": "36",
+      "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+    },
+    {
+      "component": "[Diamond of Wisdom +15](https://ddowiki.com/page/Item:Diamond_of_Wisdom_%2B15)Colorless augment",
+      "category": "Augment",
+      "host": "ColorlessLegendary Ring of Unnatural Accuracy",
+      "minimum_level": "36",
+      "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+    },
+    {
+      "component": "[Emerald of Arcane Empowerment](https://ddowiki.com/page/Item:Emerald_of_Arcane_Empowerment)Green augment",
+      "category": "Augment",
+      "host": "GreenRocard, Champion's Cuffs",
+      "minimum_level": "28",
+      "acquisition": "Hunter and Hunted [Hunt or Be Hunted](https://ddowiki.com/page/Hunt_or_Be_Hunted)End chest+ 1 alternate source"
+    },
+    {
+      "component": "[Essence of the Epic Litany of the Dead](https://ddowiki.com/page/Item:Essence_of_the_Epic_Litany_of_the_Dead)Colorless augment",
+      "category": "Augment",
+      "host": "ColorlessLegendary Coldlight Runners",
+      "minimum_level": "30",
+      "acquisition": "Hall of Heroes [Soulforge](https://ddowiki.com/page/Soulforge)Hall of Heroes ; (50) Thread of Fate ; (1) Empty Soul Vessel ; (1) Epic Litany of the Dead"
+    },
+    {
+      "component": "[Globe of True Imperial Blood](https://ddowiki.com/page/Item:Globe_of_True_Imperial_Blood)Colorless augment",
+      "category": "Augment",
+      "host": "GreenThe Volley's Aria",
+      "minimum_level": "25",
+      "acquisition": "Ruins of Gianthold [Return to Gianthold Tor](https://ddowiki.com/page/Return_to_Gianthold_Tor)Black Dragon (Epic Elite or higher) optional chest"
+    },
+    {
+      "component": "[Legendary Sapphire of Riposte](https://ddowiki.com/page/Item:Legendary_Sapphire_of_Riposte)Blue augment",
+      "category": "Augment",
+      "host": "GreenLegendary Downcast Vest",
+      "minimum_level": "30",
+      "acquisition": "The Temple of Elemental Evil [ToEE: Depths of the Temple](https://ddowiki.com/page/ToEE:_Depths_of_the_Temple)Any rare encounter chest+ 2 alternate source s"
+    },
+    {
+      "component": "[Lunar Gem of Constitution (Legendary)](<https://ddowiki.com/page/Item:Lunar_Gem_of_Constitution_(Legendary)>)Moon augment",
+      "category": "Augment",
+      "host": "MoonThe Unbreakable Divinity",
+      "minimum_level": "30",
+      "acquisition": "Magic of Myth Drannor [Oghma's Song](https://ddowiki.com/page/Oghma%27s_Song)end chest+ 1 alternate source"
+    },
+    {
+      "component": "[Lunar Gem of Intelligence (Legendary)](<https://ddowiki.com/page/Item:Lunar_Gem_of_Intelligence_(Legendary)>)Moon augment",
+      "category": "Augment",
+      "host": "MoonOphael's Cincture",
+      "minimum_level": "30",
+      "acquisition": "Magic of Myth Drannor [The House of Gems](https://ddowiki.com/page/The_House_of_Gems)end chest+ 4 alternate source s"
+    },
+    {
+      "component": "[Lunar Gem of Physical Protection (Legendary)](<https://ddowiki.com/page/Item:Lunar_Gem_of_Physical_Protection_(Legendary)>)Moon augment",
+      "category": "Augment",
+      "host": "MoonThe Volley's Aria",
+      "minimum_level": "30",
+      "acquisition": "Magic of Myth Drannor [Portal to Below](https://ddowiki.com/page/Portal_to_Below)end chest+ 3 alternate source s"
+    },
+    {
+      "component": "[Lunar Gem of Ranged Power (Legendary)](<https://ddowiki.com/page/Item:Lunar_Gem_of_Ranged_Power_(Legendary)>)Moon augment",
+      "category": "Augment",
+      "host": "MoonLegendary Coldlight Runners",
+      "minimum_level": "30",
+      "acquisition": "Magic of Myth Drannor [Times Long Past](https://ddowiki.com/page/Times_Long_Past)end chest+ 4 alternate source s"
+    },
+    {
+      "component": "[Lunar Gem of Weapon Damage (Legendary)](<https://ddowiki.com/page/Item:Lunar_Gem_of_Weapon_Damage_(Legendary)>)Moon augment",
+      "category": "Augment",
+      "host": "MoonRocard, Champion's Cuffs",
+      "minimum_level": "30",
+      "acquisition": "Magic of Myth Drannor [Secrets of the Red Wizards](https://ddowiki.com/page/Secrets_of_the_Red_Wizards)end chest+ 3 alternate source s"
+    },
+    {
+      "component": "[Ravil's Book of Legendary Recipes](https://ddowiki.com/page/Item:Ravil%27s_Book_of_Legendary_Recipes)Colorless augment",
+      "category": "Augment",
+      "host": "GreenLegendary Coldlight Runners",
+      "minimum_level": "32",
+      "acquisition": "Vecna Unleashed [Vecna Unleashed](https://ddowiki.com/page/Vecna_Unleashed)Any quest end chest"
+    },
+    {
+      "component": "[Ruby of Acid (10d6)](<https://ddowiki.com/page/Item:Ruby_of_Acid_(10d6)>)Red augment",
+      "category": "Augment",
+      "host": "OrangeLegendary Demogorgon's Sinew",
+      "minimum_level": "36",
+      "acquisition": "Terror of Demogorgon [Randall Lyric (Gravenhollow)](<https://ddowiki.com/page/Randall_Lyric_(Gravenhollow)>)6,000 Mysterious Remnants or 48 Astral Shards"
+    },
+    {
+      "component": "[Ruby of Shock (10d6)](<https://ddowiki.com/page/Item:Ruby_of_Shock_(10d6)>)Red augment",
+      "category": "Augment",
+      "host": "PurpleLegendary Demogorgon's Sinew",
+      "minimum_level": "36",
+      "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+    },
+    {
+      "component": "[Sapphire of Accuracy +24](https://ddowiki.com/page/Item:Sapphire_of_Accuracy_%2B24)Blue augment",
+      "category": "Augment",
+      "host": "GreenLegendary Helm of the Warblade",
+      "minimum_level": "36",
+      "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+    },
+    {
+      "component": "[Sapphire of Dodge +16%](https://ddowiki.com/page/Item:Sapphire_of_Dodge_%2B16%25)Blue augment",
+      "category": "Augment",
+      "host": "GreenThe Unbreakable Divinity",
+      "minimum_level": "36",
+      "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+    },
+    {
+      "component": "[Sapphire of False Life +60](https://ddowiki.com/page/Item:Sapphire_of_False_Life_%2B60)Blue augment",
+      "category": "Augment",
+      "host": "GreenLegendary Abyssal Compass",
+      "minimum_level": "36",
+      "acquisition": "Terror of Demogorgon [Randall Lyric (Gravenhollow)](<https://ddowiki.com/page/Randall_Lyric_(Gravenhollow)>)6,000 Mysterious Remnants or 48 Astral Shards"
+    },
+    {
+      "component": "[Sapphire of Good Luck +3](https://ddowiki.com/page/Item:Sapphire_of_Good_Luck_%2B3)Blue augment",
+      "category": "Augment",
+      "host": "GreenThe Queen of Rot",
+      "minimum_level": "28",
+      "acquisition": "Sinister Secret of Saltmarsh [The Haunting of Saltmarsh](https://ddowiki.com/page/The_Haunting_of_Saltmarsh)end chest"
+    },
+    {
+      "component": "[Sapphire of Greater Heroism](https://ddowiki.com/page/Item:Sapphire_of_Greater_Heroism)Blue augment",
+      "category": "Augment",
+      "host": "BlueLegendary The Earth and the Sky",
+      "minimum_level": "28",
+      "acquisition": "Fables of the Feywild [Immortality Lessons](https://ddowiki.com/page/Immortality_Lessons)end chest and Sweet Granny's chest"
+    },
+    {
+      "component": "[Sapphire of Healing Amplification +63](https://ddowiki.com/page/Item:Sapphire_of_Healing_Amplification_%2B63)Blue augment",
+      "category": "Augment",
+      "host": "BlueRocard, Champion's Cuffs",
+      "minimum_level": "36",
+      "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+    },
+    {
+      "component": "[Solar Gem of Damage (Legendary)](<https://ddowiki.com/page/Item:Solar_Gem_of_Damage_(Legendary)>)Sun augment",
+      "category": "Augment",
+      "host": "SunLegendary Downcast Vest",
+      "minimum_level": "30",
+      "acquisition": "The Chill of Ravenloft [The Wish](https://ddowiki.com/page/The_Wish)end chest (rare)+ 2 alternate source s"
+    },
+    {
+      "component": "[Solar Gem of Doubleshot (Legendary)](<https://ddowiki.com/page/Item:Solar_Gem_of_Doubleshot_(Legendary)>)Sun augment",
+      "category": "Augment",
+      "host": "SunLegendary Helm of the Warblade",
+      "minimum_level": "30",
+      "acquisition": "Magic of Myth Drannor [Portal to Below](https://ddowiki.com/page/Portal_to_Below)end chest+ 5 alternate source s"
+    },
+    {
+      "component": "[Solar Gem of Imbuement (Legendary)](<https://ddowiki.com/page/Item:Solar_Gem_of_Imbuement_(Legendary)>)Sun augment",
+      "category": "Augment",
+      "host": "SunLegendary Abyssal Compass",
+      "minimum_level": "30",
+      "acquisition": "Magic of Myth Drannor [Magic of Myth Drannor (Legendary)](<https://ddowiki.com/page/Magic_of_Myth_Drannor_(Legendary)>)Elite and True Elite+ 5 alternate source s"
+    },
+    {
+      "component": "[Solar Gem of Sneak Attack Dice (Legendary)](<https://ddowiki.com/page/Item:Solar_Gem_of_Sneak_Attack_Dice_(Legendary)>)Sun augment",
+      "category": "Augment",
+      "host": "SunThe Queen of Rot",
+      "minimum_level": "30",
+      "acquisition": "Magic of Myth Drannor [Magic of Myth Drannor (Legendary)](<https://ddowiki.com/page/Magic_of_Myth_Drannor_(Legendary)>)Elite and True Elite+ 7 alternate source s"
+    },
+    {
+      "component": "[The Art of Sabotage, Vol. 3](https://ddowiki.com/page/Item:The_Art_of_Sabotage,_Vol._3)Yellow augment",
+      "category": "Augment",
+      "host": "YellowThe Unbreakable Divinity",
+      "minimum_level": "32",
+      "acquisition": "Vecna Unleashed [Vecna Unleashed](https://ddowiki.com/page/Vecna_Unleashed)Any quest end chest"
+    },
+    {
+      "component": "[Topaz of Blindness Immunity](https://ddowiki.com/page/Item:Topaz_of_Blindness_Immunity)Yellow augment",
+      "category": "Augment",
+      "host": "YellowThe Queen of Rot",
+      "minimum_level": "8",
+      "acquisition": "The Twelve [Lahar, The Twelve](https://ddowiki.com/page/Augment_Slot/Purchasable_Augments)20 Tokens of the Twelve"
+    },
+    {
+      "component": "[Topaz of Damage +12](https://ddowiki.com/page/Item:Topaz_of_Damage_%2B12)Yellow augment",
+      "category": "Augment",
+      "host": "YellowOphael's Cincture",
+      "minimum_level": "36",
+      "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+    },
+    {
+      "component": "[Topaz of Fear Immunity](https://ddowiki.com/page/Item:Topaz_of_Fear_Immunity)Yellow augment",
+      "category": "Augment",
+      "host": "YellowThe Volley's Aria",
+      "minimum_level": "8",
+      "acquisition": "The Twelve [Lahar, The Twelve](https://ddowiki.com/page/Augment_Slot/Purchasable_Augments)20 Tokens of the Twelve"
+    },
+    {
+      "component": "[Topaz of Ranged Power +14](https://ddowiki.com/page/Item:Topaz_of_Ranged_Power_%2B14)Yellow augment",
+      "category": "Augment",
+      "host": "YellowRocard, Champion's Cuffs",
+      "minimum_level": "36",
+      "acquisition": "Terror of Demogorgon [Randall Lyric (Gravenhollow)](<https://ddowiki.com/page/Randall_Lyric_(Gravenhollow)>)6,000 Mysterious Remnants or 48 Astral Shards"
+    },
+    {
+      "component": "[Crackshot Negotiator: Attack and Damage](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 2",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Masterminds of Sharn [Masterminds of Sharn](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 2 filigree pool+ 3 alternate source s"
+    },
+    {
+      "component": "[Crackshot Negotiator: Diplomacy](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 2",
+      "category": "Filigree",
+      "host": "ArtifactRocard, Champion's Cuffs",
+      "minimum_level": "N/A",
+      "acquisition": "Masterminds of Sharn [Masterminds of Sharn](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 2 filigree pool+ 3 alternate source s"
+    },
+    {
+      "component": "[Crackshot Negotiator: Ranged Power](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 2",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Masterminds of Sharn [Masterminds of Sharn](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 2 filigree pool+ 3 alternate source s"
+    },
+    {
+      "component": "[Crackshot Negotiator: Reflex](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 2",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Masterminds of Sharn [Masterminds of Sharn](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 2 filigree pool+ 3 alternate source s"
+    },
+    {
+      "component": "[Spines of the Manticore / The Wreath of Flame: Ranged Power (Raid)](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Raid exchange [Thread of Fate exchange](https://ddowiki.com/page/Item:Thread_of_Fate)250 threads base; 500 more for Rare"
+    },
+    {
+      "component": "[Spines of the Manticore: Attack and Damage](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Mists of Ravenloft [Mists of Ravenloft](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[Spines of the Manticore: Ranged Power](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Mists of Ravenloft [Mists of Ravenloft](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[Spines of the Manticore: Reflex](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1",
+      "category": "Filigree",
+      "host": "ArtifactRocard, Champion's Cuffs",
+      "minimum_level": "N/A",
+      "acquisition": "Mists of Ravenloft [Mists of Ravenloft](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[The Long Shadow: Attack and Damage](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1",
+      "category": "Filigree",
+      "host": "ArtifactRocard, Champion's Cuffs",
+      "minimum_level": "N/A",
+      "acquisition": "Mists of Ravenloft [Mists of Ravenloft](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[The Long Shadow: Intelligence](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Mists of Ravenloft [Mists of Ravenloft](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[The Long Shadow: Ranged Power](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Mists of Ravenloft [Mists of Ravenloft](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 1 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[Wildhunter: Attack and Damage](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 3",
+      "category": "Filigree",
+      "host": "ArtifactRocard, Champion's Cuffs",
+      "minimum_level": "N/A",
+      "acquisition": "Sinister Secret of Saltmarsh [Sinister Secret of Saltmarsh](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 3 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[Wildhunter: Deception](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 3",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Sinister Secret of Saltmarsh [Sinister Secret of Saltmarsh](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 3 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[Wildhunter: Ranged Power](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 3",
+      "category": "Filigree",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Sinister Secret of Saltmarsh [Sinister Secret of Saltmarsh](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 3 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[Wildhunter: Universal Spell Power](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 3",
+      "category": "Filigree",
+      "host": "ArtifactRocard, Champion's Cuffs",
+      "minimum_level": "N/A",
+      "acquisition": "Sinister Secret of Saltmarsh [Sinister Secret of Saltmarsh](https://ddowiki.com/page/Sentient_Weapon/Filigrees)Generation 3 filigree pool+ 2 alternate source s"
+    },
+    {
+      "component": "[Construct Legendary Abyssal Compass](https://ddowiki.com/page/Catalyst_Crafting)Craft",
+      "category": "Craft",
+      "host": "TrinketLegendary Abyssal Compass",
+      "minimum_level": "35",
+      "acquisition": "Terror of Demogorgon [Strange Catalyst Forge](https://ddowiki.com/page/Catalyst_Crafting)Planar Compass + its catalyst + 5 gems"
+    },
+    {
+      "component": "[Dolorous Quality Accuracy (legendary)](https://ddowiki.com/page/Viktranium_Experiment_crafting)vik",
+      "category": "Craft",
+      "host": "DolorousLegendary Coldlight Runners",
+      "minimum_level": "34",
+      "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)50 each common Legendary Bleak material"
+    },
+    {
+      "component": "[Dolorous Silencer (legendary)](https://ddowiki.com/page/Viktranium_Experiment_crafting)vik",
+      "category": "Craft",
+      "host": "DolorousLegendary Downcast Vest",
+      "minimum_level": "34",
+      "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)50 each common Legendary Bleak material + 50 Legendary Bleak Transformers"
+    },
+    {
+      "component": "[Melancholic Doubleshot (legendary)](https://ddowiki.com/page/Viktranium_Experiment_crafting)vik",
+      "category": "Craft",
+      "host": "MelancholicLegendary Coldlight Runners",
+      "minimum_level": "34",
+      "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)25 each common Legendary Bleak material"
+    },
+    {
+      "component": "[Melancholic Plating (legendary)](https://ddowiki.com/page/Viktranium_Experiment_crafting)vik",
+      "category": "Craft",
+      "host": "MelancholicLegendary Downcast Vest",
+      "minimum_level": "34",
+      "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)25 each common Legendary Bleak material + 100 Legendary Bleak Wires"
+    },
+    {
+      "component": "[Miserable: Legendary Armor Piercing](https://ddowiki.com/page/Viktranium_Experiment_crafting)vik",
+      "category": "Craft",
+      "host": "MiserableLegendary Downcast Vest",
+      "minimum_level": "34",
+      "acquisition": "The Chill of Ravenloft [Wicked Viktranium device, Relentless / Wax Museum](https://ddowiki.com/page/Viktranium_Experiment_crafting)25 each of four common Legendary Bleak materials + 50 Legendary Bleak Transformers; station in Relentless or matching wilderness Wax Museum"
+    },
+    {
+      "component": "[Nearly Complete: Enhancement Intelligence +16](https://ddowiki.com/page/Nearly_Complete)nc",
+      "category": "Craft",
+      "host": "GlovesThe Volley's Aria",
+      "minimum_level": "35",
+      "acquisition": "Terror of Demogorgon [Duergar Completion Forge](https://ddowiki.com/page/Nearly_Complete)25 Legendary Abyssal Gems; irreversible on that copy"
+    },
+    {
+      "component": "[Nearly Complete: Insight Constitution +7](https://ddowiki.com/page/Nearly_Complete)nc",
+      "category": "Craft",
+      "host": "CloakThe Queen of Rot",
+      "minimum_level": "35",
+      "acquisition": "Terror of Demogorgon [Duergar Completion Forge](https://ddowiki.com/page/Nearly_Complete)25 Legendary Abyssal Gems; irreversible on that copy"
+    },
+    {
+      "component": "[Nearly Complete: Insight Intelligence +7](https://ddowiki.com/page/Nearly_Complete)nc",
+      "category": "Craft",
+      "host": "NecklaceThe Unbreakable Divinity",
+      "minimum_level": "35",
+      "acquisition": "Terror of Demogorgon [Duergar Completion Forge](https://ddowiki.com/page/Nearly_Complete)25 Legendary Abyssal Gems; irreversible on that copy"
+    },
+    {
+      "component": "[Sealed in Gloom: Quality Intelligence +3](https://ddowiki.com/page/Augmentation_Altar)seal",
+      "category": "Craft",
+      "host": "BracersRocard, Champion's Cuffs",
+      "minimum_level": "33",
+      "acquisition": "Free to Play [Augmentation Altar, Den of Vipers](https://ddowiki.com/page/Augmentation_Altar)20 Hydra Scales from Den of Vipers raid chests"
+    },
+    {
+      "component": "[Sealed in Undeath: Quality Constitution +3](https://ddowiki.com/page/Ritual_Table)seal",
+      "category": "Craft",
+      "host": "BeltOphael's Cincture",
+      "minimum_level": "33",
+      "acquisition": "Magic of Myth Drannor [Ritual Table, Threats Old and New](https://ddowiki.com/page/Ritual_Table)20 Barrier Fragments; table accessible once Threats Old and New raid completed"
+    },
+    {
+      "component": "[Woeful: Quality Seeker](https://ddowiki.com/page/Viktranium_Experiment_crafting)vik",
+      "category": "Craft",
+      "host": "WoefulLegendary Downcast Vest",
+      "minimum_level": "34",
+      "acquisition": "The Chill of Ravenloft [Wicked Viktranium device, Relentless / Wax Museum](https://ddowiki.com/page/Viktranium_Experiment_crafting)50 each of four common Legendary Bleak materials + 50 Legendary Bleak Mementos (raid-only Relentless)"
+    },
+    {
+      "component": "[Artifact XP: five slots](https://ddowiki.com/page/Minor_Artifact)Prerequisite",
+      "category": "Prerequisite",
+      "host": "ArtifactRocard, Champion's Cuffs",
+      "minimum_level": "N/A",
+      "acquisition": "Various [Named items or sentient XP](https://ddowiki.com/page/Minor_Artifact)Feed artifact directly; no sparks"
+    },
+    {
+      "component": "[Bow sentient XP: 210,000](https://ddowiki.com/page/Sentient_Weapon)Prerequisite",
+      "category": "Prerequisite",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Various [Named items or sentient XP](https://ddowiki.com/page/Sentient_Weapon)Feed eligible named items; all three sparks unlock potential 10th slot"
+    },
+    {
+      "component": "[Legendary Abyssal Catalyst (Planar Compass)](https://ddowiki.com/page/Catalyst_Crafting)Prerequisite",
+      "category": "Prerequisite",
+      "host": "TrinketLegendary Abyssal Compass",
+      "minimum_level": "N/A",
+      "acquisition": "Terror of Demogorgon [For Want of a Heart](https://ddowiki.com/page/For_Want_of_a_Heart)Rare end chest"
+    },
+    {
+      "component": "[Legendary Abyssal Gems](https://ddowiki.com/page/Catalyst_Crafting)× 80Prerequisite",
+      "category": "Prerequisite",
+      "host": "Crafting",
+      "minimum_level": "N/A",
+      "acquisition": "Terror of Demogorgon [Terror of Demogorgon end chests](https://ddowiki.com/page/Terror_of_Demogorgon)5 Compass + 75 Nearly Complete"
+    },
+    {
+      "component": "[Legendary Planar Compass](https://ddowiki.com/page/Item:Legendary_Planar_Compass)Prerequisite",
+      "category": "Prerequisite",
+      "host": "TrinketLegendary Abyssal Compass",
+      "minimum_level": "29",
+      "acquisition": "The Vale of Twilight [To Curse the Sky](https://ddowiki.com/page/To_Curse_the_Sky)End chest"
+    },
+    {
+      "component": "[Sentient Jewel (ordinary personality)](https://ddowiki.com/page/Item:Sentient_Jewel)Prerequisite",
+      "category": "Prerequisite",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "N/A",
+      "acquisition": "Mists of Ravenloft [Tobar the Smith](https://ddowiki.com/page/Item:Sentient_Jewel)Ordinary personality: Hopeful, Inquisitive, Resolute+ 1 alternate source"
+    },
+    {
+      "component": "[Spark of Dream](https://ddowiki.com/page/Item:Spark_of_Dream)Prerequisite",
+      "category": "Prerequisite",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "20",
+      "acquisition": "Secrets of the Artificers [Legendary Lord of Blades](https://ddowiki.com/page/Sentient_Weapon)Legendary raid drop+ 4 alternate source s"
+    },
+    {
+      "component": "[Spark of Logic](https://ddowiki.com/page/Item:Spark_of_Logic)Prerequisite",
+      "category": "Prerequisite",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "20",
+      "acquisition": "Sinister Secret of Saltmarsh [Sinister Secret of Saltmarsh (Legendary)](<https://ddowiki.com/page/Sinister_Secret_of_Saltmarsh_(Legendary)>)Elite or True Elite"
+    },
+    {
+      "component": "[Spark of Memory](https://ddowiki.com/page/Item:Spark_of_Memory)Prerequisite",
+      "category": "Prerequisite",
+      "host": "BowLegendary Demogorgon's Sinew",
+      "minimum_level": "20",
+      "acquisition": "White Plume Mountain and Other Tales [White Plume Mountain](https://ddowiki.com/page/White_Plume_Mountain)Legendary drop+ 1 alternate source"
+    }
+  ],
+  "reported_contributors": {
+    "Ranged Power": [
+      {
+        "value": 15,
+        "type": "Artifact",
+        "source": "Temple’s Monolith"
+      },
+      {
+        "value": 15,
+        "type": "Profane",
+        "source": "Lunar Ranged Power"
+      },
+      {
+        "value": 14,
+        "type": "Enhancement",
+        "source": "Topaz Ranged Power"
+      }
+    ],
+    "Doubleshot": [
+      {
+        "value": 9,
+        "type": "Enhancement",
+        "source": "Coldlight craft"
+      },
+      {
+        "value": 5,
+        "type": "Insight",
+        "source": "Coldlight native"
+      },
+      {
+        "value": 3,
+        "type": "Quality",
+        "source": "Unnatural Accuracy ring"
+      },
+      {
+        "value": 3,
+        "type": "Profane",
+        "source": "Volley native"
+      },
+      {
+        "value": 15,
+        "type": "Artifact",
+        "source": "Solar Doubleshot"
+      }
+    ],
+    "Sneak Attack Dice": [
+      {
+        "value": 2,
+        "type": "Profane",
+        "source": "Vest Silencer craft"
+      },
+      {
+        "value": 3,
+        "type": "Artifact",
+        "source": "Solar Sneak Attack Dice"
+      }
+    ],
+    "Imbue Dice": [
+      {
+        "value": 3,
+        "type": "Artifact",
+        "source": "Solar Imbuement"
+      },
+      {
+        "value": 1,
+        "type": "Enhancement",
+        "source": "Emerald of Arcane Empowerment"
+      }
+    ],
+    "Deception": [
+      {
+        "value": 12,
+        "type": "Enhancement",
+        "source": "Ophael native"
+      },
+      {
+        "value": 6,
+        "type": "Insight",
+        "source": "Ophael native"
+      }
+    ],
+    "Deadly": [
+      {
+        "value": 12,
+        "type": "Competence",
+        "source": "Topaz Damage"
+      },
+      {
+        "value": 4,
+        "type": "Quality",
+        "source": "Divinity native"
+      },
+      {
+        "value": 3,
+        "type": "Legendary",
+        "source": "Divinity native"
+      },
+      {
+        "value": 4,
+        "type": "Profane",
+        "source": "Lunar Weapon Damage"
+      },
+      {
+        "value": 4,
+        "type": "Artifact",
+        "source": "Solar Damage"
+      }
+    ],
+    "Seeker": [
+      {
+        "value": 15,
+        "type": "Enhancement",
+        "source": "Ophael native"
+      },
+      {
+        "value": 7,
+        "type": "Insight",
+        "source": "Rocard native"
+      },
+      {
+        "value": 5,
+        "type": "Exceptional",
+        "source": "Warblade helm"
+      },
+      {
+        "value": 3,
+        "type": "Quality",
+        "source": "Vest Woeful craft"
+      }
+    ],
+    "Armor-Piercing": [
+      {
+        "value": 22,
+        "type": "Enhancement",
+        "source": "Art of Sabotage Vol. 3"
+      },
+      {
+        "value": 11,
+        "type": "Insight",
+        "source": "Rocard native"
+      },
+      {
+        "value": 5,
+        "type": "Legendary",
+        "source": "Vest Miserable craft"
+      }
+    ],
+    "Intelligence": [
+      {
+        "value": 16,
+        "type": "Enhancement",
+        "source": "Volley own-item craft correction"
+      },
+      {
+        "value": 7,
+        "type": "Insight",
+        "source": "Divinity craft"
+      },
+      {
+        "value": 3,
+        "type": "Quality",
+        "source": "Rocard craft"
+      },
+      {
+        "value": 4,
+        "type": "Profane",
+        "source": "Lunar Intelligence"
+      },
+      {
+        "value": 2,
+        "type": "Festive",
+        "source": "Festive Intelligence"
+      },
+      {
+        "value": 1,
+        "type": "Exceptional",
+        "source": "Globe"
+      }
+    ],
+    "Accuracy": [
+      {
+        "value": 24,
+        "type": "Competence",
+        "source": "Sapphire Accuracy"
+      },
+      {
+        "value": 5,
+        "type": "Quality",
+        "source": "Coldlight craft"
+      },
+      {
+        "value": 4,
+        "type": "Morale",
+        "source": "Greater Heroism"
+      }
+    ],
+    "Constitution": [
+      {
+        "value": 15,
+        "type": "Enhancement",
+        "source": "Diamond Constitution"
+      },
+      {
+        "value": 7,
+        "type": "Insight",
+        "source": "Queen craft"
+      },
+      {
+        "value": 3,
+        "type": "Quality",
+        "source": "Ophael craft"
+      },
+      {
+        "value": 4,
+        "type": "Profane",
+        "source": "Lunar Constitution"
+      },
+      {
+        "value": 2,
+        "type": "Festive",
+        "source": "Festive Constitution"
+      },
+      {
+        "value": 1,
+        "type": "Exceptional",
+        "source": "Globe"
+      }
+    ],
+    "Physical Sheltering": [
+      {
+        "value": 41,
+        "type": "Enhancement",
+        "source": "Queen native"
+      },
+      {
+        "value": 21,
+        "type": "Insight",
+        "source": "Compass native"
+      },
+      {
+        "value": 11,
+        "type": "Quality",
+        "source": "Compass native"
+      },
+      {
+        "value": 30,
+        "type": "Profane",
+        "source": "Lunar Physical Protection"
+      },
+      {
+        "value": 30,
+        "type": "Artifact",
+        "source": "Temple’s Monolith"
+      }
+    ],
+    "Magical Sheltering": [
+      {
+        "value": 41,
+        "type": "Enhancement",
+        "source": "Queen native"
+      },
+      {
+        "value": 21,
+        "type": "Insight",
+        "source": "Compass native"
+      },
+      {
+        "value": 11,
+        "type": "Quality",
+        "source": "Compass native"
+      }
+    ],
+    "Fortification": [
+      {
+        "value": 160,
+        "type": "Enhancement",
+        "source": "Vest Plating craft"
+      },
+      {
+        "value": 84,
+        "type": "Insight",
+        "source": "Queen native"
+      }
+    ],
+    "Healing Amplification": [
+      {
+        "value": 63,
+        "type": "Competence",
+        "source": "Healing Amplification augment; conditional procurement"
+      },
+      {
+        "value": 15,
+        "type": "Enhancement",
+        "source": "Crown of Summer"
+      }
+    ],
+    "Spellcraft": [
+      {
+        "value": 22,
+        "type": "Competence",
+        "source": "Spellcraft Diamond"
+      },
+      {
+        "value": 10,
+        "type": "Insight",
+        "source": "Eyes native"
+      },
+      {
+        "value": 3,
+        "type": "Luck",
+        "source": "Good Luck"
+      },
+      {
+        "value": 4,
+        "type": "Morale",
+        "source": "Greater Heroism"
+      }
+    ],
+    "False Life": [
+      {
+        "value": 60,
+        "type": "Enhancement",
+        "source": "False Life sapphire"
+      },
+      {
+        "value": 48,
+        "type": "Vitality",
+        "source": "Ravil’s Book"
+      }
+    ],
+    "Reflex Save": [
+      {
+        "value": 13,
+        "type": "Resistance",
+        "source": "Queen native"
+      },
+      {
+        "value": 6,
+        "type": "Insight",
+        "source": "Riposte"
+      },
+      {
+        "value": 2,
+        "type": "Quality",
+        "source": "Warblade helm"
+      },
+      {
+        "value": 3,
+        "type": "Luck",
+        "source": "Good Luck"
+      },
+      {
+        "value": 4,
+        "type": "Morale",
+        "source": "Greater Heroism"
+      }
+    ],
+    "Fortitude Save": [
+      {
+        "value": 13,
+        "type": "Resistance",
+        "source": "Queen native"
+      },
+      {
+        "value": 7,
+        "type": "Insight",
+        "source": "Compass native"
+      },
+      {
+        "value": 2,
+        "type": "Quality",
+        "source": "Warblade helm"
+      },
+      {
+        "value": 3,
+        "type": "Luck",
+        "source": "Good Luck"
+      },
+      {
+        "value": 4,
+        "type": "Morale",
+        "source": "Greater Heroism"
+      }
+    ],
+    "Will Save": [
+      {
+        "value": 13,
+        "type": "Resistance",
+        "source": "Queen native"
+      },
+      {
+        "value": 6,
+        "type": "Insight",
+        "source": "Riposte"
+      },
+      {
+        "value": 2,
+        "type": "Quality",
+        "source": "Warblade helm"
+      },
+      {
+        "value": 3,
+        "type": "Luck",
+        "source": "Good Luck"
+      },
+      {
+        "value": 4,
+        "type": "Morale",
+        "source": "Greater Heroism"
+      }
+    ],
+    "Ranged Alacrity": [
+      {
+        "value": 20,
+        "type": "Enhancement",
+        "source": "Volley native"
+      }
+    ],
+    "Spot": [
+      {
+        "value": 22,
+        "type": "Competence",
+        "source": "Spot Diamond"
+      },
+      {
+        "value": 3,
+        "type": "Luck",
+        "source": "Good Luck"
+      },
+      {
+        "value": 4,
+        "type": "Morale",
+        "source": "Greater Heroism"
+      }
+    ],
+    "Dodge": [
+      {
+        "value": 16,
+        "type": "Enhancement",
+        "source": "Dodge sapphire"
+      }
+    ],
+    "Wisdom": [
+      {
+        "value": 15,
+        "type": "Enhancement",
+        "source": "Wisdom Diamond"
+      },
+      {
+        "value": 2,
+        "type": "Festive",
+        "source": "Festive Wisdom"
+      },
+      {
+        "value": 2,
+        "type": "Profane",
+        "source": "Epic Litany essence"
+      },
+      {
+        "value": 1,
+        "type": "Exceptional",
+        "source": "Globe"
+      }
+    ],
+    "Corrosion": [
+      {
+        "value": 30,
+        "type": "Artifact",
+        "source": "Temple’s Monolith"
+      }
+    ],
+    "Acid Lore": [
+      {
+        "value": 22,
+        "type": "Equipment",
+        "source": "Eyes native"
+      }
+    ],
+    "Glaciation": [
+      {
+        "value": 169,
+        "type": "Equipment",
+        "source": "Volley native"
+      }
+    ],
+    "Magnetism": [
+      {
+        "value": 169,
+        "type": "Equipment",
+        "source": "Volley native"
+      }
+    ],
+    "Freedom of Movement": [
+      {
+        "value": 1,
+        "type": "Presence",
+        "source": "Queen native"
+      }
+    ],
+    "Fear Immunity": [
+      {
+        "value": 1,
+        "type": "Presence",
+        "source": "Fear Immunity topaz"
+      }
+    ],
+    "Blindness Immunity": [
+      {
+        "value": 1,
+        "type": "Presence",
+        "source": "Blindness Immunity topaz"
+      }
+    ],
+    "Improved Deception": [
+      {
+        "value": 22,
+        "type": "Enhancement",
+        "source": "Rocard native; effect magnitude is not uptime"
+      }
+    ],
+    "Paralyzing": [
+      {
+        "value": 1,
+        "type": "Presence",
+        "source": "Sinew native; DC117 and immunity dependent"
+      }
+    ],
+    "Disable Device": [
+      {
+        "value": 3,
+        "type": "Luck",
+        "source": "Good Luck"
+      },
+      {
+        "value": 4,
+        "type": "Morale",
+        "source": "Greater Heroism"
+      }
+    ],
+    "Search": [
+      {
+        "value": 3,
+        "type": "Luck",
+        "source": "Good Luck"
+      },
+      {
+        "value": 4,
+        "type": "Morale",
+        "source": "Greater Heroism"
+      }
+    ],
+    "Open Lock": [
+      {
+        "value": 3,
+        "type": "Luck",
+        "source": "Good Luck"
+      },
+      {
+        "value": 4,
+        "type": "Morale",
+        "source": "Greater Heroism"
+      }
+    ],
+    "Sneak Attack Damage": [],
+    "Damage to helpless enemies": [],
+    "Conditioning": [],
+    "MRR Cap": [],
+    "Dodge Cap": [],
+    "Maximum Dexterity Bonus": [],
+    "Acid Intensity": [],
+    "Ice Lore": [],
+    "Ice Intensity": [],
+    "Lightning Lore": [],
+    "Lightning Intensity": [],
+    "Combustion": [],
+    "Fire Lore": [],
+    "Fire Intensity": [],
+    "Universal Spell Power": [],
+    "Universal Spell Lore": []
+  },
+  "reported_overlap_notes": [
+    "Crown of Summer Enhancement Ranged Power 5 overlaps Topaz Enhancement 14.",
+    "Earth and Sky Insight PRR17 overlaps Compass Insight21.",
+    "Epic Litany Profane ability2 overlaps Lunar Profane4 for INT and CON.",
+    "Repeated Greater Marksmanship sources are presence effects, not additive numeric bonuses.",
+    "Rocard Improved Deception22 is not added to Ophael numerical Deception18.",
+    "Source-reported Temple Monolith is the sole active ordinary gear set; Tempest is not activated.",
+    "Zero Sneak Attack Damage is a normalized model field, not absence of Ophael qualifying flat sneak damage. Zero cap/MDB fields are modeled contributions, not actual armor MDB or character caps. Zero spell fields exclude Spellcraft, filigrees and all character sources."
+  ]
+}

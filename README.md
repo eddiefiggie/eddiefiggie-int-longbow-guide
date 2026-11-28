@@ -6,7 +6,7 @@ A complete plan for one Dungeons & Dragons Online character: an Intelligence-bas
 
 Source-backed claims name their [DDO wiki](https://ddowiki.com) pages; model-only arithmetic, relayed observations and missing evidence are distinguished in the Guide and audit. Judgment calls are labelled *build decision*. Written for Update 82.0.1.
 
-The selected gear update, first published in **11-18-26.4**, covers the selected level-15, level-20 and Sinew–Rocard endgame recipes. Its current modeled endgame ledger is reconstructed from a companion report, not the original solver object or an archive replay. Previous source-qualified calculations below remain historical and do not certify the new selection. See the [source access and verification record](evidence/gear-recipes-2026-11-18.json).
+The **28 November hybrid draft** replaces the endgame selection and updates the selected enhancement/destiny purchases. Level-15 and level-20 recipes remain unchanged. The current gear record distinguishes transferred model results, retained source evidence, proposed filigrees and source checks that could not be completed. It is not a full-character DPS model or an in-game validation. See the [integration record](evidence/hybrid-integration-2026-11-28.json). Previous published selections and their evidence remain historical.
 
 ## Layout
 
@@ -22,12 +22,13 @@ The selected gear update, first published in **11-18-26.4**, covers the selected
 | `tools/chains_type_proofs.py` | Exact Wiki/Nexus recipe bindings for the two selected Chains type definitions, preserving missing numeric fields and source limits |
 | `tools/wisdom_ability_proofs.py` | Eight exact WIS/CON definition bindings, four named pairs and complete-family safeguards that retain the conflicting Skull |
 | `tools/wisdom_doubleshot_proofs.py` | One selected Quickblade definition, six exact native Doubleshot pairs and five-member family/applicability safeguards |
-| `tools/stacking_audit.py` | Historical Calamitous/Yeenoghu source-gated arithmetic; its default ledger does not describe Sinew–Rocard |
-| `tools/sinew_rocard.py` | Current report-derived recipe and audit renderer; validates transcription, not mechanics or optimizer replay |
+| `tools/stacking_audit.py` | Historical Calamitous/Yeenoghu source-gated arithmetic; its default ledger does not describe the current hybrid |
+| `tools/sinew_rocard.py` | Historical Sinew–Rocard report renderer |
+| `tools/hybrid_loadout.py` | Current hybrid recipe and audit renderer; separates transferred model contributions from mechanics validation |
 
 ## Related
 
-- [DDO Loadout Optimizer](https://eddiefiggie.github.io/ddo-loadout-optimizer/) — the gear solver; the previous exact query and practical manual refinements remain in the historical [Wisdom loadout record](docs/knowledge-base/WISDOM-ARTIFACT-LOADOUT.md); the current report-derived recipe, complete embedded query and 37 analysis cuts are in [selection.json](tools/fixtures/wisdom-loadout/selection.json)
+- [DDO Loadout Optimizer](https://eddiefiggie.github.io/ddo-loadout-optimizer/) — the gear solver; the previous exact query and practical manual refinements remain in the historical [Wisdom loadout record](docs/knowledge-base/WISDOM-ARTIFACT-LOADOUT.md); the current hybrid recipe is in [selection.json](tools/fixtures/wisdom-loadout/selection.json); the preceding report query and 37 analysis cuts remain historical evidence
 - [ddo-gear-planner](https://github.com/eddiefiggie/ddo-gear-planner) — item and crafting data
 
 ## Updating

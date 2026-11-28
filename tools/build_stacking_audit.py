@@ -285,6 +285,10 @@ def validate_guide(html,data):
 
 def main():
     chosen = load_selection()
+    if chosen.get('schema') == 'hybrid-transfer-v1':
+        from hybrid_loadout import build_audit
+        build_audit(chosen)
+        return
     if chosen.get('schema') == 'sinew-rocard-report-v1':
         from sinew_rocard import build_audit
         build_audit(chosen)

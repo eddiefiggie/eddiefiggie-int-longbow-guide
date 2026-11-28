@@ -1,0 +1,37 @@
+{
+  "status": "implementation in progress; not released",
+  "repository": "eddiefiggie/eddiefiggie-int-longbow-guide",
+  "authorization": "Parent transferred the owner's explicit request to implement the specified build updates and replace endgame gear; fresh branch, draft PR and remote sync authorized; merge and publication excluded.",
+  "startup": {
+    "evidence_status": "task-reported observations; not an independent startup audit",
+    "inspection": "bounded local read-only directory and Git metadata inspection, git status, remote identity, rev-parse HEAD and branch",
+    "initial_head": "0dda5596178a246ea56e44f45bdab921d16d681f",
+    "initial_branch": "work",
+    "initial_worktree": "clean",
+    "approved_base": "6a2df06c585daac2ee00b567fc29c7a87a24e36a",
+    "initial_result": "stale checkout; explicit task instruction authorized remote sync",
+    "authorized_sync": "git fetch origin main; fetched SHA exactly matched the immutable approved base; created fresh isolated branch at that SHA before edits",
+    "working_branch": "feat/hybrid-build-20261128",
+    "implementation_gate": "PASS after explicitly authorized sync; original startup discrepancy retained"
+  },
+  "source_boundaries": [
+    "The parent reports independently replaying 54 optimal native solver stages using a dataset with SHA prefix 52a3974e; this task has not replayed that solver and does not possess a complete dataset hash.",
+    "The transferred manifest was truncated in the augment section. Read-only Library access to the saved component catalog recovered all 83 component identities, hosts, levels and primary acquisition entries; private progress, access details and ownership data are excluded from repository evidence.",
+    "The catalog projection does not expose all expanded stat panels or alternate acquisition details. Retained evidence and explicit transferred values are distinguished from newly observed Wiki content.",
+    "Direct Wiki web requests on 2026-11-28 for Shiradi Champion, Sentient Weapon/Filigrees and Stack failed with restricted-URL or robots responses. These failed checks do not establish current source verification.",
+    "Gear model contributions exclude the separate proposed 15-filigree layout, optional unmodeled quiver, character ranks, feats, enhancements and destiny contributions.",
+    "No in-game activation, universal stacking proof or global DPS certification is claimed. Healing Amplification +63 procurement remains conditional."
+  ],
+  "policy_review": {
+    "coordination_policy_blob": "0564ad10893cf6d1a4a4b02d09713a95ce632cd2",
+    "handoff_template_blob": "d7b32c5abadc434ae81a73e4946af410ed329a77",
+    "method": "GitHub connector read after shell GitHub API returned Forbidden"
+  },
+  "verification": {
+    "builders": "All four documented builders completed successfully; generated snapshot11-28-26.1",
+    "focused_tests": "63 preservation/current/source/snapshot checks passed; separate hybrid prose2, build4 and recipe6 checks passed; counts overlap and are not summed",
+    "full_suite": "Running; final outcome to be recorded in draft PR",
+    "rendering": "System Chromium via permitted local HTTP:1440 desktop and390 mobile, no page-width overflow, zero broken images. Screenshots inspected. A4 guide PDF127 pages generated; selected recipe page inspected; one-page heroic crafting PDF inspected. Full127-page pagination not reviewed. Initial bundled-browser and file-scheme routes failed; no browser policy changed.",
+    "hosted_ci": "Pending draft PR"
+  }
+}

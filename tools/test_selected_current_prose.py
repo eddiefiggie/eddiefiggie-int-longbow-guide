@@ -1,6 +1,7 @@
+# Historical Sinew–Rocard prose at the exact approved predecessor.
 """Current recipe prose versus reported ledger; not game-mechanics certification."""
 import json
-from pathlib import Path
+from hybrid_preservation import HistoricalPath as Path
 import unittest
 from test_lamordia_handling import Document, Node, norm
 ROOT=Path(__file__).resolve().parents[1]

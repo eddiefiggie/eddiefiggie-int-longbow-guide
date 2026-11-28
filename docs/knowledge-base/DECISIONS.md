@@ -4,6 +4,14 @@ The [Guide](../../index.html) is the reference for selected feats, class routes,
 
 The [A-074 Queen of Rot BASIC recipe](A-074-QUEEN-BASIC.md) remains the historical comparison baseline, preserved in build 11-09-26.5. Its relayed source limitations are not repaired merely because Queen remains in the new outfit. An owner-selected recipe is not a source-certified or globally optimal build.
 
+## Approved hybrid and build update — 28 November 2026
+
+The owner requested the specified enhancement/destiny updates and replacement of the published endgame gear. The approved immutable base is `6a2df06c585daac2ee00b567fc29c7a87a24e36a`; explicit remote sync, a fresh isolated branch and a draft PR are authorized. Merge and publication remain excluded from this task.
+
+The selected 80 AP layout is 41 Horizon Walker / 15 Deepwood Stalker / 14 Harper / 10 Arcane Archer. Elemental Damage replaces two Thrill of the Hunt ranks. Flickering Fingers replaces Whirling Wrists at the same destiny cost. Patience remains the default; Epic Precision is a conditional offensive alternative requiring a target-specific comparison. Optional Metalline, destiny-feat and Scion alternatives remain conditional rather than simultaneous selected benefits.
+
+The hybrid retains exactly one Minor Artifact, distinct rings and Paralyzing. Festive ability diamonds are the only event exception; no augment-set bonus is selected. The 13-item model does not select a quiver. Proposed filigrees and optional quiver utility stay outside gear totals. Level-15/20 recipes and unrelated class-life choices remain unchanged. Transferred solver results and retained Wiki evidence are not independent in-game validation. See the [integration record](../../evidence/hybrid-integration-2026-11-28.json).
+
 ## Selected recipe draft — 18 November 2026
 
 The owner approved one bounded draft PR for the final level-15 Wallwatch, level-20 University and level-36 Sinew–Rocard recipes. Isolated work, delegation, commits and the draft PR are authorized; merge and deployment are not. The immutable base is `96e937aa57171be6a211136d50e01050b19cb744`.

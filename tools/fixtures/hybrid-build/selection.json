@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "status": "selected recommendation; mechanics source limitations apply",
+  "base_commit": "6a2df06c585daac2ee00b567fc29c7a87a24e36a",
+  "ap_final": {
+    "HW": 41,
+    "DWS": 15,
+    "Harper": 14,
+    "AA": 10
+  },
+  "dp_final": {
+    "Shiradi": 35,
+    "Shadowdancer": 27,
+    "Fatesinger": 14
+  },
+  "ap_milestones": [
+    {
+      "level": 1,
+      "trees": {
+        "HW": 0,
+        "DWS": 0,
+        "Harper": 3,
+        "AA": 0
+      },
+      "bank": 1
+    },
+    {
+      "level": 2,
+      "trees": {
+        "HW": 0,
+        "DWS": 0,
+        "Harper": 7,
+        "AA": 0
+      },
+      "bank": 1
+    },
+    {
+      "level": 3,
+      "trees": {
+        "HW": 0,
+        "DWS": 0,
+        "Harper": 12,
+        "AA": 0
+      },
+      "bank": 0
+    },
+    {
+      "level": 4,
+      "trees": {
+        "HW": 0,
+        "DWS": 1,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 5,
+      "trees": {
+        "HW": 0,
+        "DWS": 5,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 6,
+      "trees": {
+        "HW": 0,
+        "DWS": 9,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 7,
+      "trees": {
+        "HW": 1,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 8,
+      "trees": {
+        "HW": 5,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 9,
+      "trees": {
+        "HW": 9,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 10,
+      "trees": {
+        "HW": 13,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 11,
+      "trees": {
+        "HW": 17,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 12,
+      "trees": {
+        "HW": 21,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 13,
+      "trees": {
+        "HW": 25,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 14,
+      "trees": {
+        "HW": 29,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 15,
+      "trees": {
+        "HW": 33,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 16,
+      "trees": {
+        "HW": 37,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 3
+      },
+      "bank": 0
+    },
+    {
+      "level": 17,
+      "trees": {
+        "HW": 39,
+        "DWS": 12,
+        "Harper": 12,
+        "AA": 5
+      },
+      "bank": 0
+    },
+    {
+      "level": 18,
+      "trees": {
+        "HW": 40,
+        "DWS": 15,
+        "Harper": 12,
+        "AA": 5
+      },
+      "bank": 0
+    },
+    {
+      "level": 19,
+      "trees": {
+        "HW": 40,
+        "DWS": 15,
+        "Harper": 12,
+        "AA": 8
+      },
+      "bank": 1
+    },
+    {
+      "level": 20,
+      "trees": {
+        "HW": 41,
+        "DWS": 15,
+        "Harper": 14,
+        "AA": 10
+      },
+      "bank": 0
+    }
+  ],
+  "changed_purchases": [
+    {
+      "level": 17,
+      "tree": "AA",
+      "purchase": "Awareness ranks 1\u20132",
+      "cost": 2,
+      "spent_before": 3,
+      "required_spend": 1
+    },
+    {
+      "level": 19,
+      "tree": "AA",
+      "purchase": "Awareness rank 3",
+      "cost": 1,
+      "spent_before": 5,
+      "required_spend": 1
+    },
+    {
+      "level": 19,
+      "tree": "AA",
+      "purchase": "Elemental Damage",
+      "cost": 2,
+      "spent_before": 6,
+      "required_spend": 5,
+      "requires": "Elemental Arrows at level4; Ranger2"
+    },
+    {
+      "level": 20,
+      "tree": "AA",
+      "purchase": "Morphic Arrows",
+      "cost": 1,
+      "spent_before": 8,
+      "required_spend": 5,
+      "requires": "Arcane Archer; Ranger3"
+    },
+    {
+      "level": 20,
+      "tree": "AA",
+      "purchase": "Elemental Inferno",
+      "cost": 1,
+      "spent_before": 9,
+      "required_spend": 5
+    }
+  ],
+  "destiny_change": {
+    "level": 27,
+    "tree": "Shiradi",
+    "remove": "Whirling Wrists 3",
+    "select": "Flickering Fingers 3",
+    "cost": 3,
+    "spent_before": 26,
+    "listed_progression": 10,
+    "tier_gate": 20,
+    "required_level": 26
+  },
+  "imbue": {
+    "gear_bonus": 4,
+    "scion_bonus": 1,
+    "aa_bonus": 2,
+    "shiradi_bonus": 3,
+    "base": 1,
+    "neutral_bonus": 10,
+    "neutral_active": 11,
+    "optional_filigree_bonus": 2,
+    "stay_loud_bonus_thresholds": [
+      7,
+      14
+    ],
+    "chaotic_additional": 2,
+    "chaotic_bonus": 12,
+    "chaotic_active": 13,
+    "optional_neutral_bonus": 12,
+    "optional_neutral_active": 13,
+    "optional_chaotic_bonus": 14,
+    "optional_chaotic_active": 15
+  },
+  "sources": [
+    {
+      "url": "https://ddowiki.com/page/Arcane_Archer_enhancements",
+      "observed": "2026-11-28",
+      "retrieval": "web cached page; cache age shown 2.4 years; revision unavailable",
+      "directly_supported": [
+        "Elemental Damage costs2 AP, gives2 bonus imbue dice and5 Universal Spell Power",
+        "Tier2 progression5 requires Ranger2 and Elemental Arrows",
+        "Morphic core costs1 AP, progression5 and Ranger3"
+      ]
+    },
+    {
+      "url": "https://ddowiki.com/page/Shiradi_Champion",
+      "observed": "2026-11-28",
+      "retrieval": "web restricted/robots; direct HTTP202 empty response",
+      "status": "supplied task report only; no fresh verification"
+    },
+    {
+      "url": "https://ddowiki.com/page/Harbinger_of_Chaos",
+      "observed": "2026-11-28",
+      "retrieval": "web failed",
+      "status": "supplied task report: +2 bonus dice while Chaotic; direct verification unavailable"
+    }
+  ],
+  "dp_milestones": [
+    {
+      "level": 20,
+      "trees": {
+        "Shiradi": 12,
+        "Shadowdancer": 0,
+        "Fatesinger": 0
+      },
+      "bank": 0
+    },
+    {
+      "level": 21,
+      "trees": {
+        "Shiradi": 16,
+        "Shadowdancer": 0,
+        "Fatesinger": 0
+      },
+      "bank": 0
+    },
+    {
+      "level": 22,
+      "trees": {
+        "Shiradi": 16,
+        "Shadowdancer": 0,
+        "Fatesinger": 3
+      },
+      "bank": 1
+    },
+    {
+      "level": 23,
+      "trees": {
+        "Shiradi": 20,
+        "Shadowdancer": 0,
+        "Fatesinger": 3
+      },
+      "bank": 1
+    },
+    {
+      "level": 24,
+      "trees": {
+        "Shiradi": 22,
+        "Shadowdancer": 0,
+        "Fatesinger": 6
+      },
+      "bank": 0
+    },
+    {
+      "level": 25,
+      "trees": {
+        "Shiradi": 22,
+        "Shadowdancer": 0,
+        "Fatesinger": 10
+      },
+      "bank": 0
+    },
+    {
+      "level": 26,
+      "trees": {
+        "Shiradi": 26,
+        "Shadowdancer": 0,
+        "Fatesinger": 10
+      },
+      "bank": 0
+    },
+    {
+      "level": 27,
+      "trees": {
+        "Shiradi": 29,
+        "Shadowdancer": 0,
+        "Fatesinger": 11
+      },
+      "bank": 0
+    },
+    {
+      "level": 28,
+      "trees": {
+        "Shiradi": 29,
+        "Shadowdancer": 1,
+        "Fatesinger": 14
+      },
+      "bank": 0
+    },
+    {
+      "level": 29,
+      "trees": {
+        "Shiradi": 29,
+        "Shadowdancer": 5,
+        "Fatesinger": 14
+      },
+      "bank": 0
+    },
+    {
+      "level": 30,
+      "trees": {
+        "Shiradi": 33,
+        "Shadowdancer": 5,
+        "Fatesinger": 14
+      },
+      "bank": 0
+    },
+    {
+      "level": 31,
+      "trees": {
+        "Shiradi": 35,
+        "Shadowdancer": 7,
+        "Fatesinger": 14
+      },
+      "bank": 0
+    },
+    {
+      "level": 32,
+      "trees": {
+        "Shiradi": 35,
+        "Shadowdancer": 11,
+        "Fatesinger": 14
+      },
+      "bank": 0
+    },
+    {
+      "level": 33,
+      "trees": {
+        "Shiradi": 35,
+        "Shadowdancer": 15,
+        "Fatesinger": 14
+      },
+      "bank": 0
+    },
+    {
+      "level": 34,
+      "trees": {
+        "Shiradi": 35,
+        "Shadowdancer": 19,
+        "Fatesinger": 14
+      },
+      "bank": 0
+    },
+    {
+      "level": 35,
+      "trees": {
+        "Shiradi": 35,
+        "Shadowdancer": 23,
+        "Fatesinger": 14
+      },
+      "bank": 0
+    },
+    {
+      "level": 36,
+      "trees": {
+        "Shiradi": 35,
+        "Shadowdancer": 27,
+        "Fatesinger": 14
+      },
+      "bank": 0
+    }
+  ]
+}

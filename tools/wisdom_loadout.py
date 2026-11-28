@@ -103,6 +103,9 @@ def aggregate(data):
 
 
 def validate(data):
+    if data.get('schema') == 'hybrid-transfer-v1':
+        from hybrid_loadout import validate as hybrid_route
+        return hybrid_route(data)
     if data.get('schema') == 'sinew-rocard-report-v1':
         from sinew_rocard import validate as report_route
         return report_route(data)
@@ -529,6 +532,9 @@ def render_crafting_qualification(ledger=None, *, compact=False):
 
 
 def render_recipe(data):
+    if data.get('schema') == 'hybrid-transfer-v1':
+        from hybrid_loadout import render_recipe as hybrid_route
+        return hybrid_route(data)
     if data.get('schema') == 'sinew-rocard-report-v1':
         from sinew_rocard import render_recipe as report_route
         return report_route(data)
@@ -620,6 +626,9 @@ def render_recipe(data):
 
 
 def render_priorities(data):
+    if data.get('schema') == 'hybrid-transfer-v1':
+        from hybrid_loadout import render_priorities as hybrid_route
+        return hybrid_route(data)
     if data.get('schema') == 'sinew-rocard-report-v1':
         from sinew_rocard import render_priorities as report_route
         return report_route(data)
@@ -675,6 +684,9 @@ def render_priorities(data):
 
 
 def render_onepage_rows(data):
+    if data.get('schema') == 'hybrid-transfer-v1':
+        from hybrid_loadout import render_onepage_rows as hybrid_route
+        return hybrid_route(data)
     if data.get('schema') == 'sinew-rocard-report-v1':
         from sinew_rocard import render_onepage_rows as report_route
         return report_route(data)
@@ -717,4 +729,7 @@ def replace_blocks(html, data):
         left, right = html.index(start), html.index(end)
         _require(left < right, 'Reversed markers: ' + kind)
         html = html[:left + len(start)] + '\n' + renderers[kind](data) + '\n' + html[right:]
+    if data.get('schema') == 'hybrid-transfer-v1':
+        from hybrid_loadout import replace_acquisition
+        html = replace_acquisition(html, data)
     return html

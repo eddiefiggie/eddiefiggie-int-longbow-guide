@@ -3,6 +3,26 @@
 This log records source checks against the named DDO wiki pages and internal consistency reviews, with the scope and evidence stated for each entry. Internal reviews do not certify game mechanics. Corrections are listed, not hidden. Found a number that does not match its page? Open an issue with the line and the page.
 
 
+## Hybrid build and endgame draft — 28 November 2026
+
+The selected hybrid replaces endgame gear; level15/20 recipes stay unchanged.
+AP80 now uses41HW/15DWS/14Harper/10AA; Elemental Damage replaces two Thrill
+ranks. Flickering Fingers replaces Whirling Wrists at unchanged DP cost.
+Patience remains default with Epic Precision a conditional challenger.
+The maintained manifests and generated outputs distinguish transferred gear
+contributions, proposed filigrees and character bonuses. Fresh Wiki access was
+limited; dated AA evidence and failed source requests are explicitly recorded.
+No optimizer replay, in-game activation or global DPS certification is claimed.
+
+All four builders and63 focused preservation/current/source/snapshot checks
+passed. Separate hybrid prose, build and recipe checks also passed. The full
+suite and exact-head CI remain pending here; their final outcomes belong to
+the draft PR. Headless system Chromium via local HTTP showed no whole-page
+overflow at1440/390px and no broken images. Selected desktop/mobile captures,
+the selected recipe print page and one-page crafting print were inspected;
+not all127 guide PDF pages were reviewed. No merge or deployment was performed.
+See the [integration receipt](evidence/hybrid-integration-2026-11-28.json).
+
 ## Early-gear CI repair — build 11-18-26.4
 
 Actual job135001628871 for run44360892651 at e36ae8b ran624 tests in829.333s
