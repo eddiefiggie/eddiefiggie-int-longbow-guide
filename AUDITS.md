@@ -1,5 +1,9 @@
 # Audit log
 
+## Chords of Fate explanation — candidate 11-28-26.4
+
+Added a short charge/consumer explanation beside the unchanged 14-point Fatesinger table. The [source receipt](evidence/chords-of-fate-2026-11-28.json) records the coordinating reviewer’s direct internal-Chrome observation at 18:50 UTC on 28 November, separately from this task’s implementation checks. Master the Acoustics rank 3 remains selected; Very Very Vocal remains unselected. Ranged Arrow receives no invented Sonic-damage benefit. Exact-head validation is reported in the draft PR; no deployment is asserted here.
+
 ## Editorial candidate 11-28-26.3
 
 Reading order, concise introductions and expandable references; no new mechanics research. The [claim ledger and review map](docs/knowledge-base/EDITORIAL-2026-11-28.md) distinguish literal retention, reviewed prose changes and browser measurements. All 57 tables and existing fragment IDs are retained. Exact-head checks are reported in the draft PR; this entry does not assert release or a future CI result.
