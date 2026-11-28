@@ -25,7 +25,7 @@ class EditorialStructure(unittest.TestCase):
  def setUp(self):self.html=(ROOT/'index.html').read_text();self.ledger=json.loads(LEDGER.read_text())
  def test_current_claims_tables_blocks_and_order(self):self.assertTrue(validate(self.html,self.ledger))
  def test_mutations_rejected(self):
-  for before,after in [('Rogue 1 / Ranger 9','Rogue 2 / Ranger 8'),('id="class-split"','id="lost-class-split"'),('Sapphire of Healing Amplification','Sapphire of Fake Healing'),('Nearly Complete choices are permanent','Nearly Complete choices are reversible')]:
+  for before,after in [('Rogue 1 / Ranger 9','Rogue 2 / Ranger 8'),('id="class-split"','id="lost-class-split"'),('Sapphire of Healing Amplification','Sapphire of Fake Healing'),('Nearly Complete choices are permanent','Nearly Complete choices are reversible'),('once per stationary period','repeatedly while stationary'),('up to 25 with this build’s Improved Archer’s Focus','up to 25 without Improved Archer’s Focus')]:
    self.assertIn(before,self.html)
    with self.subTest(before=before),self.assertRaises(AssertionError):validate(self.html.replace(before,after),self.ledger)
  def test_published_history_and_images_literal(self):
@@ -34,3 +34,13 @@ class EditorialStructure(unittest.TestCase):
   for text in ('id="reference-navigation"',"window.addEventListener('hashchange',revealHash)","window.addEventListener('beforeprint'","window.addEventListener('afterprint'",'d.open=s[1]'):
    if text=='d.open=s[1]':text='s[0].open=s[1]'
    self.assertIn(text,self.html)
+
+class FocusReviewReceipt(unittest.TestCase):
+ def test_relay_identity_and_scope(self):
+  d=json.loads(LEDGER.read_text());r=d['review_receipts'][0]
+  self.assertEqual(r['revision'],731528)
+  self.assertEqual(r['source'],'https://ddowiki.com/index.php?title=Precise_Shot&oldid=731528')
+  self.assertIn('relayed',r['observer']);self.assertIn('did not independently',r['access_boundary'])
+  html=(ROOT/'index.html').read_text()
+  self.assertIn('up to 25 with this build’s Improved Archer’s Focus',html)
+  self.assertIn('after 6 stationary seconds, once per stationary period',html)

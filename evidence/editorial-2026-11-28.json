@@ -1,7 +1,7 @@
 {
   "base_commit": "48dab2502140a90f64f989c4f487d004315b1273",
   "base_index_sha256": "d12319efd3b2a2d22ef3356e3cd44bab8191df85256e6eaf8a13c489f1d156ee",
-  "scope": "Editorial only; no mechanics recertification or new Wiki research. Existing source receipts retain their original boundaries.",
+  "scope": "Editorial update with the coordinating reviewer’s narrowly scoped, relayed Chrome clarification; no independent mechanics recertification. Existing source receipts retain their original boundaries.",
   "prose_changes": [
     {
       "kind": "prose",
@@ -118,9 +118,9 @@
     {
       "kind": "prose",
       "before": "<p><strong>Standing still, and where.</strong> Archer’s Focus does not start until you have been stationary for 3 seconds, adds a stack per hit to 25, and loses one stack per 3 seconds while you are moving or not shooting. Hunter’s Focus gives you 1d4+4 stacks back each time you have stood still for 6 seconds; the wiki’s own note says that because stacks fall off one every 3 seconds and this gives at least five every 6, “it’s possible to stutter-step with this enhancement and remain at near-maximum stacks, while still retaining mobility”. So the rule is not “never move”; it is “move once and far, then stop for six seconds”. Drifting left and right is the worst thing you can do: every second of it is a stack gone and a -4 to hit (the moving penalty Shot on the Run would remove). Jumping in place is not moving: “jumping while otherwise stationary is not considered moving for the purposes of accumulating stacks” (<a class=\"cite\" href=\"https://ddowiki.com/page/Archer%27s_Focus\">Archer’s Focus page</a>), so against archers and casters jump straight up and keep shooting at the apex. Before a pull, pick a spot with a long sightline and something solid behind you, shoot from there, and let the Marked target and the party come to you; Feywild Attunement keeps you “always in Point Blank range”, so distance costs you nothing and costs the enemy the walk.</p>",
-      "after": "<p><strong>Stand still when it is safe; reposition when it is not.</strong> Archer’s Focus starts after 3 stationary seconds, adds a stack per hit up to 25, and loses one stack per 3 seconds while moving or not shooting. Hunter’s Focus restores 1d4+4 stacks after 6 stationary seconds. That supports stutter-stepping: move to a useful position, then settle for six seconds. Movement also incurs -4 to hit without Shot on the Run. Jumping in place still allows stacks to build (<a class=\"cite\" href=\"https://ddowiki.com/page/Archer%27s_Focus\">Archer’s Focus</a>), so you can jump straight up while shooting at archers and casters. Before a pull, choose a long sightline with cover behind you. Feywild Attunement keeps you “always in Point Blank range”; you do not need to stand close to the target.</p>",
+      "after": "<p><strong>Stand still when it is safe; reposition when it is not.</strong> Archer’s Focus starts after 3 stationary seconds, adds a stack per hit up to 25 with this build’s Improved Archer’s Focus, and loses one stack per 3 seconds while moving or not shooting. Hunter’s Focus restores 1d4+4 stacks after 6 stationary seconds, once per stationary period. That supports stutter-stepping: move to a useful position, then settle for six seconds. Movement also incurs -4 to hit without Shot on the Run. Jumping in place still allows stacks to build (<a class=\"cite\" href=\"https://ddowiki.com/page/Archer%27s_Focus\">Archer’s Focus</a>), so you can jump straight up while shooting at archers and casters. Before a pull, choose a long sightline with cover behind you. Feywild Attunement keeps you “always in Point Blank range”; you do not need to stand close to the target.</p>",
       "canonical": "rotation-build-decision",
-      "reason": "Retain every distinct timing, stack count, movement penalty, stationary-jump rule and Point Blank range condition. Remove repeated quoted explanation and rhetoric; use explicit 3-second loss instead of inconsistent every-second paraphrase."
+      "reason": "Retain every distinct timing, stack count, movement penalty, stationary-jump rule and Point Blank range condition. Remove repeated quoted explanation and rhetoric; use explicit 3-second loss instead of inconsistent every-second paraphrase. Independent reviewer clarification: the 25-stack cap requires Improved Archer’s Focus; Hunter’s Focus applies once per stationary period. See relayed Chrome receipt."
     },
     {
       "kind": "metadata",
@@ -884,5 +884,24 @@
     "img/06-fatesinger.jpg": "f14f9e2a9a221558580e7fbdb744adc050e9002ed3fd58b2443514c0df693195",
     "img/07-arcane-archer.jpg": "8ded4ec8dd2b1ca94486893e363f8e5eff706b4acf9ba4159c3d1c95f37892b3",
     "img/cover.jpg": "b6f2728165dbba0af0bfe1bbbf66ebd4db4df5fd75aef4e42fb8a91ebad91185"
-  }
+  },
+  "review_receipts": [
+    {
+      "source": "https://ddowiki.com/index.php?title=Precise_Shot&oldid=731528",
+      "entry_page": "https://ddowiki.com/page/Archer%27s_Focus",
+      "revision": 731528,
+      "page_updated": "2026-11-22",
+      "observation_date": "2026-11-28",
+      "observer": "coordinating reviewer (root), direct internal Chrome observation relayed to implementation task",
+      "access_boundary": "This task did not independently open the page. The reviewer reported the Archer’s Focus redirect to Precise Shot and rendered revision. Not an in-game test.",
+      "reported_claims": [
+        "Archer’s Focus starts after 3 stationary seconds.",
+        "Stacks gained on damage normally cap at 15; Improved Archer’s Focus raises the cap to 25.",
+        "Decay is one stack per 3 seconds when moving or not attacking.",
+        "Hunter’s Focus grants 1d4+4 after 6 stationary seconds, once per stationary period.",
+        "Jumping while otherwise stationary permits stacks."
+      ],
+      "applied_scope": "Clarify the edited positioning paragraph’s 25-stack prerequisite and once-per-stationary-period condition only. Existing ability table already states both conditions."
+    }
+  ]
 }
