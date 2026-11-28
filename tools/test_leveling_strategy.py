@@ -33,7 +33,7 @@ class LevelingStrategy(unittest.TestCase):
   s=(ROOT/'index.html').read_text()
   for text in ('no incremental Doubleshot','no increase while Raven’s Eye is active','Keep Resistance +4','11.655','23.31'):
    self.assertIn(text,s)
-  for stale in ('All other sockets stay empty.','only the two rogue-skill augments below','Only the specified rogue-skill augments are selected.'):
+  for stale in ('Only two selected socket fills.', 'Every other socket is unfilled.', 'All other sockets stay empty.','only the two rogue-skill augments below','Only the specified rogue-skill augments are selected.'):
    self.assertNotIn(stale,s)
  def test_previous_snapshots_literal(self):
   for name,digest in baseline()['files'].items():
