@@ -17,7 +17,13 @@ def validate(html,ledger):
   assert len(blocks)==1 and digest(blocks[0])==expected,marker
  prose=Counter(digest(t) for t in re.findall(r'<(?:p|li)(?: [^>]*)?>.*?</(?:p|li)>',html,re.S))
  for key,count in ledger['protected_prose_counts'].items():assert prose[key]>=count, 'retained prose changed'
- for change in ledger['prose_changes']:assert change['after'] in html,change['canonical']
+ for change in ledger['prose_changes']:
+  expected=change['after']
+  if change['kind']=='metadata':
+   # Preserve the editorial wording while later releases advance the build.
+   from build_snapshot import current_build
+   expected=expected.replace('build 11-28-26.3','build '+current_build(html))
+  assert expected in html,change['canonical']
  for before,after in [('the-build-in-one-page','class-split'),('skills','levelling-roadmap'),('levelling-roadmap','playing-it'),('playing-it','gear'),('gear','past-life-priority'),('rotation-build-decision','abilities-explained')]:
   assert html.index('id="'+before+'"')<html.index('id="'+after+'"'), (before,after)
  return True

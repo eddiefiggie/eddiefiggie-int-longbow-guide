@@ -1,6 +1,8 @@
 # INT Longbow Guide
 
-Editorial candidate **11-28-26.3** reorganizes the selected guide around first steps, leveling and play, with advanced references kept accessible. Gear, AP/DP, feat choices and published snapshots are unchanged. See the [claim-preservation map and measurement method](docs/knowledge-base/EDITORIAL-2026-11-28.md). This candidate is not a deployment receipt.
+Candidate **11-28-26.4** adds a brief [Chords of Fate explanation](index.html#chords-of-fate) beside the Fatesinger allocation, using [relayed direct Chrome evidence](evidence/chords-of-fate-2026-11-28.json). Allocations and gear are unchanged. This is not a deployment receipt.
+
+Build **11-28-26.3** reorganizes the selected guide around first steps, leveling and play, with advanced references kept accessible. Gear, AP/DP, feat choices and published snapshots are unchanged. See the [claim-preservation map and measurement method](docs/knowledge-base/EDITORIAL-2026-11-28.md). This candidate is not a deployment receipt.
 
 Build **11-28-26.2** refines leveling gear in place: heroic skill gems at15, the approved ordinary weapon-ruby exception from20, and conditional alternatives. Endgame and AP/DP stay unchanged. See [leveling evidence](evidence/leveling-strategy-2026-11-28.json) and the [preparation sheet](leveling-gear-print.html). Run `python3 tools/build_leveling_strategy.py` before the existing builders when changing its maintained sections.
 
