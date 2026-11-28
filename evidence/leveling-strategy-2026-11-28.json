@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-28",
+  "base": "0da0dcdf5cae364d7b2b5687960058ef50da8739",
+  "startup": {
+    "initial_head": "d4548e726f332cb57f6d0ad883a864e22b7852b6",
+    "initial_branch": "feat/hybrid-build-20261128",
+    "clean": true,
+    "method": "git status, remote, rev-parse and live ls-remote; authorized fetch and fresh branch at exact approved main",
+    "gate": "PASS"
+  },
+  "source": "INTiana-Leveling-Gear-Strategy-15-20.md, Library version 0; all 138 lines read",
+  "source_scope": "Transferred 24 base-ML-legal native .5 sweeps, configured relative gap 0.5%; source/constraint/decision evidence, not unrestricted DPS or in-game proof. Rejected over-level exploratory candidates not adopted.",
+  "approval": "Owner approved in-place strategy and ordinary elemental weapon ruby exception starting level 20; no merge/publication or tracker edits.",
+  "implementation_correction": "Level-20 Solar Search/Spot Artifact2 overlaps existing Epic Raven Eye Artifact5; no gain credited. DD/OL alternative remains conditional.",
+  "direct_checks": {
+    "result": "Unavailable",
+    "pages": [
+      "https://ddowiki.com/page/Lunar_and_Solar_Gems",
+      "https://ddowiki.com/page/Item:Epic_Thornlord",
+      "https://ddowiki.com/page/Item:Ruby_of_Shock_(6d6)",
+      "https://ddowiki.com/page/Augment_Slot/Purchasable_Augments"
+    ],
+    "failure": "Web access robots/restricted/inaccessible; no fresh direct source verification claimed."
+  },
+  "remaining_limits": [
+    "Solar description says Profane while exact tooltips/categories and combined gem table say Artifact; use Artifact, retaining discrepancy.",
+    "Other elemental rubies and +111 spellpower alternative need their own exact tooltip/acquisition checks.",
+    "No actual vendor/game behavior or set activation tested.",
+    "No endgame, AP/DP, tracker or historical snapshot changes."
+  ],
+  "verification": {
+    "focused": "26 passed; stronger explicit endgame-block preservation assertion rerun successfully",
+    "builders": "Four existing builders and new leveling renderer passed",
+    "entry": "Local HTTP guide and linked preparation sheet returned200 and expected content; old port3000 server closed connections, fresh loopback3001 succeeded",
+    "visual": "Initial interactive browser and recovery failed before navigation. Subsequent supported headless system Chromium passed Guide-to-preparation-sheet click flow at1440 and390 widths, no page-wide overflow. Mobile screenshot inspected; one-page A4 preparation PDF generated. No full-guide print re-review.",
+    "full_suite": "648 tests across all72 discovered modules passed in four local shards (164/162/169/153). Source-link additions occurred during the run; final exact-head hosted CI is recorded separately in PR52.",
+    "portability": "New preservation test changed from local git-history reads to a digest-pinned approved-base fixture for shallow CI; all four focused checks passed at d8183fbb7af146ad75be720cac7204b356c08814. Git push lacked credentials; connected GitHub tree/commit/ref flow succeeded with an identical tree and expected-head guard."
+  },
+  "independent_review_receipts": {
+    "date": "2026-11-28",
+    "observer": "coordinating reviewer, direct DDO Wiki browser observations relayed to implementation; not this task\u2019s successful access",
+    "solar": {
+      "url": "https://ddowiki.com/index.php?title=Item:Solar_Gem_of_Search_and_Spot_(Heroic)&oldid=738275",
+      "ml": 1,
+      "socket": "Sun",
+      "type": "Artifact",
+      "value": 2,
+      "skills": [
+        "Search",
+        "Spot"
+      ],
+      "acquisition": [
+        "Special Delivery: Max Entsetzen chest",
+        "The Fetid Wedding: end chest"
+      ],
+      "discrepancy": "Description Profane; exact tooltips/categories Artifact. Combined Lunar/Solar table independently confirms Artifact."
+    },
+    "lunar": {
+      "url": "https://ddowiki.com/index.php?title=Item:Lunar_Gem_of_Search_and_Spot_(Heroic)&oldid=737622",
+      "ml": 1,
+      "socket": "Moon",
+      "type": "Profane",
+      "value": 2,
+      "skills": [
+        "Search",
+        "Spot"
+      ],
+      "acquisition": [
+        "Snowfall and Sunlight: end chest",
+        "Wish Upon a Card: rare end chest",
+        "A Blood Pact: end chest"
+      ]
+    },
+    "raven_eye": {
+      "url": "https://ddowiki.com/page/Named_item_sets",
+      "observation": "ML7/20/30 row: two-piece Artifact Search/Spot3/5/7; Epic5 supersedes Solar2."
+    },
+    "damage_rubies": [
+      {
+        "url": "https://ddowiki.com/index.php?title=Item:Ruby_of_Shock_(6d6)&oldid=737953",
+        "element": "Electric"
+      },
+      {
+        "url": "https://ddowiki.com/index.php?title=Item:Ruby_of_Frost_(6d6)&oldid=737866",
+        "element": "Cold"
+      }
+    ],
+    "ruby_shared": {
+      "ml": 20,
+      "slots": [
+        "Red",
+        "Orange",
+        "Purple"
+      ],
+      "on_hit": "6d6 matching elemental damage",
+      "nonpaid_vendors": [
+        "Broag Umber, Gianthold: 6 each Restored Dragon/Elven/Giant Relics",
+        "Monster Hunter, Hall of Heroes: 1000 Mysterious Remnants"
+      ]
+    }
+  }
+}
