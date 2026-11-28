@@ -1,0 +1,51 @@
+{
+  "approved_base": "d23c08ab4012d1519e5d4de5e4b4ce32d5ee06f6",
+  "observed_at": "2026-11-28T19:30:00Z",
+  "observer": "Coordinating reviewer, direct internal Chrome recheck relayed to implementation task",
+  "sources": [
+    "https://ddowiki.com/page/Fatesinger",
+    "https://ddowiki.com/page/Epic_Destinies",
+    "https://ddowiki.com/page/Stunned"
+  ],
+  "fatesinger_page_context": "Modified October 30, 2026; U82.0.1",
+  "claims": [
+    "Pluck is explicitly designated Epic Strike.",
+    "Arrow is a separate Discord multi-selector requiring Epic Strike, with a listed 15-second cooldown. No independent timer is established here.",
+    "Only abilities designated Epic Strikes share the Epic Strike cooldown.",
+    "Constructs, elementals, oozes, plants and undead are immune to stunning. No-save is not immunity bypass."
+  ],
+  "limits": "Relayed direct Chrome observations, not independent page capture or in-game testing by this task. Historical audit wording remains historical.",
+  "edits": [
+    {
+      "before": "Spending three also restores 10 SP.</p>",
+      "after": "Spending three also restores 10 SP. <strong>Both stuns require a stunnable target</strong>: no-save does not bypass stun immunity. Constructs, elementals, oozes, plants and undead are <a class=\"cite\" href=\"https://ddowiki.com/page/Stunned\">immune to stunning</a>.</p>",
+      "restore_editorial_baseline": false
+    },
+    {
+      "before": "That is a practical rotation, not a separate timer: these compete with your other <a href=\"#third-tree-fatesinger-or-legendary-dreadnought-build-decision\">shared Epic Strike cooldowns</a>.",
+      "after": "That is a practical rotation. Pluck is designated an Epic Strike, so it shares the <a class=\"cite\" href=\"https://ddowiki.com/page/Epic_Destinies\">Epic Strike cooldown</a>. Arrow is a separate Discord selection requiring Epic Strike; its listed cooldown is 15 seconds. This does not establish an independent timer for Arrow.",
+      "restore_editorial_baseline": false
+    },
+    {
+      "before": "<li><strong>Shared strike cooldown.</strong> “All strikes share a cooldown” (<a class=\"cite\" href=\"https://ddowiki.com/page/Epic_Destinies\">Epic Destinies page</a>). Pluck (5 s), Arrow of Discord (15 s) and Shadowstrike (8 s) are already on that timer; Dire Shot (12 s) would be a fourth, and its Sunder is a Fortitude save against +15 monster saves at R10.</li>",
+      "after": "<li><strong>Shared strike cooldown.</strong> Abilities designated Epic Strikes share a cooldown (<a class=\"cite\" href=\"https://ddowiki.com/page/Epic_Destinies\">Epic Destinies page</a>). Pluck (5 s) and Shadowstrike (8 s) are on that timer; Dire Shot (12 s) would add another Epic Strike, and its Sunder is a Fortitude save against +15 monster saves at R10. Arrow of Discord lists 15 s; this does not establish an independent timer. See <a href=\"#chords-of-fate\">Chords of Fate</a>.</li>",
+      "restore_editorial_baseline": true
+    },
+    {
+      "before": "<li><strong>The epic strikes</strong> (from level 20) share one cooldown between them (<a class=\"cite\" href=\"https://ddowiki.com/page/Epic_Destinies\">Epic Destinies page</a>: “all strikes share a cooldown”). <strong>The Pluck of a String</strong> (5 seconds) is the single-target one: +30% damage, +4 threat range, 2d10 Sonic per level, a stun on a critical, and it leaves a Chord of Fate on you, stacking to three. <strong>Arrow of Discord</strong> (15 seconds) is the cone that spends the Chords: +20% damage, +2 threat range, a stun of one second per Chord, and 10 spell points back at three. <strong>Shadowstrike</strong> (8 seconds) is the other cone: +30% damage, +2 multiplier, +3 threat range, Shadow Loss only if the struck opponent fails its Fortitude save (<a class=\"cite\" href=\"https://ddowiki.com/page/Shadowdancer\">Shadowdancer page</a>: “DC 20 + highest ability score + Assassinate Bonuses”), and with Dark Imbuement every hit you make for the next 10 seconds adds 1d6 per sneak die. Because they share a cooldown, the order matters: Pluck, Pluck, Pluck, then Discord on a boss; Shadowstrike first on a pack.</li>",
+      "after": "<li><strong>Abilities designated Epic Strikes</strong> (from level 20) share a cooldown (<a class=\"cite\" href=\"https://ddowiki.com/page/Epic_Destinies\">Epic Destinies page</a>: the shared Epic Strike rule). <strong>The Pluck of a String</strong> (5 seconds) is the single-target one: +30% damage, +4 threat range, 2d10 Sonic per level, a stun on a critical, and it leaves a Chord of Fate on you, stacking to three. <strong>Arrow of Discord</strong> (listed cooldown 15 seconds; separate Discord selection requiring Epic Strike) is the cone that spends the Chords: +20% damage, +2 threat range, a stun of one second per Chord, and 10 spell points back at three. <strong>Shadowstrike</strong> (8 seconds) is the other cone: +30% damage, +2 multiplier, +3 threat range, Shadow Loss only if the struck opponent fails its Fortitude save (<a class=\"cite\" href=\"https://ddowiki.com/page/Shadowdancer\">Shadowdancer page</a>: “DC 20 + highest ability score + Assassinate Bonuses”), and with Dark Imbuement every hit you make for the next 10 seconds adds 1d6 per sneak die. Pluck competes with Shadowstrike on the Epic Strike timer; this does not establish Arrow’s timer as independent. Both Fatesinger stuns require a stunnable target (see <a href=\"#chords-of-fate\">Chords of Fate</a>). Practical order: Pluck, Pluck, Pluck, then Discord on a boss; Shadowstrike first on a pack.</li>",
+      "restore_editorial_baseline": true
+    },
+    {
+      "before": "<tr><td>Arrow of Discord</td><td>Fatesinger T2</td><td>15 s (shared epic-strike cooldown)</td><td>AoE, +20% damage, +2 threat range; consumes Chords of Fate, stun 1 s per Chord, 10 SP back at 3</td></tr>",
+      "after": "<tr><td>Arrow of Discord</td><td>Fatesinger T2</td><td>15 s listed; timer independence not established</td><td>AoE, +20% damage, +2 threat range; consumes Chords of Fate, stun 1 s per Chord on a stunnable target, 10 SP back at 3</td></tr>",
+      "restore_editorial_baseline": true
+    },
+    {
+      "before": "<p>The single-target and AoE epic strikes, Harmonic Resonance, and -25% threat.</p>",
+      "after": "<p>Pluck, Arrow of Discord, Harmonic Resonance, and -25% threat.</p>",
+      "restore_editorial_baseline": true
+    }
+  ],
+  "published_snapshot_sha256": "d93a64ae28e5c2d22ed4eaf1f8a9d7bbac6b5a90eff3a5e9be700c31648691a4"
+}

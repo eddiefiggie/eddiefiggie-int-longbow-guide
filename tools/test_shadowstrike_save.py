@@ -91,7 +91,18 @@ def validate(html, raw, record):
         require(expected['section'] == section and expected['tag'] == tag and
                 expected['baseline_line'] == location[2], 'occurrence provenance')
         require(text.count(CONDITION) == 1, 'failed Fortitude save condition')
-        require(text == expected['reviewed_text'], 'reviewed curse context changed')
+        reviewed_text = expected['reviewed_text']
+        if tag == 'li':
+            # The .5 Fatesinger precision edit shares this paragraph; preserve
+            # A-019's retained receipt while checking the exact current context.
+            precision = json.loads((ROOT / 'evidence/chords-precision-2026-11-28.json').read_text())
+            changes = [c for c in precision['edits'] if c['before'].startswith('<li><strong>The epic strikes</strong>')]
+            require(len(changes) == 1, 'one reviewed Fatesinger context successor')
+            change = changes[0]
+            require(norm(visible_text(Document(change['before']).root)) == reviewed_text,
+                    'retained curse context predecessor')
+            reviewed_text = norm(visible_text(Document(change['after']).root))
+        require(text == reviewed_text, 'reviewed curse context changed')
         if tag == 'li':
             require(text.count(DC) == 1, 'literal source DC formula')
             links = [n for n in visible_nodes(node) if n.tag == 'a' and

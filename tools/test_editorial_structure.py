@@ -7,6 +7,13 @@ ROOT=Path(__file__).resolve().parents[1]
 LEDGER=ROOT/'evidence/editorial-2026-11-28.json'
 def digest(text):return sha256(text.encode()).hexdigest()
 def validate(html,ledger):
+ # Apply only the source-reviewed Chords corrections before comparing the
+ # immutable editorial baseline. Current Chords tests check the new wording.
+ precision=json.loads((ROOT/'evidence/chords-precision-2026-11-28.json').read_text())
+ for change in precision['edits']:
+  if change['restore_editorial_baseline']:
+   assert html.count(change['after'])==1
+   html=html.replace(change['after'],change['before'],1)
  ids=re.findall(r'\bid="([^"]+)"',html)
  assert len(ids)==len(set(ids))
  assert set(ledger['original_ids'])<=set(ids)
