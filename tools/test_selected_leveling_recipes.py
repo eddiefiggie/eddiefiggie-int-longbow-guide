@@ -64,12 +64,14 @@ class SelectedLevelingRecipes(unittest.TestCase):
         self.assertNotIn('Topaz of Ranged Power +6', epic)
         self.assertNotIn('Epic Saltmarsh', epic)
 
-    def test_current_transition_and_emerald_host_match_selected_recipe(self):
-        self.assertIn('id="historical-calamitous-crafting"', self.guide)
-        self.assertNotIn('ML34 Coldlight Runners host is equipped', self.guide)
-        self.assertIn('Bound Elemental Ring of Flames host (finished ML30)', self.guide)
-        self.assertTrue(re.search(r'<tr><td>15</td><td>(?:<[^>]+>)*Demogorgon', self.guide))
-        self.assertNotIn('Unbreakable Cord are not in the current loadout', self.guide)
+    def test_historical_transition_and_emerald_host_match_predecessor_recipe(self):
+        from hybrid_preservation import checkpoint_file_text
+        guide = checkpoint_file_text('index.html')
+        self.assertIn('id="historical-calamitous-crafting"', guide)
+        self.assertNotIn('ML34 Coldlight Runners host is equipped', guide)
+        self.assertIn('Bound Elemental Ring of Flames host (finished ML30)', guide)
+        self.assertTrue(re.search(r'<tr><td>15</td><td>(?:<[^>]+>)*Demogorgon', guide))
+        self.assertNotIn('Unbreakable Cord are not in the current loadout', guide)
 
 
 if __name__ == '__main__':

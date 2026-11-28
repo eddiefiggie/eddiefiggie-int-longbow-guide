@@ -7,6 +7,8 @@ import sys
 import unittest
 from unittest.mock import patch
 import selected_recipe_preservation as p
+import hybrid_preservation as hybrid_history
+p = hybrid_history.historical_module('selected_recipe_preservation')
 
 
 class SelectedRecipePreservationTests(unittest.TestCase):

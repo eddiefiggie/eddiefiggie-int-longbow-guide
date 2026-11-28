@@ -2,9 +2,17 @@
 
 Use **direct** for a statement explicitly present in the scoped source, **derived** for arithmetic with identified inputs or an explicitly reviewed source composition, and **conditional** for a result requiring stated ranks, items or stances. A source-supported recipe derivation is labeled separately from a finished-item tooltip. Keep conflicting or unverified claims visible; missing evidence is not proof that an effect is absent.
 
-## Current Sinew–Rocard report boundary — 18 November draft
+## Current hybrid boundary — selected build 11-28-26.1
 
-The current recipe and generated audit use `tools/sinew_rocard.py` and the report-derived manifest. The old `stacking_audit.py` default ledger and bounded INT, Wisdom, Constitution and Quickblade proofs are retained for the historical Calamitous/Yeenoghu kit only. They must not be used as current-kit totals. No new positive interaction proof or source qualification is inferred from the companion report's typed model ledger. Its 100 displayed rows include contributors and overlaps; arithmetic agreement verifies transcription only. Source conflicts, actual activation and full-character effects remain unresolved.
+Current recipe/model contributions are transferred evidence, with explicit typed overlaps and separately proposed filigrees. The parent reports 54 optimal native solver stages; this Guide task does not rerun the optimizer or certify its dataset. The own-item Volley +16 INT interpretation gives modeled gear INT33. The old Skull conflict and old priority-query maxima are not current inputs.
+
+Keep base regular-imbue dice separate from bonus dice. The selected gear supplies four bonus dice; Scion of Arborea, AA Elemental Damage and Shiradi Flickering Fingers bring the named Neutral subtotal to ten bonus / eleven active dice. Chaotic Harbinger adds two. A proposed Long Shadow filigree reward adds another two only when the separate layout is actually equipped and active. Stay Loud thresholds use bonus dice, exclude the base die and apply to a proc, not every hit.
+
+Ordinary damage rubies, AA imbue, sneak damage, Shadowdancer Dark Imbuement and Shiradi procs have separate scaling/eligibility. Numeric Deception18 is not eighteen flat damage. Ophael's qualifying damage is separately reported as Enhancement18 plus Insight9. Same-type equipment and buff bonuses overlap; gear totals do not include full character ranks, ability modifiers, temporary boosts or a universal stacking certificate. Fresh Wiki access failures and retained observations are recorded separately from arithmetic and structural tests.
+
+## Historical Sinew–Rocard report boundary — 18 November selection
+
+The preceding recipe and audit use `tools/sinew_rocard.py` and the historical report-derived manifest. The old `stacking_audit.py` default ledger and bounded INT, Wisdom, Constitution and Quickblade proofs are retained for the historical Calamitous/Yeenoghu kit only. They must not be used as current-kit totals. No new positive interaction proof or source qualification is inferred from the companion report's typed model ledger. Its 100 displayed rows include contributors and overlaps; arithmetic agreement verifies transcription only. Source conflicts, actual activation and full-character effects remain unresolved.
 
 ## Retained evidence on main
 
@@ -371,3 +379,5 @@ observation; repeated transclusions are not independent authorities. The
 [integration receipt](../../evidence/wisdom-loadout/doubleshot-integration-2026-11-16.json)
 records actual precommit verification. Draft PR #47 records the delivered head
 and its CI outcome; those software checks do not authenticate game behavior.
+
+Current build 11-28-26.1 source update: see the [separately relayed direct Wiki review](../../evidence/hybrid-wiki-review-2026-11-28.json). The review does not certify in-game activation or resolve conditional HA63 procurement. Selection does not imply deployment.

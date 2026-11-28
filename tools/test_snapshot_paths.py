@@ -40,13 +40,13 @@ class SnapshotPathTests(unittest.TestCase):
         self.assertEqual(snapshot_html(before), expected)
 
     def test_asset_and_content_regressions_are_rejected(self):
-        content_target = 'Reported gear INT37/36 and Deadly20/19'
+        content_target = 'Gear-only RP44, DS35, INT33, Deadly27, AP38, Spellcraft39'
         self.assertEqual(self.snapshot.count(content_target), 1)
         mutations = [
             self.snapshot.replace('src="../img/', 'src="img/'),
             self.snapshot.replace('href="../heroic-crafting-print.html"', 'href="heroic-crafting-print.html"'),
             self.snapshot.replace('href="#pierce-deception-source-note"', 'href="../#pierce-deception-source-note"'),
-            self.snapshot.replace(content_target, 'Reported gear INT99 and Deadly99'),
+            self.snapshot.replace(content_target, 'Gear-only RP44, DS35, INT99, Deadly99, AP38, Spellcraft39'),
         ]
         for html in mutations:
             self.assertNotEqual(html, self.snapshot)

@@ -10,6 +10,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import types
+import hybrid_preservation as hybrid_history
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_COMMIT = '96e937aa57171be6a211136d50e01050b19cb744'
@@ -76,6 +77,8 @@ def restore_file(path, raw, *, scope=None):
     assert path in BASE_FILES
     raw = raw if isinstance(raw, bytes) else raw.encode()
     row = data['files'][path]
+    if (len(raw), sha(raw)) != (row['current_bytes'], row['current_sha256']):
+        raw = hybrid_history.restore_file(path, raw).encode()
     assert (len(raw), sha(raw)) == (row['current_bytes'], row['current_sha256']), path
     text = raw.decode()
     for change in reversed(row['reviewed_replacements']):
@@ -87,7 +90,7 @@ def restore_file(path, raw, *, scope=None):
 
 
 def checkpoint_file_bytes(path):
-    raw = (ROOT / path).read_bytes()
+    raw = hybrid_history.checkpoint_file_bytes(path)
     if path in BASE_FILES:
         return restore_file(path, raw).encode()
     return raw

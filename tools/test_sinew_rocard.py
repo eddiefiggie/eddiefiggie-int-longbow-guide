@@ -3,6 +3,10 @@ import copy
 import unittest
 import wisdom_loadout
 import sinew_rocard
+import hybrid_preservation as hybrid_history
+# Exact predecessor report contract; current hybrid route is checked separately.
+wisdom_loadout = hybrid_history.historical_module('wisdom_loadout')
+sinew_rocard = hybrid_history.historical_module('sinew_rocard')
 
 
 class SinewRocardTests(unittest.TestCase):
