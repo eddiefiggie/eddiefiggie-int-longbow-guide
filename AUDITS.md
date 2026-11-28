@@ -1,5 +1,9 @@
 # Audit log
 
+## Leveling refinement — selected candidate 11-28-26.2
+
+The complete 138-line strategy report was read. Both 14-item kits and their existing crafts remain; level15 adds the heroic Sun/Moon skill pair. Level20 permits one ordinary ML20 elemental ruby, with spellpower as a mutually exclusive alternative. The optional Solar Search/Spot choice overlaps Raven’s Eye Artifact5 and is not credited as an increase. No endgame/AP/DP changes. Direct Wiki requests failed; exact ruby procurement and individual gem tooltip/acquisition checks remain unresolved and visible. Four existing builders plus the new leveling renderer passed; 26 focused checks passed. Complete local suite, browser entry and hosted CI results are recorded in the PR when completed. Prior snapshots remain literal. See [evidence](evidence/leveling-strategy-2026-11-28.json).
+
 This log records source checks against the named DDO wiki pages and internal consistency reviews, with the scope and evidence stated for each entry. Internal reviews do not certify game mechanics. Corrections are listed, not hidden. Found a number that does not match its page? Open an issue with the line and the page.
 
 

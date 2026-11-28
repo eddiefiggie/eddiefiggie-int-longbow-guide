@@ -1,12 +1,14 @@
 # INT Longbow Guide
 
+Selected candidate **11-28-26.2** refines leveling gear in place: heroic skill gems at15, the approved ordinary weapon-ruby exception from20, and conditional alternatives. Endgame and AP/DP stay unchanged. See [leveling evidence](evidence/leveling-strategy-2026-11-28.json) and the [preparation sheet](leveling-gear-print.html). Run `python3 tools/build_leveling_strategy.py` before the existing builders when changing its maintained sections.
+
 A complete plan for one Dungeons & Dragons Online character: an Intelligence-based longbow archer, levels 1-36 and Reaper 10, built as a reincarnation platform (Rogue 1 / Ranger 9 / ten levels of the past-life class).
 
 **Read it:** https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/
 
 Source-backed claims name their [DDO wiki](https://ddowiki.com) pages; model-only arithmetic, relayed observations and missing evidence are distinguished in the Guide and audit. Judgment calls are labelled *build decision*. Written for Update 82.0.1.
 
-The **selected build 11-28-26.1** replaces the endgame selection and updates the selected enhancement/destiny purchases. Level-15 and level-20 recipes remain unchanged. The current gear record distinguishes transferred model results, retained source evidence, proposed filigrees and source checks that could not be completed. It is not a full-character DPS model or an in-game validation. See the [integration record](evidence/hybrid-integration-2026-11-28.json). Previous published selections and their evidence remain historical.
+Build **11-28-26.1** replaces the endgame selection and updates the selected enhancement/destiny purchases. That update left the level-15 and level-20 recipes unchanged. The current gear record distinguishes transferred model results, retained source evidence, proposed filigrees and source checks that could not be completed. It is not a full-character DPS model or an in-game validation. See the [integration record](evidence/hybrid-integration-2026-11-28.json). Previous published selections and their evidence remain historical.
 
 ## Layout
 

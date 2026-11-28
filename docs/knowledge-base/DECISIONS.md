@@ -1,5 +1,9 @@
 # Selected choices and open questions
 
+## Leveling refinement — 28 November 2026
+
+Owner approved retaining both level15/20 kits, adding heroic skill gems at15 and the ordinary elemental weapon-ruby exception from20. No endgame or AP/DP changes. Optional quiver and crafts retain their speed/save opportunity costs. Solar Search/Spot at20 overlaps the larger Raven’s Eye Artifact bonus; no incremental benefit is counted. The source report’s original skill-only restriction is superseded only by the explicitly approved level20 exception. [Evidence and unresolved source checks](../../evidence/leveling-strategy-2026-11-28.json).
+
 The [Guide](../../index.html) is the reference for selected feats, class routes, past-life sequence and equipment. On 15 November 2026 the owner requested the guide and prioritized affixes be updated from the completed Wisdom loadout. The [Wisdom artifact record](WISDOM-ARTIFACT-LOADOUT.md) defines that provisional modeled selection, exactly one Minor Artifact, the event exclusion/Festive exception, and the separate unverified ring-DEX option. This changes a gear-affix priority and selected equipment, not base ability allocation, class split, feats, enhancements, destinies or control mechanics. Implementation, PR, merge and deployment remain separate states.
 
 The [A-074 Queen of Rot BASIC recipe](A-074-QUEEN-BASIC.md) remains the historical comparison baseline, preserved in build 11-09-26.5. Its relayed source limitations are not repaired merely because Queen remains in the new outfit. An owner-selected recipe is not a source-certified or globally optimal build.

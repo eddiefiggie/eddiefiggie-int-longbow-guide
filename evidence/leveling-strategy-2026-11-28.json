@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-28",
+  "base": "0da0dcdf5cae364d7b2b5687960058ef50da8739",
+  "startup": {
+    "initial_head": "d4548e726f332cb57f6d0ad883a864e22b7852b6",
+    "initial_branch": "feat/hybrid-build-20261128",
+    "clean": true,
+    "method": "git status, remote, rev-parse and live ls-remote; authorized fetch and fresh branch at exact approved main",
+    "gate": "PASS"
+  },
+  "source": "INTiana-Leveling-Gear-Strategy-15-20.md, Library version 0; all 138 lines read",
+  "source_scope": "Transferred 24 base-ML-legal native .5 sweeps, configured relative gap 0.5%; source/constraint/decision evidence, not unrestricted DPS or in-game proof. Rejected over-level exploratory candidates not adopted.",
+  "approval": "Owner approved in-place strategy and ordinary elemental weapon ruby exception starting level 20; no merge/publication or tracker edits.",
+  "implementation_correction": "Level-20 Solar Search/Spot Artifact2 overlaps existing Epic Raven Eye Artifact5; no gain credited. DD/OL alternative remains conditional.",
+  "direct_checks": {
+    "result": "Unavailable",
+    "pages": [
+      "https://ddowiki.com/page/Lunar_and_Solar_Gems",
+      "https://ddowiki.com/page/Item:Epic_Thornlord",
+      "https://ddowiki.com/page/Item:Ruby_of_Shock_(6d6)",
+      "https://ddowiki.com/page/Augment_Slot/Purchasable_Augments"
+    ],
+    "failure": "Web access robots/restricted/inaccessible; no fresh direct source verification claimed."
+  },
+  "remaining_limits": [
+    "Exact named ML20 ruby procurement and individual heroic gem tooltip levels/acquisition need direct source/preview verification.",
+    "Existing set activation and in-game stacking remain conditional.",
+    "No endgame, AP/DP, tracker or historical snapshot changes."
+  ],
+  "verification": {
+    "focused": "26 passed; stronger explicit endgame-block preservation assertion rerun successfully",
+    "builders": "Four existing builders and new leveling renderer passed",
+    "entry": "Local HTTP guide and linked preparation sheet returned200 and expected content; old port3000 server closed connections, fresh loopback3001 succeeded",
+    "visual": "Cloud browser failed before opening guide: Browser Use could not read requirements; desktop/mobile/print visual checks unavailable in this pass",
+    "full_suite": "In progress; actual result and exact-head CI to be recorded in PR"
+  }
+}
