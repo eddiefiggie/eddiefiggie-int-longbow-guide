@@ -1,0 +1,56 @@
+{
+  "tested_index_sha256": "04a9688cac39beb8fefeb120da2faecc8cf11edfcec13a826531690248f29564",
+  "browser": "Headless system Chromium 156, reduced motion enabled for deterministic capture",
+  "method": "Whitespace-delimited words in main text nodes; excludes navigation, scripts and styles. Visible means no closed-disclosure body or hidden ancestor, and a nonzero rendered text range; includes tables and summary labels, excludes closed disclosure bodies. Prose count additionally excludes tables. Initial no-hash state, 1440px desktop and 390px mobile. All-main count includes closed references.",
+  "viewports": [
+    {
+      "width": 1440,
+      "before": {
+        "visible_main_words": 43933,
+        "visible_prose_words": 23499,
+        "all_main_words": 50893
+      },
+      "after": {
+        "visible_main_words": 27802,
+        "visible_prose_words": 16204,
+        "all_main_words": 50408
+      },
+      "overflow": false,
+      "deep_links_and_same_hash_reopen": "pass",
+      "linked_preparation_sheet": "pass",
+      "javascript_errors": []
+    },
+    {
+      "width": 390,
+      "before": {
+        "visible_main_words": 43933,
+        "visible_prose_words": 23499,
+        "all_main_words": 50893
+      },
+      "after": {
+        "visible_main_words": 27802,
+        "visible_prose_words": 16204,
+        "all_main_words": 50408
+      },
+      "overflow": false,
+      "deep_links_and_same_hash_reopen": "pass",
+      "linked_preparation_sheet": "pass",
+      "javascript_errors": []
+    }
+  ],
+  "print": {
+    "format": "A4, 12mm margins",
+    "pages": 167,
+    "disclosures": "Expanded for print; original closed state restored afterward",
+    "text_coverage": [
+      "past-life planning",
+      "historical bow model",
+      "source index",
+      "hybrid audit",
+      "historical crafting budget"
+    ],
+    "visual_samples": "Pages 3 and 4 inspected at prior head 082c642; this two-condition text clarification regenerated the PDF and retained the same print layout. Not all pages visually inspected.",
+    "limitations": "Headless Chromium only; no physical device or live-game validation.",
+    "current_recheck": "PDF regenerated; disclosure expansion/restoration passed again."
+  }
+}
