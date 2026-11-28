@@ -1,5 +1,9 @@
 # Audit log
 
+## Chords precision — candidate 11-28-26.5
+
+The [19:30 UTC direct-Chrome recheck relayed by the coordinating reviewer](evidence/chords-precision-2026-11-28.json) narrows the shared-cooldown claim to designated Epic Strikes and adds stun immunity applicability. Current repeated explanations and the Arrow button cell are reconciled; historical audit text stays historical. No independent timer is claimed for Arrow. Allocation and gear records are unchanged. Exact-head checks are reported in the draft PR; no publication is asserted.
+
 ## Chords of Fate explanation — candidate 11-28-26.4
 
 Added a short charge/consumer explanation beside the unchanged 14-point Fatesinger table. The [source receipt](evidence/chords-of-fate-2026-11-28.json) records the coordinating reviewer’s direct internal-Chrome observation at 18:50 UTC on 28 November, separately from this task’s implementation checks. Master the Acoustics rank 3 remains selected; Very Very Vocal remains unselected. Ranged Arrow receives no invented Sonic-damage benefit. Exact-head validation is reported in the draft PR; no deployment is asserted here.
