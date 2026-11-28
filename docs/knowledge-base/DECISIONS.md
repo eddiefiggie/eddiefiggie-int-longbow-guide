@@ -4,9 +4,11 @@ The [Guide](../../index.html) is the reference for selected feats, class routes,
 
 The [A-074 Queen of Rot BASIC recipe](A-074-QUEEN-BASIC.md) remains the historical comparison baseline, preserved in build 11-09-26.5. Its relayed source limitations are not repaired merely because Queen remains in the new outfit. An owner-selected recipe is not a source-certified or globally optimal build.
 
-## Approved hybrid and build update — 28 November 2026
+## Selected build 11-28-26.1 — 28 November 2026
 
-The owner requested the specified enhancement/destiny updates and replacement of the published endgame gear. The approved immutable base is `6a2df06c585daac2ee00b567fc29c7a87a24e36a`; explicit remote sync, a fresh isolated branch and a draft PR are authorized. Merge and publication remain excluded from this task.
+Historical implementation event (28 November 2026): the owner requested the specified enhancement/destiny updates and replacement of the published endgame gear. The approved immutable base is `6a2df06c585daac2ee00b567fc29c7a87a24e36a`; explicit remote sync, a fresh isolated branch and a draft PR are authorized. Merge and publication remain excluded from this task.
+
+Current release selection: build **11-28-26.1**, not a statement of deployment. PR #51 was opened as a draft on 28 November; that review state is distinct from the selected build.
 
 The selected 80 AP layout is 41 Horizon Walker / 15 Deepwood Stalker / 14 Harper / 10 Arcane Archer. Elemental Damage replaces two Thrill of the Hunt ranks. Flickering Fingers replaces Whirling Wrists at the same destiny cost. Patience remains the default; Epic Precision is a conditional offensive alternative requiring a target-specific comparison. Optional Metalline, destiny-feat and Scion alternatives remain conditional rather than simultaneous selected benefits.
 

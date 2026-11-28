@@ -40,9 +40,11 @@ five-spent/Tier-1 prerequisite, plus Morphic's Ranger-3/five-spent gate.
 It is not evidence of fresh live behavior. Direct requests for Shiradi,
 Deepwood, Epic Precision, Patience, Harbinger and Spellcraft failed via web;
 a direct Shiradi HTTP request returned status 202 with zero bytes. Those
-updated claims remain explicitly attributed to supplied task reports pending
-independent direct verification. The consolidated task provenance records
-any further observations. Do not convert passing software tests into
+updated claims were initially attributed to supplied task reports. Subsequent
+independent direct observations by the coordinating reviewer were relayed on
+28 November and recorded in the [Wiki review receipt](../../evidence/hybrid-wiki-review-2026-11-28.json),
+with exact page links and observation scope. This task did not perform those
+successful browser observations. Do not convert passing software tests into
 mechanics certification or claim a global DPS optimum.
 
 Earlier screenshots and dated audits are historical where their selections

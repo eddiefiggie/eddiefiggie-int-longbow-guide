@@ -1,5 +1,5 @@
 {
-  "status": "implementation in progress; not released",
+  "status": "selected build 11-28-26.1; not deployed by this task",
   "repository": "eddiefiggie/eddiefiggie-int-longbow-guide",
   "authorization": "Parent transferred the owner's explicit request to implement the specified build updates and replace endgame gear; fresh branch, draft PR and remote sync authorized; merge and publication excluded.",
   "startup": {
@@ -20,7 +20,8 @@
     "The catalog projection does not expose all expanded stat panels or alternate acquisition details. Retained evidence and explicit transferred values are distinguished from newly observed Wiki content.",
     "Direct Wiki web requests on 2026-11-28 for Shiradi Champion, Sentient Weapon/Filigrees and Stack failed with restricted-URL or robots responses. These failed checks do not establish current source verification.",
     "Gear model contributions exclude the separate proposed 15-filigree layout, optional unmodeled quiver, character ranks, feats, enhancements and destiny contributions.",
-    "No in-game activation, universal stacking proof or global DPS certification is claimed. Healing Amplification +63 procurement remains conditional."
+    "No in-game activation, universal stacking proof or global DPS certification is claimed. Healing Amplification +63 procurement remains conditional.",
+    "Separate direct Wiki observations by the coordinating reviewer on 2026-11-28 were subsequently relayed to this task: see hybrid-wiki-review-2026-11-28.json. They do not turn this task’s failed requests into successful access or certify in-game behavior."
   ],
   "policy_review": {
     "coordination_policy_blob": "0564ad10893cf6d1a4a4b02d09713a95ce632cd2",
@@ -30,8 +31,10 @@
   "verification": {
     "builders": "All four documented builders completed successfully; generated snapshot11-28-26.1",
     "focused_tests": "63 preservation/current/source/snapshot checks passed; separate hybrid prose2, build4 and recipe6 checks passed; counts overlap and are not summed",
-    "full_suite": "Running; final outcome to be recorded in draft PR",
+    "full_suite": "PASS at the verified commit: 644 tests across all 71 discovered modules, four local shards (163/171/144/166). Initial serial run stopped after a historical source-link guard failure; link restored and unchanged guard passed before the complete sharded run.",
     "rendering": "System Chromium via permitted local HTTP:1440 desktop and390 mobile, no page-width overflow, zero broken images. Screenshots inspected. A4 guide PDF127 pages generated; selected recipe page inspected; one-page heroic crafting PDF inspected. Full127-page pagination not reviewed. Initial bundled-browser and file-scheme routes failed; no browser policy changed.",
-    "hosted_ci": "Pending draft PR"
+    "hosted_ci": "PASS at the verified commit: run 46130078202, job 140933071255; 644 tests in 837.275 seconds. https://github.com/eddiefiggie/eddiefiggie-int-longbow-guide/actions/runs/46130078202",
+    "verified_commit": "93a3213040e38c3bb6aab07d2f86c303b9fb24be",
+    "successor_boundary": "These results describe 93a3213 only. The documentation-only successor requires its own exact-head CI result, recorded in PR #51; no successor success is asserted here."
   }
 }

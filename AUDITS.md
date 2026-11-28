@@ -3,7 +3,7 @@
 This log records source checks against the named DDO wiki pages and internal consistency reviews, with the scope and evidence stated for each entry. Internal reviews do not certify game mechanics. Corrections are listed, not hidden. Found a number that does not match its page? Open an issue with the line and the page.
 
 
-## Hybrid build and endgame draft — 28 November 2026
+## Selected build 11-28-26.1 — 28 November 2026
 
 The selected hybrid replaces endgame gear; level15/20 recipes stay unchanged.
 AP80 now uses41HW/15DWS/14Harper/10AA; Elemental Damage replaces two Thrill
@@ -14,10 +14,16 @@ contributions, proposed filigrees and character bonuses. Fresh Wiki access was
 limited; dated AA evidence and failed source requests are explicitly recorded.
 No optimizer replay, in-game activation or global DPS certification is claimed.
 
-All four builders and63 focused preservation/current/source/snapshot checks
-passed. Separate hybrid prose, build and recipe checks also passed. The full
-suite and exact-head CI remain pending here; their final outcomes belong to
-the draft PR. Headless system Chromium via local HTTP showed no whole-page
+Historical implementation event: PR #51 was opened as a draft on 28 November.
+At `93a3213040e38c3bb6aab07d2f86c303b9fb24be`, all four builders and 644 local
+tests (all 71 modules in four shards) passed. Focused checks also passed; their
+counts overlap. [Exact-head CI run 46130078202](https://github.com/eddiefiggie/eddiefiggie-int-longbow-guide/actions/runs/46130078202)
+passed 644 tests in 837.275 seconds. The initial local serial attempt stopped
+after a source-link guard failure; the link was restored before the passing
+complete sharded run. These results apply only to that commit. The documentation
+successor requires separate exact-head CI, recorded in PR #51.
+Subsequent [direct Wiki observations relayed by the coordinating reviewer](evidence/hybrid-wiki-review-2026-11-28.json)
+are separate from this implementation task’s failed access and from software tests. Headless system Chromium via local HTTP showed no whole-page
 overflow at1440/390px and no broken images. Selected desktop/mobile captures,
 the selected recipe print page and one-page crafting print were inspected;
 not all127 guide PDF pages were reviewed. No merge or deployment was performed.

@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-28",
+  "build": "11-28-26.1",
+  "evidence_kind": "independently relayed direct observation",
+  "observer": "coordinating reviewer, using a separate browser; findings relayed to the implementation task",
+  "implementation_access": "This task’s earlier direct requests failed or returned dated cached content; those outcomes are retained unchanged.",
+  "revision": "not supplied",
+  "scope_limit": "No in-game verification, global DPS result, universal stacking certificate or resolved Healing Amplification +63 procurement is asserted. This is an additive review record, not a replacement for the frozen transferred model.",
+  "observations": [
+    {
+      "url": "https://ddowiki.com/page/Arcane_Archer_enhancements",
+      "reported_observation": "Elemental Damage: +2 bonus Imbue Dice and +5 Universal Spell Power; requires five AA points spent and Elemental Arrows."
+    },
+    {
+      "url": "https://ddowiki.com/page/Shiradi_Champion",
+      "reported_observation": "Flickering Fingers: +1 bonus imbue die per rank. Stay Loud rank 3: 15% Sonic proc, 7d77 scaling with 200% Ranged Power, with +1d77 per seven bonus imbue dice."
+    },
+    {
+      "url": "https://ddowiki.com/page/Imbue",
+      "reported_observation": "The base active die is distinct from bonus imbue dice and excluded from bonus thresholds."
+    },
+    {
+      "url": "https://ddowiki.com/page/Epic_Feats",
+      "reported_observation": "Epic Precision: +5% hit and +15% fortification bypass while using Precision. Patience: -10% attack speed and +1 critical multiplier."
+    },
+    {
+      "url": "https://ddowiki.com/page/Epic_Destiny_Feats",
+      "reported_observation": "Reviewer directly inspected this page for the conditional destiny-feat alternatives; no additional exact tooltip quotation supplied in this follow-up."
+    },
+    {
+      "url": "https://ddowiki.com/page/Legendary_Feats",
+      "reported_observation": "Reviewer directly inspected this page for conditional Scion alternatives; no additional exact tooltip quotation supplied in this follow-up."
+    },
+    {
+      "url": "https://ddowiki.com/page/Spellcraft",
+      "reported_observation": "Each point adds one spell power for the applicable elemental spell powers."
+    },
+    {
+      "url": "https://ddowiki.com/page/Shadowdancer",
+      "reported_observation": "Dark Imbuement is a distinct damage channel from the regular Arcane Archer imbue."
+    },
+    {
+      "url": "https://ddowiki.com/page/Sneak_Attack",
+      "reported_observation": "Conditional sneak damage scales with 150% of the higher Melee or Ranged Power."
+    },
+    {
+      "url": "https://ddowiki.com/page/Item:Ophael%27s_Cincture",
+      "reported_observation": "Deception 12 Enhancement and 6 Insight correspond to +18 and +9 qualifying damage, separately from their hit bonuses."
+    },
+    {
+      "url": "https://ddowiki.com/page/Item:Legendary_Demogorgon%27s_Sinew",
+      "reported_observation": "A Lawful wielder suffers a negative level."
+    }
+  ]
+}

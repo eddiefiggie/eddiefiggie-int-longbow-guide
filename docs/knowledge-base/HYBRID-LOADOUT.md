@@ -34,3 +34,5 @@ Historical `sinew_rocard.py`, its report transcription, previous qualified
 ledgers and proof modules are unchanged. Their old item choices, Quickblade
 benefits, Skull sensitivity and Quality Deadly discrepancy do not establish
 facts about the changed hybrid selection.
+
+Current build 11-28-26.1 source update: see the [separately relayed direct Wiki review](../../evidence/hybrid-wiki-review-2026-11-28.json). The review does not certify in-game activation or resolve conditional HA63 procurement. Selection does not imply deployment.
