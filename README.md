@@ -1,6 +1,8 @@
 # INT Longbow Guide
 
-Selected candidate **11-28-26.2** refines leveling gear in place: heroic skill gems at15, the approved ordinary weapon-ruby exception from20, and conditional alternatives. Endgame and AP/DP stay unchanged. See [leveling evidence](evidence/leveling-strategy-2026-11-28.json) and the [preparation sheet](leveling-gear-print.html). Run `python3 tools/build_leveling_strategy.py` before the existing builders when changing its maintained sections.
+Editorial candidate **11-28-26.3** reorganizes the selected guide around first steps, leveling and play, with advanced references kept accessible. Gear, AP/DP, feat choices and published snapshots are unchanged. See the [claim-preservation map and measurement method](docs/knowledge-base/EDITORIAL-2026-11-28.md). This candidate is not a deployment receipt.
+
+Build **11-28-26.2** refines leveling gear in place: heroic skill gems at15, the approved ordinary weapon-ruby exception from20, and conditional alternatives. Endgame and AP/DP stay unchanged. See [leveling evidence](evidence/leveling-strategy-2026-11-28.json) and the [preparation sheet](leveling-gear-print.html). Run `python3 tools/build_leveling_strategy.py` before the existing builders when changing its maintained sections.
 
 A complete plan for one Dungeons & Dragons Online character: an Intelligence-based longbow archer, levels 1-36 and Reaper 10, built as a reincarnation platform (Rogue 1 / Ranger 9 / ten levels of the past-life class).
 

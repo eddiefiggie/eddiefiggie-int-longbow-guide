@@ -52,13 +52,21 @@ def validate(data,html):
     assert [a.attrs['href'] for a in block.nodes('a')]==[URL,URL+'#Woeful_(Weapons)_2','https://ddowiki.com/page/Item:Legendary_Bleak_Memento']
     start=html.index('<div id="legendary-bow-subtotal">')
     assert html.rfind('</table></div>',0,start)>html.index('id="crafted-endgame-bow"')
-    assert start<html.index('id="endgame-kit-ml35-36"')
+    # The editorial layout moves this historical reference after current gear.
+    # Keep its budget inside the exact historical crafting section instead.
+    historical=[n for n in doc.nodes('section') if n.attrs.get('id')=='historical-calamitous-crafting']
+    assert len(historical)==1 and block in historical[0].nodes('div')
 
 class LegendaryBudgetTests(unittest.TestCase):
     def test_evidence_arithmetic_and_visible_scope(self):
         raw=SOURCE.read_bytes()
         assert len(raw)==612486 and hashlib.sha256(raw).hexdigest()=='e40935cdc1a352a7fa3dde5af1fd7a852e0a4e50f9d9ed3c44dfdb3cbbf5458e'
         validate(json.loads(raw),(ROOT/'index.html').read_text())
+    def test_budget_cannot_escape_its_historical_recipe(self):
+        html=(ROOT/'index.html').read_text()
+        budget=re.search(r'<div id="legendary-bow-subtotal">.*?</div>',html,re.S).group()
+        moved=html.replace(budget,'',1).replace('</main>',budget+'</main>',1)
+        with self.assertRaises(AssertionError):validate(json.loads(SOURCE.read_text()),moved)
     def test_negative_controls(self):
         data=json.loads(SOURCE.read_text());html=(ROOT/'index.html').read_text()
         for old,new in [('175 each','150 each'),('100 Legendary Bleak Wires; 50','20 Legendary Bleak Wires; 50'),('75 Bleak Mementos instead','50 Bleak Mementos instead'),('25 (blank) + ','') ,('25 (blank) + ','25 (blank) + 25 (blank) + '),('selected Legendary Weapon fill','selected Heroic Weapon fill'),('selected Legendary Weapon fill','selected Legendary Accessory fill'),('not a complete-cost or current-availability promise','a complete-cost and current-availability promise'),('Woeful_(Weapons)_2','Woeful_(Weapons)'),('id="legendary-bow-subtotal"','id="hidden-budget"')]:
