@@ -3,7 +3,6 @@
   "observer": "Coordinating root, direct internal Chrome; relayed to implementation agent",
   "method": "Transferred source observations, not independent implementation-agent browsing or in-game tests",
   "receipts": {
-    "Base_attack_bonus": 728076,
     "Manyshot": 721096,
     "Horizon_Walker_enhancements": 721857,
     "Shiradi_Champion": 720961,
@@ -17,12 +16,13 @@
     "Item:Legendary_Ring_of_Unnatural_Accuracy": 632763,
     "Doubleshot_(epic_destiny_feat)": 613155,
     "Harbinger_of_Chaos": 679073,
-    "Past_Life:_Doubleshot": 661873,
     "Doubleshot": 719351,
     "Reaper_enhancements": 719523,
     "Aasimar_Scourge": 690304,
-    "Reaper": 717084,
-    "Devil": 674543
+    "Base_Attack_Bonus": 728076,
+    "Doubleshot_(epic_past_life_feat)": 661873,
+    "Reaper_race": 717084,
+    "Devil_race": 674543
   },
   "bab_cap": 25,
   "manyshot_factor": 1.5,
@@ -52,8 +52,8 @@
     "bonus": 30,
     "duration_seconds": 30,
     "cooldown_seconds": 40,
-    "charges": 1,
-    "reaper_only": true
+    "reaper_only": true,
+    "charge_cost_per_activation": 1
   },
   "uncredited_dark_imbuement": 2,
   "limits": [
