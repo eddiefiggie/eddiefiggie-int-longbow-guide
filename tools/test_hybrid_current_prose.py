@@ -20,7 +20,7 @@ def validate(html):
     for anchor in ('survivability-gear','doubleshot-at-cap','synergy-audit','current-gear-reconciliation'):
         assert anchor in byid, anchor
     text = norm(byid['current-gear-reconciliation'].text())
-    for phrase in ('Fortification 244%', 'Selected gear 35', 'Armor-Piercing 38',
+    for phrase in ('Fortification 244%', 'Selected gear35Coldlight:', 'Armor-Piercing 38',
                    'Unbreakable Divinity’s Green socket', 'Orange Acid 10d6 and Purple Shock 10d6',
                    'INT33', 'Gear dice:', 'Deception18', 'Monolith 15 Artifact',
                    'does not establish proc uptime', 'Nearly Complete choices are permanent'):
