@@ -942,3 +942,7 @@ The owner also approved Music2→Jack2 at25, Jack3 at81 and Music1/2 at82/83. Al
 ## 29 November 2026 — current reader-path cleanup, candidate .5
 
 Removed rejected-option prose and embedded superseded comparisons; kept current branches, source caveats and literal historical evidence. The level35 summary now says dodge bypass, consistent with the reviewed Cut to the Soul node. Selected records, numeric gear contributions and all seven planner captures remain unchanged. Maintained renderers now omit internal dataset/transfer/solver commentary and consolidate duplicate gear tables. See [scope, measurements and preservation](docs/knowledge-base/CURRENT-CLEANUP-2026-11-29.md). Required source/sequence gate and focused current/historical checks run; final aggregate and exact-head CI results belong to the PR evidence, not an assumed release claim. Browser QA covers desktop/mobile entry point, image/planner/archive links and sampled print output; no in-game verification.
+
+## 29 November 2026 — reader follow-through, candidate .6
+
+Removed remaining rejected-feat and unselected-kit comparisons, retained positive selected facts and actual alternatives, and disambiguated Contents gear headings. No build/recipe/source-input changes. [Preservation ledger](docs/knowledge-base/READER-FOLLOWTHROUGH-2026-11-29.md); exact validation results belong to the draft PR. Prior historical records remain literal.

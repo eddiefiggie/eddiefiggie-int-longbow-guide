@@ -33,12 +33,14 @@ class CurrentCleanup(unittest.TestCase):
    self.assertIn(a,s)
    with self.subTest(a=a),self.assertRaises(AssertionError):validate(s.replace(a,b))
  def test_selected_records_generated_tables_and_history_unchanged(self):
-  d=json.loads((ROOT/'evidence/current-cleanup-2026-11-29.json').read_text());s=(ROOT/'index.html').read_text()
+  d=json.loads((ROOT/'evidence/current-cleanup-2026-11-29.json').read_text());current=(ROOT/'index.html').read_text()
+  from reader_followthrough_preservation import predecessor_html as before_followthrough
+  s=before_followthrough(current)
   for path,digest in d['protected_files'].items():self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)
   for block,digest in d['generated_blocks'].items():
    raw=re.search(r'<!-- '+re.escape(block)+r':start -->.*?<!-- '+re.escape(block)+r':end -->',s,re.S).group()
    self.assertEqual(hashlib.sha256(raw.encode()).hexdigest(),digest,block)
-  before=predecessor_html(s);fixture=json.loads((ROOT/'tools/fixtures/current-cleanup/preservation.json').read_text())
+  before=predecessor_html(current);fixture=json.loads((ROOT/'tools/fixtures/current-cleanup/preservation.json').read_text())
   self.assertEqual(hashlib.sha256(before.encode()).hexdigest(),fixture['before_sha256'])
   self.assertEqual(hashlib.sha256(s.encode()).hexdigest(),fixture['after_sha256'])
   self.assertTrue(set(re.findall(r'\bid="([^"]+)"',before))<=set(re.findall(r'\bid="([^"]+)"',s)))

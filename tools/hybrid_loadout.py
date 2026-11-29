@@ -91,7 +91,7 @@ def render_recipe(data):
     validate(data)
     return ('<section id="wisdom-loadout-selection" aria-labelledby="wisdom-loadout-title"><h3 id="wisdom-loadout-title">Hybrid Monolith / Sinew–Rocard kit</h3><p><span class="tag">FINISHED LEVEL 36</span> Thirteen equipped items, distinct rings, Rocard sole Minor Artifact, 34 selected augment fills; no quiver credited. Legendary Sun/Moon versions are selected. Paralyzing retained.</p><p class="note"><strong>Alignment:</strong> Sinew imposes one negative level on a Lawful wearer.</p>'
             +table('Exact hybrid equipment, crafts and selected socket fills',['Slot','Item','Base → finished ML','Selected crafts / construction','Selected sockets'],recipe_rows(data))
-            +'<p><strong>Set:</strong> Legendary Eyes of the Black Earth and Legendary The Earth and the Sky activate the two-piece Legendary Temple’s Monolith. Tempest is not active. No augment-set bonus is credited.</p><p><strong>Permanent preparation:</strong> Nearly Complete selects Volley Enhancement INT +16, Divinity Insight INT +7 and Queen Insight CON +7 (25 Legendary Abyssal Gems each); another copy is needed to change a completed choice. Construct the Compass from the Legendary precursor, catalyst and five gems; remove precursor augments before consumption. Rocard selects Quality INT +3, and Ophael Quality CON +3. The six Viktranium fills need 225 each of the four common Legendary Bleak materials, 100 Wires, 100 Transformers and 50 raid-only Mementos; Miserable/Woeful require the Wicked device. Use a Viktranium Pick to preserve replaced fills.</p>'
+            +'<p><strong>Set:</strong> Legendary Eyes of the Black Earth and Legendary The Earth and the Sky activate the two-piece Legendary Temple’s Monolith. No augment-set bonus is credited.</p><p><strong>Permanent preparation:</strong> Nearly Complete selects Volley Enhancement INT +16, Divinity Insight INT +7 and Queen Insight CON +7 (25 Legendary Abyssal Gems each); another copy is needed to change a completed choice. Construct the Compass from the Legendary precursor, catalyst and five gems; remove precursor augments before consumption. Rocard selects Quality INT +3, and Ophael Quality CON +3. The six Viktranium fills need 225 each of the four common Legendary Bleak materials, 100 Wires, 100 Transformers and 50 raid-only Mementos; Miserable/Woeful require the Wicked device. Use a Viktranium Pick to preserve replaced fills.</p>'
             +render_filigrees(data)+'</section>')
 
 ACQUISITION_START = '<!-- hybrid-acquisition:start -->'
@@ -117,7 +117,7 @@ def total_rows(data):
 
 def render_priorities(data):
     validate(data)
-    return '<section id="current-affix-priority"><h3 id="current-affix-priority-title">Gear bonuses</h3><p>These estimated gear-only bonuses exclude filigrees, feats, enhancements, ranks, ability modifiers and buffs. Same-type bonuses can overlap.</p>'+table('Estimated gear bonuses',['Bonus','Gear total','Contributors'],total_rows(data))+'</section>'
+    return '<section id="current-affix-priority"><h3 id="current-affix-priority-title"><span id="affix-priority">Gear bonus totals</span></h3><p>These estimated gear-only bonuses exclude filigrees, feats, enhancements, ranks, ability modifiers and buffs. Same-type bonuses can overlap.</p>'+table('Estimated gear bonuses',['Bonus','Gear total','Contributors'],total_rows(data))+'</section>'
 
 def render_onepage_rows(data):
     validate(data)
