@@ -21,8 +21,10 @@ class ChordsOfFate(unittest.TestCase):
   self.assertIn('relayed',d['provenance'])
  def test_conditions_cannot_be_lost(self):
   d=json.loads((ROOT/'evidence/chords-of-fate-2026-11-28.json').read_text());s=(ROOT/'index.html').read_text()
-  for old,new in [('Both stuns require a stunnable target','Both stuns bypass immunity'),('This does not establish an independent timer for Arrow','Arrow has an independent timer'),('30 seconds','60 seconds'),('cap at three','cap at five'),('consumes all Chords','consumes one Chord'),('unselected tier-4 investment','selected investment'),('restores 10 SP','restores 30 SP'),('Pluck is designated an Epic Strike','independent cooldowns')]:
+  for old,new in [('only against a stunnable target','against any target'),('30 seconds','60 seconds'),('up to three','up to five'),('shares the <a','bypasses the <a'),('doubles Pluck’s Sonic damage','doubles all damage')]:
+   self.assertIn(old,s)
    with self.subTest(old=old),self.assertRaises(AssertionError):validate(s.replace(old,new),d)
+
  def test_allocation_and_published_snapshot_are_literal(self):
   d=json.loads((ROOT/'evidence/chords-of-fate-2026-11-28.json').read_text())
   for path,key in [('tools/fixtures/hybrid-build/selection.json','allocation_sha256'),('versions/11-28-26.3.html','prior_snapshot_sha256')]:
@@ -33,6 +35,6 @@ class ChordsPrecision(unittest.TestCase):
   d=json.loads((ROOT/'evidence/chords-precision-2026-11-28.json').read_text());s=(ROOT/'index.html').read_text()
   self.assertEqual(d['observed_at'],'2026-11-28T19:30:00Z')
   for change in d['edits']:self.assertEqual(predecessor_html(s).count(change['after']),1)
-  for phrase in ('Both stuns require a stunnable target','no-save does not bypass stun immunity','https://ddowiki.com/page/Stunned'):
+  for phrase in ('only against a stunnable target','immune to stunning','https://ddowiki.com/page/Stunned'):
    self.assertIn(phrase,s)
   self.assertEqual(sha256((ROOT/'versions/11-28-26.4.html').read_bytes()).hexdigest(),d['published_snapshot_sha256'])

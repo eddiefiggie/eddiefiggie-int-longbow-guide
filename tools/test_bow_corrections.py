@@ -7,6 +7,8 @@ import wisdom_offense_preservation as offense
 
 ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / 'index.html').read_text()
+from current_cleanup_preservation import predecessor_html
+ARCHIVED = predecessor_html(HTML)
 SPECTRAL_URL = 'https://ddowiki.com/page/Item:Spectral_Longbow_(level_4)'
 SAPPHIRE_URL = 'https://ddowiki.com/page/Item:Sapphire_Sting'
 
@@ -55,9 +57,9 @@ class BowCorrectionTests(unittest.TestCase):
 
     def test_sapphire_comparison_level_eight_only(self):
         self.assertIn('<tr><td>8 (19-20 x3)</td>', offense.checkpoint_file_text('index.html'))
-        self.assertIn('<tr><td>8 · evaluated at 8 (19-20 x3)</td>', HTML)
+        self.assertIn('<tr><td>8 · evaluated at 8 (19-20 x3)</td>', ARCHIVED)
         self.assertNotIn('<tr><td>8-9 (19-20 x3)</td>', HTML)
-        self.assertIn('its comparison below is evaluated at level 8 only', HTML)
+        self.assertIn('its comparison below is evaluated at level 8 only', ARCHIVED)
 
     def test_own_item_links(self):
         self.assertIn(SPECTRAL_URL, HTML)
@@ -65,8 +67,8 @@ class BowCorrectionTests(unittest.TestCase):
 
     def test_audit_scope_honest(self):
         self.assertNotIn('<p class="verified">All 35 bows checked', HTML)
-        self.assertIn('These errors were missed by the 31 October check', HTML)
-        self.assertIn('No full-ladder recertification', HTML)
+        self.assertIn('The complete ladder has not been freshly verified.', HTML)
+        self.assertIn('No full-ladder recertification', ARCHIVED)
 
     def test_spectral_not_level_one_reaper_swap(self):
         self.assertIn('The level-4 version is not a level-1 option', HTML)

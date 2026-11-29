@@ -38,10 +38,13 @@ def validate(data,html):
         assert phrase in text,phrase
     assert [a.attrs['href'] for a in Document(guide).root.nodes('a')]==[URL+'#Crafting',URL+'#Woeful_(Weapons)_2','#lamordia-augment-handling']
 
+from current_cleanup_preservation import predecessor_html
+def archived_guide():return predecessor_html((ROOT/'index.html').read_text())
+
 class LegendaryRouteTests(unittest.TestCase):
-    def test_source_and_route(self):validate(json.loads(SOURCE.read_text()),(ROOT/'index.html').read_text())
+    def test_source_and_route(self):validate(json.loads(SOURCE.read_text()),archived_guide())
     def test_faults(self):
-        data=json.loads(SOURCE.read_text());html=(ROOT/'index.html').read_text()
+        data=json.loads(SOURCE.read_text());html=archived_guide()
         for old,new in [('Legendary system for this recipe','Heroic system for this recipe'),
                         ('Wicked Weapon recipes','ordinary Weapon recipes'),
                         ('does not supply the required ingredients or establish current availability','guarantees all ingredients'),

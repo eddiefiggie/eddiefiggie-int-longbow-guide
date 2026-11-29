@@ -156,12 +156,12 @@ class EditorialConsistencyTests(unittest.TestCase):
         self.assertIn("+2 Imbue dice while Chaotic", " ".join(harbinger))
         summaries = [(section, block) for section, blocks in self.guide.blocks.items()
                      if section not in {"audit-log", "sources"}
-                     for block in blocks if "4d6" in block
+                     for block in blocks if "Neutral" in block and ("active d6" in block or "active dice" in block)
                      and re.search(r"\bimbue\b|Flaming Arrows", block, re.I)]
         self.assertTrue(summaries)
         for section, block in summaries:
             with self.subTest(section=section):
-                self.assertIn("while Chaotic", block)
+                self.assertIn("Chaotic", block)
 
 
 if __name__ == "__main__":

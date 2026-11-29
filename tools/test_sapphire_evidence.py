@@ -28,6 +28,17 @@ def current_guide_record(original):
     roadmap = [claim for claim in record['guide_claims'] if claim['name'] == 'roadmap']
     assert len(roadmap) == 1
     roadmap[0]['context_text'] = CURRENT_ROADMAP_CONTEXT
+    # The removed score model and dated audit remain tested on the immutable
+    # original checkpoint above; all current item/roadmap claims stay live.
+    record['guide_claims']=[c for c in record['guide_claims'] if c['name'] not in ('model boundary','audit history')]
+    for c in record['guide_claims']:
+        if c['name']=='levelling kit':
+            c['context_text']='WeaponCheap Shot (5), Sapphire Sting (7), then Silver Longbow or a crafted Calamitous Longbow at 8Bow details and where to find them'
+            c['required']=['Sapphire Sting (7)','Bow details and where to find them']
+        if c['starts_with'].startswith('Targeted correction'):
+            c['starts_with']='Item-source limits:'
+            c['context_text']='Item-source limits: Spectral Longbow (level 4) requires level 4; Sapphire Sting has listed 19-20/x3; Keen is not listed. The complete ladder has not been freshly verified.'
+            c['required']=['Sapphire Sting has listed 19-20/x3; Keen is not listed.','The complete ladder has not been freshly verified.']
     return record
 
 
@@ -145,23 +156,24 @@ class SapphireEvidenceTests(unittest.TestCase):
         # Use parsed text replacement for every required claim, so inline anchors
         # cannot prevent the deliberate deletion from reaching the validator.
         from sapphire_evidence import Document, norm
-        for claim in self.record['guide_claims']:
-            for required in claim['required']:
-                with self.subTest(claim=claim['name'], required=required):
-                    doc = Document(self.guide).root
-                    block = next(n for tag in ('tr', 'li', 'p') for n in doc.nodes(tag)
-                                 if norm(n.text()).startswith(claim['starts_with']))
-                    # Flatten only the chosen actual block, leaving its context
-                    # and every other block intact, then delete the required claim.
-                    text = norm(block.text())
-                    original = self.guide
-                    # Replace the entire matching markup block with flattened text.
-                    import re
-                    candidates = re.findall(r'<'+block.tag+r'\b[^>]*>.*?</'+block.tag+'>', original, re.S)
-                    markup = next(b for b in candidates if norm(Document(b).root.text()) == text)
-                    mutant = original.replace(markup, '<'+block.tag+'>'+text.replace(required, '[REMOVED]')+'</'+block.tag+'>', 1)
-                    with self.assertRaises(ValueError):
-                        validate_guide(mutant, self.source, self.current_record)
+        for html,record in ((offense.checkpoint_file_text('index.html'),self.record),(self.guide,self.current_record)):
+            for claim in record['guide_claims']:
+                for required in claim['required']:
+                    with self.subTest(claim=claim['name'], required=required):
+                        doc = Document(html).root
+                        block = next(n for tag in ('tr', 'li', 'p') for n in doc.nodes(tag)
+                                     if norm(n.text()).startswith(claim['starts_with']))
+                        # Flatten only the chosen actual block, leaving its context
+                        # and every other block intact, then delete the required claim.
+                        text = norm(block.text())
+                        original = html
+                        # Replace the entire matching markup block with flattened text.
+                        import re
+                        candidates = re.findall(r'<'+block.tag+r'\b[^>]*>.*?</'+block.tag+'>', original, re.S)
+                        markup = next(b for b in candidates if norm(Document(b).root.text()) == text)
+                        mutant = original.replace(markup, '<'+block.tag+'>'+text.replace(required, '[REMOVED]')+'</'+block.tag+'>', 1)
+                        with self.assertRaises(ValueError):
+                            validate_guide(mutant, self.source, record)
 
 
 if __name__ == '__main__':

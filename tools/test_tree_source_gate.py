@@ -64,7 +64,7 @@ class ReviewedTreeGate(unittest.TestCase):
    validate(d,path)
  def test_default_defense_copy_and_sources(self):
   s=(ROOT/'index.html').read_text();active=s[:s.index('id="reaper-10"')]
-  for text in ('Skilled Navigator 2','+4 saves vs traps','does not establish immunity to Command','39: if those sources apply'):
+  for text in ('Skilled Navigator 2','+4 saves vs traps','does not establish immunity to Command','does not depend on an ability-score breakpoint'):
    self.assertIn(text,active)
   for text in ('Displacement on demand','so Displacement never lapses','Displacement up, Mark','Protection from Evil blocks Command'):
    self.assertNotIn(text,active)

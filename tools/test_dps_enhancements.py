@@ -26,7 +26,7 @@ class DPSPlan(unittest.TestCase):
  def test_source_and_render_are_current(self):
   d=load();s=(ROOT/'index.html').read_text();self.assertEqual(render(s,d),s);self.assertEqual(planner(d),(ROOT/'enhancement-planner.html').read_text())
   self.assertEqual({x['revision'] for x in d['sources']},{730899,723355,723274,721857,720961})
-  for text in ('12 bonus / 13 active dice on Neutral; 14 bonus / 15 active while Chaotic','41 HW / 12 DWS / 17 Harper / 10 AA','one less save versus spells','19.425','31.08','not in-game captures'):
+  for text in ('12 bonus / 13 active dice on Neutral; 14 bonus / 15 active while Chaotic','41 HW / 12 DWS / 17 Harper / 10 AA','depend on your actual Favored Enemies','19.425','31.08','not in-game captures'):
    self.assertIn(text,s)
   for tree in ('hw','dws','harper','aa'):
    self.assertTrue((ROOT/f'img/dps-{tree}.png').read_bytes().startswith(b'\x89PNG'))

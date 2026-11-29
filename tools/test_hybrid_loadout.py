@@ -6,7 +6,7 @@ from unittest.mock import patch
 from pathlib import Path
 from hybrid_loadout import ROOT, SOURCE
 from wisdom_loadout import load
-from hybrid_loadout import validate, render_filigrees, render_recipe
+from hybrid_loadout import validate, render_filigrees, render_recipe, limits
 
 class HybridRecipeTests(unittest.TestCase):
     def test_current_structure(self):
@@ -41,8 +41,8 @@ class HybridRecipeTests(unittest.TestCase):
         with patch.object(Path,'read_text',return_value=json.dumps(source)):
             with self.assertRaises(ValueError):render_filigrees(d)
     def test_alignment_and_source_scope_visible(self):
-        text=render_recipe(load())
-        for required in ['one negative level','no quiver','not original solver','procurement','permanent']:
+        text=render_recipe(load())+limits(load())
+        for required in ['one negative level','no quiver','not been verified in game','procurement','Permanent']:
             self.assertIn(required,text)
 
 if __name__=='__main__':unittest.main()

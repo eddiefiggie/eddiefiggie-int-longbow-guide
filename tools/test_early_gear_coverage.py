@@ -7,15 +7,10 @@ from test_editorial_consistency import GuideText
 from test_lamordia_handling import Document, guide_content, guide_text
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTE = ('The ten armor and accessory entries below are labelled ML 3 in this Guide, including '
-        'the Saltmarsh Explorer pieces. On those listed minimum levels, they are not a level-1 '
-        'or level-2 loadout. This Guide does not yet establish a complete level 1–2 kit; '
-        'the weapon and quiver entries remain separate. This clarifies the existing labels, '
-        'not a fresh verification of item eligibility.')
+NOTE = 'The ten armor and accessory pieces below list ML 3, including the Saltmarsh Explorer pieces. You cannot wear them at levels 1–2. No complete level 1–2 kit is recommended here; check the separate weapon and quiver levels.'
 SUMMARY = ('Selected Saltmarsh pieces from 3, according to the ML 3 labels below; '
            'a complete level 1–2 kit is not established here.')
-INTRO = ('The bands group the selected loadouts; use the minimum level listed for each item, '
-         'not the start of the band.')
+INTRO = 'Use each item’s listed minimum level, not the start of its gear band.'
 
 
 def validate(html):
@@ -37,6 +32,8 @@ def validate(html):
     band = html[html.index('<h4 id="gear-band-1-4">Levels 1-4</h4>'):html.index('<h4 id="gear-band-5-9">Levels 5-9</h4>')]
     assert 'id="early-gear-coverage"' in band and band.index('id="early-gear-coverage"') < band.index('<table>'), 'note beside early kit'
     table = re.search(r'<table>.*?</table>', band, re.S)[0]
+    # Restore only the explicitly editorial cell text before checking all item bytes.
+    table=table.replace('No specific recommendation','none in the dataset').replace('<a href="#bow-ladder-levels-1-36">Bow details and where to find them</a>','Bow ladder (build decision): the dataset’s weapon rows are repeating crossbows and are not used')
     assert hashlib.sha256(table.encode()).hexdigest() == '82849b89490dc243c05eb239a9841586e3c7215b0598ca6316aad3ba6e7870e7', 'all original early item rows preserved'
     assert table.count('(ML 3)') == 10, 'ten printed ML3 labels, not external certification'
 
@@ -51,9 +48,9 @@ class EarlyGearCoverageTests(unittest.TestCase):
                    (SUMMARY, 'The levelling set, levels 1-4 (Saltmarsh Explorer pieces)'),
                    (INTRO, 'The bands are the levels at which the loadout changes.'),
                    ('the Loupe’s +6 from its listed ML 3 through level 9', 'the Loupe’s +6 at 1-9'),
-                   ('does not yet establish a complete level 1–2 kit', 'establishes a complete level 1–2 kit'),
-                   ('not a fresh verification of item eligibility', 'freshly verified item eligibility'),
-                   ('are labelled ML 3 in this Guide', 'are officially certified ML 3'),
+                   ('No complete level 1–2 kit is recommended here','This is a complete level 1–2 kit'),
+                   ('You cannot wear them at levels 1–2','Wear them at level 1'),
+                   ('pieces below list ML 3','pieces below list ML 1'),
                    ('Smuggler\'s Gear</a> (ML 3)', 'Smuggler\'s Gear</a> (ML 1)')]
         for old, new in changes:
             with self.subTest(old=old):

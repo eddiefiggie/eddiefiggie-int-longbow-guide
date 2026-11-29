@@ -26,7 +26,7 @@ def validate(html):
                    'does not establish proc uptime', 'Nearly Complete choices are permanent'):
         assert phrase in text, phrase
     forts = [norm(n.text()) for n in nodes if n.attrs.get('data-selected-stat') == 'Fortification']
-    assert len(forts) == 3 and all('244%' in t and 'transferred model' in t for t in forts)
+    assert len(forts) == 3 and all('244%' in t and 'estimate' in t.lower() for t in forts)
     armor = next(n for n in nodes if n.tag == 'td' and 'The selected endgame kit uses one armor:' in n.text())
     assert 'Legendary Downcast Vest' in armor.text()
     for n in nodes:
