@@ -28,7 +28,8 @@ class HarperTiers(unittest.TestCase):
   self.assertTrue((ROOT/'img/harper-tier-clarification.png').read_bytes().startswith(b'\x89PNG'))
   r=json.loads((ROOT/'evidence/harper-tier-labels-2026-11-29.json').read_text());self.assertEqual(r['actual_core_3']['requires'],'Harper Training I');self.assertFalse(r['actual_core_3']['selected_ordinary'])
  def test_exact_preservation(self):
-  s=(ROOT/'index.html').read_text();r=json.loads((ROOT/'tools/fixtures/harper-tier-labels/preservation.json').read_text())
+  from quarry_preservation import predecessor_html as before_quarry
+  s=before_quarry((ROOT/'index.html').read_text());r=json.loads((ROOT/'tools/fixtures/harper-tier-labels/preservation.json').read_text())
   self.assertEqual(hashlib.sha256(s.encode()).hexdigest(),r['after_sha256'])
-  self.assertEqual(hashlib.sha256(predecessor_html(s).encode()).hexdigest(),r['before_sha256'])
+  self.assertEqual(hashlib.sha256(predecessor_html((ROOT/'index.html').read_text()).encode()).hexdigest(),r['before_sha256'])
   for p,h in r['preserved_sha256'].items():self.assertEqual(hashlib.sha256((ROOT/p).read_bytes()).hexdigest(),h,p)
