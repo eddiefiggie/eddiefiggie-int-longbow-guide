@@ -23,7 +23,7 @@ The new regression rejects Quicken, Arrow, rejected Vistani splash, Increased Em
 
 ## Reader measurements and browser checks
 
-Same Chromium procedure on .4 and .5: main text with all expandable references open falls **52,054 → 38,767 words (25.5%)**. Main-reading text excluding expandable references falls **27,481 → 25,362 (7.7%)**. These include table text and exclude sidebar navigation; the receipt records the measurement method.
+Same Chromium procedure on .4 and .5: main text with all expandable references open falls **52,054 → 38,741 words (25.6%)**. Main-reading text excluding expandable references falls **27,481 → 25,338 (7.8%)**. These include table text and exclude sidebar navigation; the receipt records the measurement method.
 
 Desktop 1280×900 and mobile 390×844: navigation, seven image loads, image zoom, accessible planner and archived deep link checked; no page overflow or JavaScript errors. A4 PDF generated (134 pages); sampled output inspected. Full print pagination was not exhaustively reviewed. No fresh Wiki research or in-game testing was needed for this editorial pass. The source-backed dodge-bypass correction uses existing independently reviewed records.
 

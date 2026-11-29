@@ -144,7 +144,7 @@
   },
   "all_reader_words": {
     "before": 52580,
-    "after": 39187
+    "after": 39161
   },
   "removed": [
     "Quicken rejected-feat discussion",
@@ -173,8 +173,8 @@
       "allMainWords": 52054
     },
     "after": {
-      "mainReadingWords": 25362,
-      "allMainWords": 38767
+      "mainReadingWords": 25338,
+      "allMainWords": 38741
     },
     "images": 7,
     "zoom": true,

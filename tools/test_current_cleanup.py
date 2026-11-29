@@ -14,7 +14,7 @@ class Text(HTMLParser):
  def handle_data(self,s):
   if not self.skip:self.parts.append(s)
 def reader_text(s):return ' '.join(' '.join(Text(s).parts).split())
-BANNED=('Quicken','Arrow of Discord','Increased Empathy','Favored Hunter is no longer','Vistani splash','What the audit changed','earlier passive Doubleshot 128','39-point challenger','former level-20 kit','dataset','solver','transferred model','source packet was unavailable','report was not replayed','independent reviewer','implementation received','supplied report','repeating crossbows','direct recheck unavailable','rechecks remain unavailable','structural checks','source receipts')
+BANNED=('Quicken','Arrow of Discord','Increased Empathy','Favored Hunter is no longer','Vistani splash','What the audit changed','earlier passive Doubleshot 128','39-point challenger','former level-20 kit','dataset','solver','transferred model','source packet was unavailable','report was not replayed','independent reviewer','implementation received','supplied report','repeating crossbows','direct recheck unavailable','rechecks remain unavailable','structural checks','source receipts','selected model','13-item model','this model does not prove')
 def validate(s):
  t=reader_text(s)
  for phrase in BANNED:assert phrase.casefold() not in t.casefold(),phrase
