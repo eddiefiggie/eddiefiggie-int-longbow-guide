@@ -1,6 +1,8 @@
 # INT Longbow Guide
 
-Candidate **11-29-26.7** trims repeated player instructions and links the complete endgame farming catalog as a separate generated reference. Build choices and recipes are unchanged. See [claim-preservation map and measurements](docs/knowledge-base/PLAYER-TRIM-2026-11-29.md).
+Candidate **11-29-26.8** synchronizes main/Scourge trained skill targets, with legal catch-up, corrected creation/tome timing and a separate Fighter past-life exception. Run `python3 tools/build_skill_schedule.py` to regenerate the schedules. See [source receipts](evidence/skill-sync-sources-2026-11-29.json). No class split, feat, AP/DP or gear changes.
+
+Prior selected **11-29-26.7** trims repeated player instructions and links the complete endgame farming catalog as a separate generated reference. Build choices and recipes are unchanged. See [claim-preservation map and measurements](docs/knowledge-base/PLAYER-TRIM-2026-11-29.md).
 
 Prior selected build **11-29-26.6** completes the narrow reader cleanup; selected builds and recipes are unchanged. See [preservation ledger](docs/knowledge-base/READER-FOLLOWTHROUGH-2026-11-29.md).
 

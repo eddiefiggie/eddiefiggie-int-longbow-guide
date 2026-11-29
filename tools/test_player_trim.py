@@ -22,12 +22,14 @@ class PlayerTrim(unittest.TestCase):
    with self.subTest(before=before),self.assertRaises(AssertionError):validate_current(s.replace(before,''),ref)
   with self.assertRaises(AssertionError):validate_current(s,ref.replace('Healing Amplification +63',''))
  def test_all_selected_tables_images_history_and_evidence_unchanged(self):
-  d=json.loads((ROOT/'evidence/player-trim-2026-11-29.json').read_text());s=(ROOT/'index.html').read_text()
+  d=json.loads((ROOT/'evidence/player-trim-2026-11-29.json').read_text());current=(ROOT/'index.html').read_text()
+  from skill_sync_preservation import predecessor_html as before_skills
+  s=before_skills(current)
   for path,digest in d['protected_files'].items():self.assertEqual(sha((ROOT/path).read_bytes()),digest,path)
   for block,digest in d['generated_blocks'].items():
    m=re.search(r'<!-- '+re.escape(block)+r':start -->.*?<!-- '+re.escape(block)+r':end -->',s,re.S)
    self.assertIsNotNone(m,block);self.assertEqual(sha(m[0].encode()),digest,block)
-  old=predecessor_html(s)
+  old=predecessor_html(current)
   # Every prior table stays literal after reversing only the authorized
   # journey milestone wording; route choices are independently checked.
   combined=s+(ROOT/'endgame-acquisition.html').read_text()
@@ -40,4 +42,5 @@ class PlayerTrim(unittest.TestCase):
   self.assertTrue(set(d['old_links'])<=set(re.findall(r'href="([^"]+)"',combined)))
  def test_exact_editorial_reversal(self):
   s=(ROOT/'index.html').read_text();d=json.loads((ROOT/'tools/fixtures/player-trim/preservation.json').read_text())
-  self.assertEqual(sha(s.encode()),d['after_sha256']);self.assertEqual(sha(predecessor_html(s).encode()),d['before_sha256'])
+  from skill_sync_preservation import predecessor_html as before_skills
+  self.assertEqual(sha(before_skills(s).encode()),d['after_sha256']);self.assertEqual(sha(predecessor_html(s).encode()),d['before_sha256'])
