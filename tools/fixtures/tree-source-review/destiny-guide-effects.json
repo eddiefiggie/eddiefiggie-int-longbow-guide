@@ -16,7 +16,7 @@
   },
   "Fatesinger": {
     "0": "Each core +5 Ranged Power and +15 HP; Magical Training; +1 all abilities and saves",
-    "1": "Single-target strike with +30% damage, +4 threat range, 2d10 Sonic per level at 200% Ranged Power, stun on critical; 20% chance per hit to stack +10% Sonic vulnerability and -5 AC (3 stacks). Music supplies +6 Universal Spell Power. Harmonic Resonance is one 2-point purchase (\u201cEDP Cost: 2, Ranks: 1\u201d)",
+    "1": "Single-target strike with +30% damage, +4 threat range, 2d10 Sonic per level at 200% Ranged Power, stun on critical; 20% chance per hit to stack +10% Sonic vulnerability and -5 AC (3 stacks). Jack supplies +2 all skills, including Spellcraft, Perform, trapping and UMD. Harmonic Resonance is one 2-point purchase (\u201cEDP Cost: 2, Ranks: 1\u201d)",
     "2": "-25% threat; +10 Positive Spell Power",
     "3": "Rank 3 doubles the Sonic damage of this tree\u2019s epic strikes"
   }

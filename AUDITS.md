@@ -936,3 +936,5 @@ The same .4 note revision highlights Stealthy’s rank-3 sneak die and distingui
 ## Consolidated .4 — destiny planning and CI duration
 
 The owner approved Technician1 at29 instead of Shadowdancer Stealthy1, preserving the Reflex alternative and all other purchases. Both complete76–91 sequences are source-checked. Concise Stay Loud, Vision, blindness-immunity, Watchful Eye and Darkest Luck notes use root’s direct Chrome receipts, with activation/bug limitations retained. Gear and feat selections remain unchanged. Current destiny images have new .4 filenames; old images and snapshots are preserved. See `evidence/destiny-planning-2026-11-29.json`. The only workflow change raises15 minutes to25 after two near-end timeouts; all checks remain required. Actual final durations belong to the PR validation record.
+
+The owner also approved Music2→Jack2 at25, Jack3 at81 and Music1/2 at82/83. All other Fatesinger purchases and the91-point final vector remain unchanged. The small matching-SP trade is illustrative raw arithmetic, not DPS certification.

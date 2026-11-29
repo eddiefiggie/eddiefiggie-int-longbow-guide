@@ -22,7 +22,7 @@ def validate(d):
   level=int(level);labels=[buy(k,level) for k in ks]
   assert spent==limits[level],(level,'DP budget')
   events.append((str(level),'; '.join(labels),spent))
- assert counts==Counter(core1=1,pluck=1,harmonic=1,core2=1,core3=1,music=2,pianissimo=2,master=3)
+ assert counts==Counter(core1=1,pluck=1,harmonic=1,core2=1,core3=1,jack=2,pianissimo=2,master=3)
  bank=0;shadow=27;extra=[]
  assert list(map(int,d['extension']))==list(range(77,92))
  for point,ks in d['extension'].items():
@@ -40,7 +40,7 @@ def validate(d):
 def planner(d):
  events,extras=validate(d)
  counts=Counter(k for row in d['purchases'].values() for k in row)
- s='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>INTiana Fatesinger purchase map</title><style>body{font:18px/1.45 system-ui;background:#f5eddc;color:#203234;padding:24px}main{max-width:900px;margin:auto}section{background:#fffaf0;border:2px solid #294b51;border-radius:12px;padding:24px}.row{display:flex;gap:12px;flex-wrap:wrap}.pick{background:#eaf3ef;border:1px solid #75978b;padding:12px;flex:1;min-width:180px}h2{font-size:20px}a{color:#075c78}td,th{padding:8px;text-align:left}table{width:100%;border-collapse:collapse}tr{border-bottom:1px solid #aaa}@media(max-width:600px){body{padding:10px}.pick{min-width:130px}section{padding:14px}}@media print{body{background:white}section{break-inside:avoid}}</style><main><section id="tree"><h1>Fatesinger · 14 DP</h1><p>INTiana 11-29-26.3 · Guide planner visualization<br>Selected purchases only — not an in-game capture</p>'
+ s='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>INTiana Fatesinger purchase map</title><style>body{font:18px/1.45 system-ui;background:#f5eddc;color:#203234;padding:24px}main{max-width:900px;margin:auto}section{background:#fffaf0;border:2px solid #294b51;border-radius:12px;padding:24px}.row{display:flex;gap:12px;flex-wrap:wrap}.pick{background:#eaf3ef;border:1px solid #75978b;padding:12px;flex:1;min-width:180px}h2{font-size:20px}a{color:#075c78}td,th{padding:8px;text-align:left}table{width:100%;border-collapse:collapse}tr{border-bottom:1px solid #aaa}@media(max-width:600px){body{padding:10px}.pick{min-width:130px}section{padding:14px}}@media print{body{background:white}section{break-inside:avoid}}</style><main><section id="tree"><h1>Fatesinger · 14 DP</h1><p>INTiana 11-29-26.4 · Guide planner visualization<br>Selected purchases only — not an in-game capture</p>'
  for tier in [3,2,1,0]:
   s+='<h2>'+('Cores' if tier==0 else 'Tier '+str(tier))+'</h2><div class="row">'
   for k,p in d['catalog'].items():
@@ -48,7 +48,7 @@ def planner(d):
    levels=[l for l,ks in d['purchases'].items() for x in ks if x==k]
    s+=f'<div class="pick"><strong>{escape(p["name"])}</strong><br>{counts[k]}/{p["ranks"]} ranks · {counts[k]*p["cost"]} DP<br>Buy at level '+', '.join(dict.fromkeys(levels))+f'<br>{p["gate"]} spent; level {p["level"]}+</div>'
   s+='</div>'
- s+='<p>Music 2: +6 Universal Spell Power. No Arrow or Sonata at 76 total DP. Master uses the conservative 10-point gate; see the source discrepancy below.</p></section><p><a href="index.html#fatesinger-14">Back to Guide</a> · <a href="evidence/sonata-gate-investigation-2026-11-29.json">Wiki conflict and pinned builder evidence</a></p>'
+ s+='<p>Jack 2: +2 all skills. Music 1–2 returns at 82–83 total DP. No Arrow or Sonata at 76 total DP. Master uses the conservative 10-point gate; see the source discrepancy below.</p></section><p><a href="index.html#fatesinger-14">Back to Guide</a> · <a href="evidence/sonata-gate-investigation-2026-11-29.json">Wiki conflict and pinned builder evidence</a></p>'
  for title,rows in [('Leveling purchases',events),('Extra total DP (at level 36)',extras)]:
   s+='<h2>'+title+'</h2><table><tr><th>Level / total DP</th><th>Buy</th><th>Fatesinger spent</th></tr>'+''.join(f'<tr><td>{a}</td><td>{escape(b)}</td><td>{c}</td></tr>' for a,b,c in rows)+'</table>'
  return s+'</main></html>\n'

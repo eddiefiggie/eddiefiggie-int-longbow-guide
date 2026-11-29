@@ -50,7 +50,10 @@ class ReviewedTreeGate(unittest.TestCase):
    self.assertEqual(d['paths'][path],expected)
   for key in ('totals','ranger_levels'):self.assertEqual(d[key],prior['enhancements'][key])
   from build_fatesinger_plan import load as fl
-  for key in ('purchases','extension'):self.assertEqual(fl()[key],prior['fatesinger'][key])
+  expected=copy.deepcopy(prior['fatesinger'])
+  expected['purchases']['25']=['jack' if k=='music' else k for k in expected['purchases']['25']]
+  expected['extension']['82']=['music'];expected['extension']['83']=['music']
+  for key in ('purchases','extension'):self.assertEqual(fl()[key],expected[key])
  def test_lower_skull_swap_remains_legal(self):
   from build_enhancement_plan import validate
   d=copy.deepcopy(load())

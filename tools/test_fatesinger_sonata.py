@@ -24,7 +24,7 @@ class SonataPlan(unittest.TestCase):
   self.assertEqual(planner(d),(ROOT/'fatesinger-planner.html').read_text())
   for a in ('fatesinger-14','levelling-roadmap','destiny-points-by-level'):
    block=s[s.index('id="'+a+'"'):];block=re.split(r'<h[23] ',block,1)[0]
-   self.assertIn('Music of the Spider Queen 2',block)
+   self.assertIn('Jack of all trades 2',block)
   self.assertIn('The 76-point baseline gains no Sonata bypass',s)
   self.assertIn('77–79',s);self.assertIn('Bank point 88, buy at 89',s)
   self.assertIn('not an in-game capture',s)

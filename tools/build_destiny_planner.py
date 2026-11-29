@@ -32,7 +32,7 @@ def planner(ref):
    s+='</div>'
   if tree=='Shiradi':s+='<p>Wild Magics 1 is temporary at 30–31; reset it into Fey Countenance at 32. Flickering Fingers uses the stricter tier-4 gate (20 spent), despite its row listing 10.</p>'
   if tree=='Shadowdancer':s+='<p>Cut to the Soul grants dodge bypass, not Dodge. Default: Technician 1 at 29 for +2 Search, Spot, Disable Device and Open Lock. Reflex alternative: Stealthy 1 (+1 Reflex, +2 Hide/Move Silently); same cost and gates. Lithe 3 arrives at 91 total DP.</p>'
-  if tree=='Fatesinger':s+='<p>Music 2 at baseline; Sonata 1–3 at 77–79 total DP. Master uses the stricter tier-3 gate (10 spent), despite its row listing 5. Fourth core requires level 32.</p>'
+  if tree=='Fatesinger':s+='<p>Jack 2 at baseline; Sonata 1–3 at 77–79, Jack 3 at 81 and Music 1–2 at 82–83 total DP. Master uses the stricter tier-3 gate (10 spent), despite its row listing 5. Fourth core requires level 32.</p>'
   s+=f'<p class="caption">Source: <a href="{ref["sources"][tree]["url"]}">DDO Wiki — {tree}</a>. <a href="tools/fixtures/tree-source-review/reference.json">Reviewed rows and limitations</a>.</p></section>'
  return s+'</main></body></html>\n'
 
