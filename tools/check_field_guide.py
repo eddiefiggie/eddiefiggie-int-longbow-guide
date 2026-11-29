@@ -4,26 +4,51 @@ from hashlib import sha256
 import json,re,ast
 from collections import Counter
 from pypdf import PdfReader
-from field_guide_data import collect
+from field_guide_data import collect, skill_timing
 ROOT=Path(__file__).resolve().parents[1]
 def normal(text):
     return re.sub(r'\s+',' ',text).replace('’',"'").strip()
+def check_selected_rows(text,facts):
+    assert skill_timing(facts) in text, 'PDF skill timing differs from Scourge schedule'
+    for row in facts['heroic_feats']+facts['epic_feats']:
+        assert normal(row[0]+' '+row[1]) in text,('PDF feat level/pick',row)
+    # Tree headings delimit each set of rows in PDF reading order.
+    ordered=[('HW','Horizon Walker','AP'),('DWS','Deepwood Stalker','AP'),('Harper','Harper Agent','AP'),('AA','Arcane Archer','AP'),('Shiradi','Shiradi','DP'),('Shadowdancer','Shadowdancer','DP'),('Fatesinger','Fatesinger','DP')]
+    headings=[name+' · '+str(sum(n['cost'] for n in facts['trees'][tree]))+' '+unit for tree,name,unit in ordered]
+    for idx,(tree,_,_) in enumerate(ordered):
+        assert headings[idx] in text,('PDF tree budget heading',headings[idx])
+        start=text.index(headings[idx])
+        end=text.index(headings[idx+1],start) if idx+1<len(headings) else text.index('Read the table',start)
+        block=text[start:end]
+        for n in facts['trees'][tree]:
+            tier='C' if n['tier'] in ('Core',0) else str(n['tier'])
+            label=' '.join([tier,n['name'],str(n['selected'])+'/'+str(n['max_ranks']),str(n['cost'])])
+            assert normal(label) in block,('PDF selected tree/tier/name/rank/cost',tree,label)
+    # Bind fills to their host row, not merely somewhere on the page.
+    order=['Main Hand','Armor','Helmet','Goggles','Necklace','Trinket','Cloak','Belt','Bracers','Gloves','Boots','Ring']
+    items=sorted(facts['items'],key=lambda i:order.index(i['slot']))
+    for idx,item in enumerate(items):
+        start=text.index(normal(item['id']))
+        end=text.index(normal(items[idx+1]['id']),start) if idx+1<len(items) else text.index('* Higher-level augment',start)
+        row=text[start:end]
+        ml=str(item['filled_ml'])+('*' if item['filled_ml']>item['base_ml'] else '')
+        assert ml in row,('PDF item finished ML',item['id'])
+        for sock in item['sockets']:
+            label=sock['color']+': '+sock['fill'].replace('(Legendary)','(Leg.)')+' ['+str(sock['ml'])+']'
+            assert normal(label) in row,('PDF host/socket/fill/ML',item['id'],label)
+    return True
+
 def check(root=ROOT):
     m=json.loads((root/'field-guide-manifest.json').read_text());facts=collect(root)
     for k,v in facts.items():assert m[k]==v, ('Stale PDF fact/source',k)
     assert m['generator_sha256']==sha256((root/'tools/build_field_guide.py').read_bytes()).hexdigest(),'Stale PDF generator'
     raw=(root/'field-guide.pdf').read_bytes()
     assert m['pdf_sha256']==sha256(raw).hexdigest(),'PDF bytes differ from checked output'
-    pdf=PdfReader(root/'field-guide.pdf');assert len(pdf.pages)==3,'Field guide must have three pages'
+    pdf=PdfReader(root/'field-guide.pdf');assert len(pdf.pages)==4,'Scourge field guide must have four pages'
     text=normal(' '.join(p.extract_text() or '' for p in pdf.pages))
     assert m['build'] in text and m['build'] in str(pdf.metadata),'PDF version'
-    for row in facts['heroic_feats']+facts['epic_feats']:
-        assert normal(row[1]) in text,('PDF feat',row)
-    for tree,nodes in facts['trees'].items():
-        for node in nodes:
-            label=node['name']+(' '+str(node['selected'])+'/'+str(node['max_ranks']) if node['max_ranks']>1 else '')
-            assert normal(label) in text,('PDF selected node/ranks',tree,label)
-    for route in ('main','scourge'):
+    check_selected_rows(text,facts)
+    for route in ('scourge',):
         counts=Counter(facts['skills']['routes'][route])
         for cls,amount in counts.items():assert f'{cls} {amount}' in text,('PDF class split',route,cls,amount)
     for item in facts['items']:
@@ -46,12 +71,12 @@ def check(root=ROOT):
         for name,values in groups.items():
             assert normal(name+': '+'; '.join(values)) in text,('PDF filigrees',host,name)
     assert '11 effective trained' in text and 'optional 11.5 purchased' in text,'PDF skill cap distinction'
-    assert 'CON 16*' in text and '32 points spent, 4 flexible' in text,'PDF CON point buy'
+    assert 'CON 16' in text and 'cost 32 points; leave the other four flexible' in text,'PDF CON point buy'
     assert 'Seeker25; 30 only if' in text,'PDF Seeker conflict'
     assert 'INT33 uses Volley16; generic craft15 gives32' in text,'PDF INT conflict'
     assert 'Ophael: +18 qualifying hit / +27 damage' in text,'PDF qualifying sneak damage'
     assert 'Vest base MDB20' in text,'PDF base armor cap distinction'
-    assert 'Neutral 12/13, Chaotic 14/15 → finished 14/15, 16/17 with selected Long Shadow' in text,'PDF selected finished imbue dice'
+    assert 'Neutral 14/15; Chaotic 16/17, including selected Long Shadow' in text,'PDF selected finished imbue dice'
     assert 'R10 field experience' in text and 'Repeat first-time Reaper XP' in text,'PDF purpose'
     for page in pdf.pages[1:]:
         assert 'View the full online guide ↗' in (page.extract_text() or ''),'Missing visible PDF return label'
@@ -64,4 +89,4 @@ def check(root=ROOT):
     assert html.index('Download Field Guide')<html.index('id="the-build-in-one-page"'),'Button must follow title'
     return True
 if __name__=='__main__':
-    check();print('Three-page PDF source/content/version/link gate passed.')
+    check();print('Four-page Scourge PDF source/content/version/link gate passed.')

@@ -7,7 +7,7 @@ def validate(s):
  assert s.index('class="field-download"')<s.index('<p class="cover">')<s.index('id="the-build-in-one-page"')<s.index('id="class-split"')
  assert re.search(r'<p class="cover">.*?</p>\s*<p class="caption">.*?</p>\s*<h2 id="the-build-in-one-page">',s,re.S)
  assert '<h2 id="the-build-in-one-page">How to Build INTiana</h2>' in s
- for phrase in ('INT 18, DEX 14 and aim for CON 16','16 + 6 + 10 = 32','leaving four flexible points','Racial adjustments come after point buy','every level-up into INT','Its R10 viability comes from player experience','PDF</a> is the endgame reference'):
+ for phrase in ('INT 18, DEX 14 and aim for CON 16','16 + 6 + 10 = 32','leaving four flexible points','Racial adjustments come after point buy','every level-up into INT','Its R10 viability comes from player experience','PDF</a> is the Aasimar Scourge reference'):
   assert phrase in s,phrase
  t=re.search(r'id="favored-enemy-picks".*?</table>',s,re.S)[0]
  for row in ('<td>1</td><td>Elf</td><td>Elf</td>','<td>5</td><td>Undead</td><td>Lawful Outsider</td>','<td>10</td><td>Not reached on Ranger 9 routes</td><td>Construct</td>','<td>15</td><td>Not reached on Ranger 9 routes</td><td>Chaotic Outsider</td>'):

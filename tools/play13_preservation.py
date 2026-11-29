@@ -7,6 +7,8 @@ ROOT=Path(__file__).resolve().parents[1]
 @lru_cache(maxsize=2)
 def _decode(raw):return json.loads(raw)
 def predecessor(raw,path):
+    from field14_preservation import predecessor as before_field
+    raw=before_field(raw,path)
     if path not in ('index.html','heroic-crafting-print.html') or b'build 11-29-26.13' not in raw:return raw
     d=_decode((ROOT/'tools/fixtures/play13/preservation.json').read_bytes())['files'][path]
     assert sha256(raw).hexdigest()==d['after_sha256'],('Play13 current bytes',path)

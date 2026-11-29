@@ -1,3 +1,5 @@
+Current candidate **11-29-26.14**: [Scourge PDF preservation and QA](docs/knowledge-base/FIELD-GUIDE-11-29-26.14.md). Exact hosted validation is recorded on the candidate PR; no deployment claim.
+
 # Audit log
 
 ## Player-first play guide — candidate 11-29-26.13
