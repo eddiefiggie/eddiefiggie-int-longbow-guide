@@ -33,7 +33,12 @@ class HybridPreservationTests(unittest.TestCase):
             changes = scope['files'][path]['reviewed_replacements']
             if changes:
                 mutants.append(p.checkpoint_file_text(path))
-                mutants.append(current.replace(changes[0]['after'], changes[0]['after'] * 2, 1))
+                from bow_ruby_preservation import predecessor_file_bytes
+                prior = predecessor_file_bytes(path, current.encode()).decode()
+                self.assertEqual(prior.count(changes[0]['after']), 1)
+                duplicate = prior.replace(changes[0]['after'], changes[0]['after'] * 2, 1)
+                self.assertNotEqual(duplicate, prior)
+                mutants.append(duplicate)
             for mutant in mutants:
                 with self.subTest(path=path):
                     with self.assertRaises(AssertionError):
