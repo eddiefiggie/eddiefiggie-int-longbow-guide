@@ -73,8 +73,11 @@ class Audit12(unittest.TestCase):
    self.assertGreaterEqual(bab(iconic[:15],rate),11)
    self.assertEqual(bab(ordinary[:12],rate),10)
    self.assertGreaterEqual(bab(ordinary[:15],rate),11)
+  shadar=['Rogue','Rogue']+['Ranger']*8+['Rogue']*10
+  self.assertEqual(bab(shadar[:9],Fraction(3,4)),8)
+  self.assertEqual(bab(shadar[:12],Fraction(3,4)),11)
   s=(ROOT/'index.html').read_text()
-  required=['Weapon Finesse at 9, Improved Critical: Ranged at 12, Improved Precise Shot at 15, and Weapon Focus: Ranged at 18','oldid=728076','oldid=644943','oldid=683999','oldid=673463','Legendary Trick Shot (slot conflict unresolved)','oldid=725538','oldid=652993','Cold Iron: level 22; Titan’s Blood: level 34']
+  required=['Shadar-kai combines its Rogue levels','Weapon Finesse at 9, Improved Critical: Ranged at 12, Improved Precise Shot at 15, and Weapon Focus: Ranged at 18','oldid=728076','oldid=644943','oldid=683999','oldid=673463','Legendary Trick Shot (slot conflict unresolved)','oldid=725538','oldid=652993','Cold Iron: level 22; Titan’s Blood: level 34']
   def check(t):
    for x in required:assert x in t,x
   check(s)

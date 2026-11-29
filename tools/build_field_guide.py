@@ -87,7 +87,7 @@ y=section('Class progression (character levels)',[
 y=section('Heroic feats &amp; class grant',[
  feat_lines(FACTS['heroic_feats']),
  '<b>FE:</b> Ordinary Elf / Undead; Scourge Elf / Lawful Outsider / Construct / Chaotic Outsider (Ranger 1/5/10/15). Avoid free HW Evil Outsider, Shiradi Fey and Scourge Undead.',
- '<b>¾/½ BAB class life:</b> swap L12/15. <b>Non-full-BAB iconic:</b> L9 Finesse, L12 Improved Critical, L15 IPS, L18 Weapon Focus. <b>Scourge:</b> L12 Finesse, L15 Weapon Focus, L18 Power Critical; IPS granted L12.'
+ '<b>Shadar-kai:</b> normal order. <b>¾/½ BAB class life:</b> swap L12/15. <b>Other non-full-BAB iconic:</b> L9 Finesse, L12 Improved Critical, L15 IPS, L18 Weapon Focus. <b>Scourge:</b> L12 Finesse, L15 Weapon Focus, L18 Power Critical; IPS granted L12.'
 ],x,y,cw)
 y=section('Epic / legendary picks',[
  feat_lines(FACTS['epic_feats'])+'<br/>L36 Legendary Trick Shot retained: Wiki slot conflict unresolved; confirm actual training.'

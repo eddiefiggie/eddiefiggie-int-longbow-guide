@@ -545,7 +545,7 @@
     "Three Nearly Complete choices permanent at25gems; specific Volley16 conflicts generic15.",
     "Selected LongShadow3 adds2dice; Crackshot4/Wildhunter4 each5DS; all15 identities distinct.",
     "Ten bow slots require210000XP/all3sparks; five artifact slots require10000XP, direct feeding/no jewel/spark.",
-    "Non-full-BAB iconic IC9 and IPS12 fail class-rounded BAB. Use Finesse9/IC12/IPS15/Focus18; ordinary half/three-quarter class lives swap12/15.",
+    "Non-full-BAB iconic IC9 and IPS12 fail except the retained Shadar-kai Rogue route; its Rogue levels combine before rounding. Other routes fail class-rounded BAB. Use Finesse9/IC12/IPS15/Focus18; ordinary half/three-quarter class lives swap12/15.",
     "Level36 Wiki Epic-slot/category conflict remains unresolved against reported gameplay; original Legendary Trick Shot choice retained conditionally. Official U81 notes corroborate ML30/Trick Shot prerequisites but do not specify a Scion-only slot.",
     "Three selected tree threat reductions sum85% additively under conditions; no aggro immunity."
   ],
@@ -1138,5 +1138,11 @@
       "minimum_level_as_transferred": "20",
       "status": "Partial follow-up: sentient/artifact XP and spark requirements checked; not every listed acquisition route freshly rechecked"
     }
-  ]
+  ],
+  "route_calculations": {
+    "basis": "Derived arithmetic from direct BAB728076 per-class floor rule and retained guide class schedules; no fresh Shadar-kai class-page claim",
+    "shadar_kai": "Rogue2/Ranger7 at9: floor(2*3/4)+7=8; Rogue4/Ranger8 at12:3+8=11; retain original feats",
+    "other_nonfull_iconic": "Distinct base class and Rogue: BAB7 at9; BAB10 at12 on the Ranger9 schedule; reaches IPS11 by15",
+    "scourge": "No changes to Ranger-granted IPS or selected feat order"
+  }
 }
