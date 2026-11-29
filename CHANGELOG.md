@@ -2,6 +2,11 @@
 
 Build numbers are MM-DD-YY.x, x being the build iteration for that date. Draft and published status are stated separately. Earlier entries used v-numbers; v44 was 10-29-26.7.
 
+## Build 11-29-26.8 (ruby mechanics clarification)
+
+- Notes the distinction between ML36 10d6 weapon-hit rubies and +166 Equipment elemental Spell Power rubies. Volley’s Aria already reports +169 Equipment Cold/Electric.
+- Documents Frost/Shock as an unscored variant of the selected Acid/Shock recipe; no change to selected gear or totals. Retains Wiki evidence and its limitations.
+
 ## Build 11-18-26.5 (release wording and source notes)
 
 - Clarifies that the level-15, level-20 and level-36 gear recipes were published in build 11-18-26.4. Publication did not certify mechanics or reproduce an optimizer run.

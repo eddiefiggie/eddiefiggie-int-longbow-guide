@@ -40,4 +40,5 @@ class PlayerTrim(unittest.TestCase):
   self.assertTrue(set(d['old_links'])<=set(re.findall(r'href="([^"]+)"',combined)))
  def test_exact_editorial_reversal(self):
   s=(ROOT/'index.html').read_text();d=json.loads((ROOT/'tools/fixtures/player-trim/preservation.json').read_text())
-  self.assertEqual(sha(s.encode()),d['after_sha256']);self.assertEqual(sha(predecessor_html(s).encode()),d['before_sha256'])
+  from bow_ruby_preservation import predecessor_html as before_ruby_note
+  self.assertEqual(sha(before_ruby_note(s).encode()),d['after_sha256']);self.assertEqual(sha(predecessor_html(s).encode()),d['before_sha256'])

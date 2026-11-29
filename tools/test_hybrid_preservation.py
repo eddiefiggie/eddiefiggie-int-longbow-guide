@@ -22,7 +22,8 @@ class HybridPreservationTests(unittest.TestCase):
             for change in scope['files'][path]['reviewed_replacements']:
                 self.assertEqual(roundtrip.count(change['before']), 1)
                 roundtrip = roundtrip.replace(change['before'], change['after'], 1)
-            self.assertEqual(roundtrip.encode(), raw)
+            from bow_ruby_preservation import predecessor_file_bytes
+            self.assertEqual(roundtrip.encode(), predecessor_file_bytes(path, raw))
 
     def test_stale_extra_and_rehashed_mutations_cannot_change_fixed_predecessor(self):
         for path in p.BASE_FILES:
@@ -32,7 +33,12 @@ class HybridPreservationTests(unittest.TestCase):
             changes = scope['files'][path]['reviewed_replacements']
             if changes:
                 mutants.append(p.checkpoint_file_text(path))
-                mutants.append(current.replace(changes[0]['after'], changes[0]['after'] * 2, 1))
+                from bow_ruby_preservation import predecessor_file_bytes
+                prior = predecessor_file_bytes(path, current.encode()).decode()
+                self.assertEqual(prior.count(changes[0]['after']), 1)
+                duplicate = prior.replace(changes[0]['after'], changes[0]['after'] * 2, 1)
+                self.assertNotEqual(duplicate, prior)
+                mutants.append(duplicate)
             for mutant in mutants:
                 with self.subTest(path=path):
                     with self.assertRaises(AssertionError):
