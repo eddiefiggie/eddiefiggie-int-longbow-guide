@@ -2,7 +2,7 @@ import json, os, re, tempfile
 from pathlib import Path
 from datetime import datetime
 from hashlib import sha256
-from field_guide_data import collect
+from field_guide_data import collect, skill_timing
 ROOT=Path(__file__).resolve().parents[1]
 FACTS=collect(ROOT)
 BUILD=FACTS["build"]
@@ -104,7 +104,7 @@ y=par('<b>Level 36:</b> Legendary Trick Shot is retained with Scion of Arborea a
 y=section('Skills: trained ranks at level 20',[
  '<b>23:</b> Search, Spot, Disable Device, Use Magic Device (UMD), Open Lock and Tumble.',
  '<b>Spellcraft:</b> 11 effective trained ranks; optional 11.5 purchased gives the same +11 bonus. Use the saved point for Heal or Balance if stopping at 11.',
- 'Keep Search, Spot, Disable Device and UMD current. Scourge Open Lock/Tumble catch up by 11; secondary targets catch up by 12. Then keep the main skills at their legal caps.',
+ 'Keep Search, Spot, Disable Device and UMD current. '+skill_timing(FACTS)+' Then keep the main skills at their legal caps.',
  '<b>Secondary:</b> Jump 10, Listen 13. <b>Leftover:</b> Heal / Balance; no fixed split.',
  'Cross-class purchases cost two points per rank. Follow the linked per-level schedule rather than guessing from the final totals.'
 ],x,y,cw,10.6)

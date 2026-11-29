@@ -152,5 +152,11 @@
       "receipt": "evidence/wiki-audit-2026-11-29.json; existing selected bow and gear notes",
       "url": "https://ddowiki.com/page/Item:Legendary_Demogorgon%27s_Sinew"
     }
-  ]
+  ],
+  "skill_timing": {
+    "Open Lock/Tumble": 11,
+    "Jump 10": 13,
+    "Listen 13": 16,
+    "source": "Derived from canonical Scourge skill_sync.schedule; tested against visible skill-schedule-scourge rows, not assumed from other routes."
+  }
 }

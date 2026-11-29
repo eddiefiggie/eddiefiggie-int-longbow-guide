@@ -19,8 +19,28 @@ class ScourgeFieldGuide(unittest.TestCase):
   self.assertEqual(Counter(self.f['skills']['routes']['scourge']),{'Ranger':19,'Rogue':1})
   self.assertEqual({t:sum(n['cost'] for n in ns) for t,ns in self.f['trees'].items()},{'HW':41,'DWS':12,'Harper':15,'AA':12,'Shiradi':35,'Shadowdancer':27,'Fatesinger':14})
   self.assertTrue(check_selected_rows(self.text,self.f))
+ def test_skill_timing_comes_from_actual_scourge_schedule(self):
+  from skill_sync import schedule,validate
+  rows=schedule(self.f['skills']['routes']['scourge'],selection=self.f['skills'])
+  self.assertTrue(validate(rows,self.f['skills']['routes']['scourge'],selection=self.f['skills']))
+  self.assertEqual(self.f['scourge_skill_milestones'],{'Open Lock/Tumble':11,'Jump':13,'Listen':16})
+  self.assertEqual((rows[11]['ranks']['Jump'],rows[11]['ranks']['Listen']),(7,4))
+  self.assertEqual(rows[12]['ranks']['Jump'],10)
+  self.assertEqual(rows[15]['ranks']['Listen'],13)
+  # Pin the PDF-derived milestones to the visible canonical training table too.
+  html=(ROOT/'index.html').read_text();table=html.split('id="skill-schedule-scourge"',1)[1].split('</table>',1)[0]
+  parsed={}
+  for row in re.findall(r'<tr>(.*?)</tr>',table,re.S):
+   cells=re.findall(r'<td>(.*?)</td>',row,re.S)
+   if cells:parsed[int(cells[0])]=cells
+  for lv in (11,12,13,16):
+   r=rows[lv-1]['ranks'];self.assertEqual(parsed[lv][7],str(int(r['Jump']))+' / '+str(int(r['Listen'])))
+  self.assertIn('These are finished ranks: follow the online purchase order',self.text)
+  for anchor in ('#action-points-by-level','#destiny-points-by-level'):
+   links=[a.get_object().get('/A',{}).get('/URI','') for a in self.pdf.pages[2].get('/Annots',[])]
+   self.assertTrue(any(u.endswith(anchor) for u in links))
  def test_wrong_level_rank_cost_tier_and_host_rejected(self):
-  mutations=[('Horizon Walker · 41 AP','Horizon Walker · 40 AP'),('12 Weapon Finesse','12 Improved Precise Shot'),('2 Protection from Evil and Good 1/3 1','2 Protection from Evil and Good 1/1 1'),('3 Strategic Combat II 1/1 2','C Strategic Combat II 1/1 2'),('1 Stealthy 3/3 3','1 Stealthy 3/3 2'),('Orange: Ruby of Acid (10d6) [36]','Orange: Ruby of Shock (10d6) [36]')]
+  mutations=[('Jump 10 at 13 and Listen 13 at 16','Jump 10 at 12 and Listen 13 at 12'),('Horizon Walker · 41 AP','Horizon Walker · 40 AP'),('12 Weapon Finesse','12 Improved Precise Shot'),('2 Protection from Evil and Good 1/3 1','2 Protection from Evil and Good 1/1 1'),('3 Strategic Combat II 1/1 2','C Strategic Combat II 1/1 2'),('1 Stealthy 3/3 3','1 Stealthy 3/3 2'),('Orange: Ruby of Acid (10d6) [36]','Orange: Ruby of Shock (10d6) [36]')]
   for old,new in mutations:
    self.assertIn(old,self.text)
    with self.subTest(old=old),self.assertRaises(AssertionError):check_selected_rows(self.text.replace(old,new,1),self.f)

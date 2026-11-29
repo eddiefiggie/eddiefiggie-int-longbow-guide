@@ -4,11 +4,12 @@ from hashlib import sha256
 import json,re,ast
 from collections import Counter
 from pypdf import PdfReader
-from field_guide_data import collect
+from field_guide_data import collect, skill_timing
 ROOT=Path(__file__).resolve().parents[1]
 def normal(text):
     return re.sub(r'\s+',' ',text).replace('’',"'").strip()
 def check_selected_rows(text,facts):
+    assert skill_timing(facts) in text, 'PDF skill timing differs from Scourge schedule'
     for row in facts['heroic_feats']+facts['epic_feats']:
         assert normal(row[0]+' '+row[1]) in text,('PDF feat level/pick',row)
     # Tree headings delimit each set of rows in PDF reading order.

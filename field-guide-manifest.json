@@ -1,4 +1,9 @@
 {
+  "scourge_skill_milestones": {
+    "Open Lock/Tumble": 11,
+    "Jump": 13,
+    "Listen": 16
+  },
   "audience": "Aasimar Scourge",
   "ap_path": "scourge_dps",
   "ap_conditional_path": "scourge_keep_int",
@@ -155,7 +160,9 @@
     "tools/fixtures/tree-source-review/destiny-purchases.json": "d5ad892c879d1183a542d9ee5c2c31f74a5cab53c82c21afdf3c1dcad553a7b0",
     "tools/fixtures/skill-sync/selection.json": "2062d0e85bf370ea18be079e1487ee1d9dfb328a435bdf6d2dc8a15f9f5a53ba",
     "evidence/hybrid-component-transfer-2026-11-28.json": "f80adc343c4b7640e050e52cb8cf7be8e9c9356a68563605782ec53e5adf9623",
-    "evidence/wiki-audit-2026-11-29.json": "5ac78b4bca0dfbfdb1ecc62d34e67516ce17898f1cb7b33ba756a83c58b9f524"
+    "evidence/wiki-audit-2026-11-29.json": "5ac78b4bca0dfbfdb1ecc62d34e67516ce17898f1cb7b33ba756a83c58b9f524",
+    "tools/skill_sync.py": "2f996d492173af3e8f26886a2b36ca8493506bc5346c524d306c438a4155cef9",
+    "evidence/skill-sync-sources-2026-11-29.json": "69e95c87ee2202045c6ff75142f9149329cb92f9ca1b76cd61340691ceeb1dad"
   },
   "items": [
     {
@@ -1565,8 +1572,8 @@
       "z-lithe"
     ]
   },
-  "generator_sha256": "1c0460721c96c746b40fb7a16c3de066ceb6f721fefebf30edc74c30af959cdb",
-  "pdf_sha256": "80ed33d1892397a48ea971fe50d8c44c1f1986e912fa3425f876ca30fd41f234",
+  "generator_sha256": "43270641ea34ea91fbf26cd06d47a2b433eb92e8d54e7ab8867f040075f88db6",
+  "pdf_sha256": "46980ce5986d29b78b7f99aebc321ce3b2e5f7de9988a782123d4609c30cf55b",
   "pages": 4,
   "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/"
 }
