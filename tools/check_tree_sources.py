@@ -30,8 +30,7 @@ def check_source_bindings(ref):
  fate_text=json.loads(fate.read_text())['text']
  for key,p in ref['nodes'].items():
   binding=p.get('source_binding')
-  if not binding:
-   require(p['tree']=='Fatesinger' and p.get('independent_receipt'),key,'source receipt missing');continue
+  require(bool(binding),key,'source binding missing')
   quote=p['source_excerpt'];full=fate_text if p['tree']=='Fatesinger' else sources[binding['key']]['quote']
   require(quote in full,key,'exact source excerpt')
   header=p.get('source_tier_heading','');require(header in full,key,'exact tier heading')
@@ -139,6 +138,20 @@ def check_fatesinger(data,ref):
   require([p['cost']]*p['ranks']==q['rank_costs'],'f-'+k,'costs')
   label=q['selector'] or q['name'];require(p['name']==label,'f-'+k,'name/selector',p['name'],label)
 
+EXPECTED_CAPTURES={
+ 'img/hw-rank-clarification.png':'#tree-hw',
+ 'img/dws-rank-clarification.png':'#tree-dws',
+ 'img/harper-tier-clarification.png':'#tree-harper',
+ 'img/aa-current-tree.png':'#tree-aa',
+ 'img/current-shiradi-tree.png':'#tree-shiradi',
+ 'img/current-shadowdancer-tree.png':'#tree-shadowdancer',
+ 'img/current-fatesinger-tree.png':'#tree-fatesinger',
+}
+def check_capture_inventory(manifest):
+ require(set(manifest)==set(EXPECTED_CAPTURES),'capture manifest','exact seven current images',sorted(manifest),sorted(EXPECTED_CAPTURES))
+ for path,selector in EXPECTED_CAPTURES.items():
+  require(manifest[path].get('selector')==selector,path,'expected capture selector',manifest[path].get('selector'),selector)
+
 def check_outputs(ref):
  from build_enhancement_plan import load,planner,render
  from build_fatesinger_plan import load as fl,planner as fp
@@ -153,6 +166,7 @@ def check_outputs(ref):
   require(text in html,'guide',text)
  require('Core 3 Strategic Combat' not in html,'guide','false Harper core label')
  manifest=json.loads((ROOT/'evidence/tree-image-sources.json').read_text())
+ check_capture_inventory(manifest)
  for image,m in manifest.items():
   require(hashlib.sha256((ROOT/image).read_bytes()).hexdigest()==m['image_sha256'],image,'image hash')
   require(hashlib.sha256((ROOT/m['source']).read_bytes()).hexdigest()==m['source_sha256'],image,'render source hash')

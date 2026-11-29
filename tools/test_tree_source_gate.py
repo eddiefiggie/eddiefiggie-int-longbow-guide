@@ -9,6 +9,21 @@ class ReviewedTreeGate(unittest.TestCase):
  def test_missing_source_cannot_pass(self):
   r=copy.deepcopy(gate.references());r['unresolved']=['Missing direct source observation']
   with self.assertRaisesRegex(AssertionError,'unresolved'):gate.check_complete(r)
+ def test_all_source_rows_require_bound_capture(self):
+  r=gate.references();gate.check_source_bindings(r)
+  for key in r['nodes']:
+   q=copy.deepcopy(r);q['nodes'][key].pop('source_binding')
+   with self.subTest(node=key),self.assertRaisesRegex(AssertionError,key+': source binding missing'):
+    gate.check_source_bindings(q)
+ def test_exact_seven_capture_inventory_required(self):
+  m=json.loads((ROOT/'evidence/tree-image-sources.json').read_text());gate.check_capture_inventory(m)
+  for path in m:
+   q=copy.deepcopy(m);del q[path]
+   with self.subTest(missing=path),self.assertRaisesRegex(AssertionError,'exact seven current images'):
+    gate.check_capture_inventory(q)
+  with self.assertRaisesRegex(AssertionError,'exact seven current images'):gate.check_capture_inventory({})
+  q=copy.deepcopy(m);q['img/current-fatesinger-tree.png']['selector']='#tree-shiradi'
+  with self.assertRaisesRegex(AssertionError,'expected capture selector'):gate.check_capture_inventory(q)
  def test_old_rank_caps_and_harper_core_label_rejected(self):
   for key,field,value in [('w-protect','max_ranks',1),('d-defense','max_ranks',1),('h-damage','tier','Core'),('h-damage','label','Core 3 Strategic Combat'),('w-protect','rank_costs',[1,1,1])]:
    d=copy.deepcopy(load());gate.check_node(key,d['catalog'][key],gate.references()['nodes'][key]);d['catalog'][key][field]=value
