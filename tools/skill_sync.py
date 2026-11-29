@@ -39,10 +39,11 @@ def schedule(classes,selection=None,human=False):
 
 def validate(rows,classes,selection=None,human=False):
  """Audit submitted purchases without relying on the allocation algorithm."""
- s=selection or load();ref=sources();previous={k:0 for k in rows[0]['ranks']};seen=set()
+ s=selection or load();ref=sources();previous={k:0 for k in s['critical']+s['additional']+list(s['secondary_targets'])};seen=set()
  assert len(rows)==len(classes)==20,'twenty heroic levels required'
  for lv,(row,cls) in enumerate(zip(rows,classes),1):
   assert row['level']==lv and row['class']==cls,'class sequence'
+  assert set(row['ranks'])==set(row['purchases'])==set(previous),'missing or extra skill'
   seen.add(cls);tome=max([0]+[v for at,v in ref['rules']['tome_tiers'] if at<lv]);score=s['base_int']+lv//4+tome
   points=(ref['class_points'][cls]+(score-10)//2)*(4 if lv==1 else 1)+(4 if lv==1 else 1)*human
   assert (row['int'],row['tome'],row['points'])==(score,tome,points),'INT/tome/points at '+str(lv)
@@ -63,7 +64,7 @@ def num(x):return str(int(x)) if x==int(x) else str(x)
 def render():
  s=load();parts=['<p><strong>Read these as trained ranks, not final skill checks.</strong> Search, Spot, Disable Device and UMD stay at character level + 3 after Rogue arrives. At Scourge level 1, Search/Spot are 4, UMD is 2 and Disable Device/Open Lock are unavailable. Other points must be spent at that level: choose Heal and Balance as useful, without a fixed order. If both hit their ceilings, spend the rest on another eligible utility skill; points cannot be saved.</p>']
  for route,label in [('main','Main: Rogue 1–2 / Ranger 3–11 / Rogue 12–20'),('scourge','Scourge: Ranger 1 / Rogue 2 / Ranger 3–20')]:
-  rows=schedule(s['routes'][route]);validate(rows,s['routes'][route]);parts.append('<h4 id="skill-schedule-'+route+'">'+label+'</h4><div class="tw"><table><thead><tr><th>Level</th><th>Class</th><th>INT for training</th><th>Points</th><th>Open Lock</th><th>Tumble</th><th>Spellcraft</th><th>Jump / Listen</th><th>Other points this level</th></tr></thead><tbody>')
+  rows=schedule(s['routes'][route]);validate(rows,s['routes'][route]);parts.append('<h4 id="skill-schedule-'+route+'">'+label+'</h4><div class="tw" tabindex="0" role="region" aria-label="'+escape(label)+' skill ranks"><table><thead><tr><th>Level</th><th>Class</th><th>INT for training</th><th>Points</th><th>Open Lock</th><th>Tumble</th><th>Spellcraft</th><th>Jump / Listen</th><th>Other points this level</th></tr></thead><tbody>')
   for row in rows:
    v=row['ranks'];values=[row['level'],row['class'],row['int'],row['points'],num(v['Open Lock']),num(v['Tumble']),num(v['Spellcraft']),num(v['Jump'])+' / '+num(v['Listen']),row['optional_points']]
    parts.append('<tr>'+''.join('<td>'+escape(str(x))+'</td>' for x in values)+'</tr>')

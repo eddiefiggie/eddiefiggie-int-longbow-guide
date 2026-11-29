@@ -50,7 +50,7 @@ class SkillSync(unittest.TestCase):
   self.assertEqual(load()['fighter_exception'],'Keep previous past-life priorities; no new compromise selected.')
  def test_bad_purchases_timing_caps_and_banking_are_rejected(self):
   s=load();original=schedule(s['routes']['scourge'])
-  for kind in ['creation_tome','future_tome','untrainable','overspend','spellcap','cost','class','bank']:
+  for kind in ['creation_tome','future_tome','untrainable','overspend','spellcap','cost','class','bank','missing']:
    r=copy.deepcopy(original)
    if kind=='creation_tome':r[0]['tome']=2
    if kind=='future_tome':r[2]['tome']=3
@@ -60,6 +60,7 @@ class SkillSync(unittest.TestCase):
    if kind=='cost':r[1]['purchases']['Tumble']=1
    if kind=='class':r[1]['class']='Ranger'
    if kind=='bank':r[2]['points']+=1
+   if kind=='missing':del r[1]['ranks']['Spellcraft']
    with self.subTest(kind=kind),self.assertRaises(AssertionError):validate(r,s['routes']['scourge'])
  def test_current_guide_generated_schedule_and_reader_claims(self):
   text=(ROOT/'index.html').read_text();self.assertEqual(build(text),text);self.assertIn(render(),text)
@@ -72,5 +73,15 @@ class SkillSync(unittest.TestCase):
   for name,digest in protected.items():self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)
   current=(ROOT/'index.html').read_text();d=json.loads((ROOT/'tools/fixtures/skill-sync/preservation.json').read_text());old=predecessor_html(current)
   self.assertEqual(hashlib.sha256(current.encode()).hexdigest(),d['after_sha256']);self.assertEqual(hashlib.sha256(old.encode()).hexdigest(),d['before_sha256'])
-  self.assertEqual(current[current.index('<h2 id="enhancements-80-ap">'):],old[old.index('<h2 id="enhancements-80-ap">'):])
+  note=json.loads((ROOT/'tools/fixtures/skill-sync/ruby-note.json').read_text())['html']
+  self.assertEqual(current.count(note),1)
+  unrelated=current.replace('\n'+note,'',1)
+  self.assertEqual(unrelated[unrelated.index('<h2 id="enhancements-80-ap">'):],old[old.index('<h2 id="enhancements-80-ap">'):])
   for row in re.findall(r'<tr>.*?</tr>',old[old.index('<h2 id="class-split">'):old.index('<h2 id="skills">')],re.S):self.assertIn(row,current)
+
+ def test_damage_ruby_note_matches_unchanged_selected_sockets(self):
+  text=(ROOT/'index.html').read_text();note=json.loads((ROOT/'tools/fixtures/skill-sync/ruby-note.json').read_text())['html'];self.assertIn(note,text)
+  for phrase in ['Damage rubies are not Spell Power','10d6 Acid and 10d6 Electric damage on hit','neither Spell Power nor bonus imbue dice','Only one regular imbue is active','Elemental Inferno follows its element']:
+   self.assertIn(phrase,note)
+  self.assertIn('Orange: Ruby of Acid (10d6); Purple: Ruby of Shock (10d6)',text)
+  self.assertEqual(sources()['additional_ruby_receipt']['revisions']['Arcane_Archer_enhancements'],730899)

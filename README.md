@@ -166,6 +166,8 @@ Fortification/Spot completeness guards, not a general stacking default.
 
 ## Project maintenance
 
+Build stamps follow **America/Los_Angeles**, including DST: start each new Pacific date at `MM-DD-YY.1`, then increment the suffix for later builds that day. Check the latest assigned build and the Pacific date again before publishing a new candidate. Never restamp live artifacts or historical archives. Regenerate the candidate’s current outputs and snapshot when its stamp changes.
+
 See the [knowledge base](docs/knowledge-base/README.md) for build principles, evidence limits, open decisions, maintenance checks and a dated release checkpoint.
 
 ## Crafting print reference

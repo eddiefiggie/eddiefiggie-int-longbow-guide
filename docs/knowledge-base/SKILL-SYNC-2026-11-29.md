@@ -2,7 +2,7 @@
 
 ## Scope and evidence
 
-Main Rogue11/Ranger9 and Scourge Ranger19/Rogue1 retain their class order, feats, enhancement/destiny purchases and gear. Search, Spot, Disable Device and UMD retain their maxima. Open Lock and Tumble now target their full trained maxima; Spellcraft targets its legal cross-class maximum. Heal and Balance are optional leftover spending, without an imposed order. Jump10/Listen13 remain secondary targets. Fighter past-life priorities remain a separate exception; no replacement Fighter allocation was selected.
+Main Rogue11/Ranger9 and Scourge Ranger19/Rogue1 retain their class order, feats, enhancement/destiny purchases and gear. Search, Spot, Disable Device and UMD retain their maxima. Open Lock and Tumble now target their full trained maxima; Spellcraft targets its legal cross-class maximum. Heal and Balance are optional leftover spending, without an imposed order. Jump10/Listen13 remain secondary targets. Fighter past-life priorities remain a separate exception; no replacement Fighter allocation was selected. A separately authorized overview correction replaces the stale89-reward/trip25 Completionist shorthand with90 rewards and seven one-off class lives by25, matching the unchanged journey table; no exact Completionist unlock is asserted.
 
 [Source receipts](../../evidence/skill-sync-sources-2026-11-29.json) are direct internal Chrome observations relayed by the coordinator on 29 November, with exact displayed revisions. This executor did not independently revisit Wiki or test the game. The Skill/tome pages explicitly place tome skill-point credit at the next training step; their level7/8 example is awkward, so the model conservatively uses the tome tier available at the previous character level. Creation INT18 excludes tomes. Level-up INT applies every four levels; gear/enhancement INT does not generate points.
 
@@ -18,7 +18,7 @@ The current selected schedule is in `tools/fixtures/skill-sync/selection.json`. 
 
 ## Preservation and verification
 
-Existing snapshots, images, evidence and selection fixtures are hash-protected by `tools/fixtures/skill-sync/protected.json`. An exact .8→.7 reversal permits earlier historical assertions without applying stale priorities to current output. Only historical tests use that reversal; new tests read and mutate the current schedule. Existing literal class/feat tables and everything from Enhancements onward remain byte-identical.
+Existing snapshots, images, evidence and selection fixtures are hash-protected by `tools/fixtures/skill-sync/protected.json`. An exact .8→.7 reversal permits earlier historical assertions without applying stale priorities to current output. Only historical tests use that reversal; new tests read and mutate the current schedule. Existing literal class/feat tables remain unchanged. From Enhancements onward, the only addition is the separately authorized damage-ruby clarification: selected Acid+Shock are on-hit dice, not Spell Power or imbue dice; Frost is an alternative and AA uses matching active-element power. Exact source revisions are in the receipt; gear selection is unchanged.
 
 Focused tests check every level, all caps and costs, source revisions, no tome at creation, next-level tome timing, Human bonus, literal-versus-effective Spellcraft, unavailable Scourge skills, delayed catch-up, and the Fighter lower-bound deficit. Mutations reject overspending, point banking, wrong classes, wrong prices, early tome credit and false Spellcraft caps. The existing tree-source/sequence/render gate passes unchanged.
 

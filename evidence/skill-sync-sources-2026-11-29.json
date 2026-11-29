@@ -110,5 +110,22 @@
     "Human additions are modeled separately, not silently included in Scourge.",
     "No universal budget for all races, archetypes or past-life classes.",
     "Heroic trained ranks only; epic skill bonuses are not additional purchased ranks."
-  ]
+  ],
+  "additional_ruby_receipt": {
+    "observer": "Coordinating root; direct internal Chrome observations relayed 29 November 2026",
+    "revisions": {
+      "Item:Legendary_Demogorgon's_Sinew": 714159,
+      "Item:Ruby_of_Acid_(10d6)": 737802,
+      "Item:Ruby_of_Shock_(10d6)": 737947,
+      "Item:Ruby_of_Frost_(10d6)": 737860,
+      "Arcane_Archer_enhancements": 730899
+    },
+    "claims": [
+      "Selected bow base ML35; orange and purple sockets.",
+      "Acid/Shock/Frost rubies are ML36 red, fit red/orange/purple, add10d6 matching damage on hit; not Spell Power.",
+      "Current selected fills remain Acid orange and Shock purple. Frost is an alternative, not a silent substitution.",
+      "Corrosive/Frost/Shock Arrows scale matching Acid/Cold/Electric Spell Power; only one regular imbue active; Elemental Inferno matches the active element."
+    ],
+    "limit": "No exact ML36 Spell Power ruby name, value or procurement asserted."
+  }
 }
