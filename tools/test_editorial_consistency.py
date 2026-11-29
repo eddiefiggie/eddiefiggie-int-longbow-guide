@@ -87,8 +87,8 @@ class EditorialConsistencyTests(unittest.TestCase):
         return self.table_with_header("levelling-roadmap", "Feat")
 
     def test_three_quarter_bab_choices_match_roadmap(self):
-        detailed = self.table_with_header("heroic-feats", "3/4-BAB past-life class")
-        column = detailed[0].index("3/4-BAB past-life class")
+        detailed = self.table_with_header("heroic-feats", "3/4- or 1/2-BAB past-life class")
+        column = detailed[0].index("3/4- or 1/2-BAB past-life class")
         expected = {"12": "Weapon Finesse", "15": "Improved Precise Shot",
                     "18": "Weapon Focus: Ranged"}
         for level, choice in expected.items():
@@ -98,8 +98,8 @@ class EditorialConsistencyTests(unittest.TestCase):
                 roadmap_level = "16-19" if level == "18" else level
                 summary = self.row(self.roadmap(), roadmap_level)[1]
                 if level != "18":
-                    clauses = [part for part in re.findall(r"\(([^()]*)\)", summary)
-                               if "3/4-BAB" in part]
+                    clauses = [part for part in summary.split(";")
+                               if "3/4- or 1/2-BAB" in part]
                     self.assertEqual(len(clauses), 1, summary)
                     summary = re.sub(r"\bIPS\b", "Improved Precise Shot", clauses[0])
                 self.assertIn(selected, summary)
@@ -135,19 +135,20 @@ class EditorialConsistencyTests(unittest.TestCase):
                 with self.subTest(section=section, text=block[:100]):
                     self.assertIsNone(stale.search(block), block)
 
-    def test_legendary_trick_shot_caveat_reaches_both_summaries(self):
+    def test_level36_slot_conflict_reaches_canonical_schedule_and_roadmap(self):
         detailed = self.table_with_header("epic-and-legendary-feats", "Feat")
-        summary = self.table_with_header("the-build-in-one-page", "Area")
+        overview = self.table_with_header("the-build-in-one-page", "Build step")
+        self.assertIn("Epic feats", " ".join(self.row(overview, "2. Train feats and skills")))
         rows = {
             "detailed": self.row(detailed, "36"),
-            "one-page": self.row(summary, "Epic and legendary feats"),
             "roadmap": self.row(self.roadmap(), "36"),
         }
         for location, cells in rows.items():
             with self.subTest(location=location):
                 text = " ".join(cells)
                 self.assertIn("Legendary Trick Shot", text)
-                self.assertIn("confirm the slot accepts it", text)
+                self.assertRegex(text, "slot (?:classification conflicts|conflict unresolved)")
+                self.assertNotIn("confirm the slot accepts it", text)
 
     def test_imbue_summaries_preserve_the_harbinger_condition(self):
         detailed = self.table_with_header("epic-and-legendary-feats", "Feat")

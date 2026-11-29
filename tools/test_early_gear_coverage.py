@@ -34,6 +34,13 @@ def validate(html):
     table = re.search(r'<table>.*?</table>', band, re.S)[0]
     # Restore only the explicitly editorial cell text before checking all item bytes.
     table=table.replace('No specific recommendation','none in the dataset').replace('<a href="#bow-ladder-levels-1-36">Bow details and where to find them</a>','Bow ladder (build decision): the dataset’s weapon rows are repeating crossbows and are not used')
+    # Check the source-backed correction before reconstructing the historical table.
+    corrected='ML3: Deception +2, Seeker +3; no listed augment slot. Green first appears at ML7 tier 3 (<a href="https://ddowiki.com/index.php?title=Item:Ring_of_the_Stalker&amp;oldid=482560">item tiers</a>)'
+    assert corrected in table, 'ML3 Stalker must not claim the later Green socket'
+    previous=(ROOT/'versions/11-29-26.11.html').read_text()
+    oldrow=next(r for r in re.findall(r'<tr>.*?</tr>',previous) if 'Ring_of_the_Stalker' in r and '(ML 3)' in r)
+    oldcell=re.findall(r'<td>(.*?)</td>',oldrow)[2]
+    table=table.replace(corrected,oldcell)
     assert hashlib.sha256(table.encode()).hexdigest() == '82849b89490dc243c05eb239a9841586e3c7215b0598ca6316aad3ba6e7870e7', 'all original early item rows preserved'
     assert table.count('(ML 3)') == 10, 'ten printed ML3 labels, not external certification'
 
@@ -44,7 +51,7 @@ class EarlyGearCoverageTests(unittest.TestCase):
 
     def test_contradictions_and_overclaim_are_rejected(self):
         html = (ROOT / 'index.html').read_text()
-        changes = [('Saltmarsh Explorer from 3 through 4, according to the selected pieces’ ML 3 labels above', 'Saltmarsh Explorer at 1-4'),
+        changes = [('no listed augment slot', 'Green socket'), ('Saltmarsh Explorer from 3 through 4, according to the selected pieces’ ML 3 labels above', 'Saltmarsh Explorer at 1-4'),
                    (SUMMARY, 'The levelling set, levels 1-4 (Saltmarsh Explorer pieces)'),
                    (INTRO, 'The bands are the levels at which the loadout changes.'),
                    ('the Loupe’s +6 from its listed ML 3 through level 9', 'the Loupe’s +6 at 1-9'),

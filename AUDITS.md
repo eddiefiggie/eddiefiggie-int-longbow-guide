@@ -1,5 +1,9 @@
 # Audit log
 
+## Wiki source audit — candidate 11-29-26.12
+
+The [audit report](docs/knowledge-base/AUDIT-11-29-26.12.md) and [row/source ledger](evidence/wiki-audit-2026-11-29.json) separate fresh relayed internal-Chrome checks, retained evidence, item conflicts and incomplete lower-level coverage. Current guide/PDF agree on conservative Seeker25 (30 conditional), INT33/32 cases, qualifying sneak damage27, base MDB20 and selected filigree dice. Non-full-BAB feat timing is corrected; Scourge purchases and all gear/AP/DP remain unchanged. Level36 slot compatibility remains explicitly unresolved; original selection retained. See draft PR for exact candidate CI, not a release assertion.
+
 ## Chords precision — candidate 11-28-26.5
 
 The [19:30 UTC direct-Chrome recheck relayed by the coordinating reviewer](evidence/chords-precision-2026-11-28.json) narrows the shared-cooldown claim to designated Epic Strikes and adds stun immunity applicability. Current repeated explanations and the Arrow button cell are reconciled; historical audit text stays historical. No independent timer is claimed for Arrow. Allocation and gear records are unchanged. Exact-head checks are reported in the draft PR; no publication is asserted.

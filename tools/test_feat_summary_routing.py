@@ -21,16 +21,15 @@ DETAIL_SHA = '47cccc7724c1ea271cf83f02a26d38822987a88d4159020b02afb51bb7b55321'
 def validate(html):
     current_html = html
     html = re.sub(r'<!--.*?-->', '', html, flags=re.S)
-    row = next(r for r in re.findall(r'<tr>.*?</tr>', html, re.S)
-               if r.startswith('<tr><td><a href="#heroic-feats">Heroic feats</a>'))
-    for choice in ('1 Point Blank Shot; 3 Precision; 6 Insightful Reflexes; 9 Improved Critical: Ranged',
-                   '12 Improved Precise Shot; 15 Weapon Finesse; 18 Weapon Focus: Ranged',
-                   '<a href="#heroic-feats">3/4-BAB past-life class</a>, swap 12 and 15',
-                   'the main racial-life route keeps the order above',
-                   '<a href="#aasimar-scourge-feats">Scourge:</a>',
-                   '12 Weapon Finesse, 15 Weapon Focus, 18 Power Critical',
-                   'Ranger grants Improved Precise Shot at character 12'):
-        assert choice in row, choice
+    overview=html.split('<h2 id="the-build-in-one-page">',1)[1].split('<h3 id="favored-enemy-picks">',1)[0]
+    for link in ('href="#heroic-feats"','href="#aasimar-scourge-feats"','href="#epic-and-legendary-feats"'):
+        assert link in overview, ('canonical feat route',link)
+    for choice in ('<td><strong>Improved Precise Shot</strong></td><td>Weapon Finesse</td>',
+                   '<td><strong>Weapon Finesse</strong></td><td><strong>Improved Precise Shot</strong></td>',
+                   '<td><strong>Power Critical</strong></td>',
+                   'Improved Precise Shot is granted by Ranger 11 at this level;',
+                   'Sneak of Shadows is the alternative at 18 if you hold a Rogue past life and want the skulk;'):
+        assert choice in html,choice
     target = '<p id="aasimar-scourge-feats"><strong>Aasimar Scourge lives, feat by feat.</strong>'
     assert html.count('id="aasimar-scourge-feats"') == 1 and target in html
     # Routing above is checked on actual current content. Only the historical
@@ -60,11 +59,10 @@ class FeatSummaryRoutingTests(unittest.TestCase):
     def test_negative_controls(self):
         html = (ROOT/'index.html').read_text()
         mutations = [
-            ('3/4-BAB past-life class</a>, swap 12 and 15', '3/4-BAB past-life class</a>, keep the same picks'),
-            ('href="#aasimar-scourge-feats"', 'href="#heroic-feats"'),
-            ('id="aasimar-scourge-feats"', 'id="wrong-target"'),
-            ('Ranger grants Improved Precise Shot at character 12', 'Select Improved Precise Shot at character 12'),
-            ('12 Weapon Finesse, 15 Weapon Focus, 18 Power Critical', '12 Weapon Focus, 15 Weapon Finesse, 18 Power Critical'),
+            ('href="#heroic-feats"','href="#wrong-heroic"'),
+            ('href="#aasimar-scourge-feats"','href="#wrong-scourge"'),
+            ('href="#epic-and-legendary-feats"','href="#wrong-epic"'),
+            ('id="aasimar-scourge-feats"','id="wrong-target"'),
             ('<td><strong>Improved Precise Shot</strong></td><td>Weapon Finesse</td>', '<td>Weapon Finesse</td><td>Weapon Finesse</td>'),
             ('<td><strong>Weapon Finesse</strong></td><td><strong>Improved Precise Shot</strong></td>', '<td><strong>Weapon Finesse</strong></td><td>Weapon Finesse</td>'),
             ('<td><strong>Power Critical</strong></td>', '<td>Weapon Focus: Ranged</td>'),

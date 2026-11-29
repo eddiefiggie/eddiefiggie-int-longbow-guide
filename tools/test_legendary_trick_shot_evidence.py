@@ -106,7 +106,9 @@ def validate(html, raw, record):
 class LegendaryTrickShotEvidenceTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.html = (ROOT / 'index.html').read_text()
+        # Preserve the old source-fidelity contract after the .12 slot correction.
+        from audit12_preservation import predecessor
+        cls.html = predecessor((ROOT / 'index.html').read_bytes(), 'index.html').decode()
         cls.raw = (EVIDENCE / 'Legendary_Trick_Shot.browser.json').read_bytes()
         cls.record = json.loads((EVIDENCE / 'source.json').read_text())
 

@@ -82,20 +82,20 @@ x=cols[0];y=band('01  LEVELING & FEATS',x,top,cw)
 y=section('Class progression (character levels)',[
  '<b>Racial / main:</b> L1–2 Rogue; L3–11 Ranger; L12–20 Rogue.',
  '<b>Scourge:</b> L1 Ranger; L2 Rogue; L3–20 Ranger (<b>Ranger 19 / Rogue 1</b>).',
- '<b>*36-point neutral example:</b> 32 points spent, 4 flexible. Adjust for race. +8 tomes. <b>All level-ups:</b> INT. Harper gives INT to bow attack/damage; Insightful Reflexes gives INT to Reflex.',
+ '<b>*36-point neutral example:</b> 32 points spent, 4 flexible. Adjust for race. +8 tomes. <b>All level-ups:</b> INT. Harper: INT to hit/damage; Insightful Reflexes: INT to Reflex.',
 ],x,y,cw)
 y=section('Heroic feats &amp; class grant',[
  feat_lines(FACTS['heroic_feats']),
- '<b>FE recommendations:</b> Ordinary Elf / Undead. Scourge Elf / Lawful Outsider / Construct / Chaotic Outsider at Ranger 1/5/10/15. Free grants: HW Evil Outsider, Shiradi Fey, Scourge Undead; avoid duplicates.',
- '<b>¾ BAB past-life class:</b> swap L12 and L15 (IPS needs BAB 11, DEX 19). <b>Scourge:</b> L12 Weapon Finesse, L15 Weapon Focus, L18 Power Critical; IPS granted L12.'
+ '<b>FE:</b> Ordinary Elf / Undead; Scourge Elf / Lawful Outsider / Construct / Chaotic Outsider (Ranger 1/5/10/15). Avoid free HW Evil Outsider, Shiradi Fey and Scourge Undead.',
+ '<b>Shadar-kai:</b> normal order. <b>¾/½ BAB class life:</b> swap L12/15. <b>Other non-full-BAB iconic:</b> L9 Finesse, L12 Improved Critical, L15 IPS, L18 Weapon Focus. <b>Scourge:</b> L12 Finesse, L15 Weapon Focus, L18 Power Critical; IPS granted L12.'
 ],x,y,cw)
 y=section('Epic / legendary picks',[
- feat_lines(FACTS['epic_feats'])+'<br/>Check material bypass; confirm Legendary Trick Shot slot eligibility.'
+ feat_lines(FACTS['epic_feats'])+'<br/>L36 Legendary Trick Shot retained: Wiki slot conflict unresolved; confirm actual training.'
 ],x,y,cw)
 y=section('Skill targets at heroic cap',[
- '<b>23:</b> Spot, Disable Device, Search, UMD, Tumble, Open Lock. <b>Spellcraft:</b> 11 effective trained; optional 11.5 purchased adds no effective bonus. <b>Leftover:</b> Heal / Balance. Main &amp; Scourge feasible; Scourge OL/Tumble catch up by L11. Fighter past-life route has fewer points.',
- '<b>UMD:</b> Raise Dead 35 / Heal 39. <b>Tumble:</b> 10/20 trained ranks grant extra charges in light/no armor. Jump 10 and Listen 13 after main skills.',
- '<b>Feats:</b> Precision +5% hit / 25% fort bypass; Patience +1 crit multiplier / −10% attack speed; Combat Archery +1[W], +1 range/multiplier, +2% Dodge. Check material bypass before Pierce feats.'
+ '<b>23:</b> Spot, Disable Device, Search, UMD, Tumble, Open Lock. <b>Spellcraft:</b> 11 effective trained; optional 11.5 purchased gives the same bonus. <b>Leftover:</b> Heal / Balance. Scourge OL/Tumble catch up by L11. Fighter past-life exception: fewer points.',
+ '<b>UMD:</b> Raise Dead 35 / Heal 39. <b>Tumble:</b> 10/20 ranks: extra charges in light/no armor. Jump 10 and Listen 13 after main skills.',
+ '<b>Feats:</b> Precision +5% hit / 25% fort bypass; Patience +1 crit multiplier / −10% attack speed; Combat Archery +1[W], +1 range/multiplier, +2% Dodge. Check bypass before Pierce feats.'
 ],x,y,cw,9.8)
 assert y>36, ('Page 2 column 1 overflow', y)
 print('p2 first bottom',y)
@@ -117,8 +117,8 @@ y=tier('Shadowdancer  •  27 DP',tree_rows('Shadowdancer'),x,y,cw)
 y=tier('Fatesinger  •  14 DP',tree_rows('Fatesinger'),x,y,cw)
 y=section('Extra DP: 77–91',[
  '<b>77–79</b> Sonata 1–3; <b>80</b> Pianissimo 3; <b>81</b> Jack 3; <b>82–83</b> Music of the Spider Queen 1–2; <b>84</b> Hear My Voice Friend; <b>85–87</b> Great Ballads of War 3; <b>88</b> bank; <b>89</b> Resonance of Fate: Arcane; <b>90</b> Rhythm to Reign; <b>91</b> Lithe 3. Final 35/28/28.',
- '<b>Prism</b> only mantle; strikes share cooldown. Pierce Deception grants Watchful Eye; selected feat plus enhancement contributes +5% Doubleshot once. Vision grants Ghost Touch; Fey Sight blindness immunity flagged. Darkest Luck upgrades Evasion.',
- '<b>AA dice:</b> Neutral 12 bonus/13 active; Chaotic 14/15; keep-INT Scourge −2; Long Shadow +2 conditional. Dark Imbuement scales with RP/MP, not SP.',
+ '<b>Prism</b> only mantle; strikes share cooldown. Pierce Deception grants Watchful Eye; selected feat plus enhancement contributes +5% Doubleshot once. Vision grants Ghost Touch; Fey Sight blindness immunity: Wiki bug. Darkest Luck upgrades Evasion.',
+ '<b>AA dice:</b> Bonus/active: Neutral 12/13, Chaotic 14/15 → finished 14/15, 16/17 with selected Long Shadow. Keep-INT Scourge −2. Dark Imbuement: RP/MP, not SP.',
  '<b>Conditional effects:</b> Stay Loud +1d77 per 7 bonus dice (separate RP-scaled Sonic proc). Shadow Loss requires failed Fortitude save; Pluck’s crit stun requires a stunnable target. Doubleshot above 200% scales at half.'
 ],x,y,cw,9.75)
 print('p2 third bottom',y)
@@ -163,9 +163,9 @@ a=section('Sinew  •  10',filigree_rows('Bow'),28,start,326,9.6)
 b=section('Rocard  •  5',filigree_rows('Artifact'),366,start,326,9.6)
 y=min(a,b)
 y=band('GEAR-ONLY TOTALS  /  ESTIMATED',28,y,664)
-y=par('<b>RP 44  •  DS 35%  •  INT +33  •  CON +32  •  WIS +20  •  Deadly 27  •  Seeker 30  •  Armor-Piercing 38  •  Accuracy 33</b><br/>Sneak dice +5  |  Imbue dice +4  |  Spot +29  |  Spellcraft +39  |  PRR 133  |  MRR 73  |  Fortification 244%  |  Dodge 16%  |  HA 78†',28,y,664,10.0,12.6)-5
-y=par('<b>Ruby rule:</b> Acid and Shock 10d6 deal separate on-hit damage; they do not add Spell Power. Cold/Electric damage alternative: Frost replaces Acid (unscored). AA imbue scales with its active element’s SP; Volley supplies +169 Equipment Cold/Electric SP, so a lower same-type ruby is redundant.',28,y,664,9.6,12)-5
-y=par('<b>Important:</b> Nearly Complete is irreversible; †HA +63 procurement conditional. Festive diamonds only event exception. Monolith = Eyes + Earth/Sky. No augment-set or quiver credit. Sinew imposes one negative level on Lawful wearers; Paralyzing depends on saves/immunity. Haste overlaps Volley alacrity. Armor caps Dodge. Totals exclude character, trance and filigrees; verify tooltips and crafting previews.',28,y,664,9.4,11.7)
+y=par('<b>RP 44  •  DS 35%  •  INT +33/32*  •  CON +32  •  WIS +20  •  Deadly 27  •  Seeker 25*  •  Armor-Piercing 38  •  Accuracy 33</b><br/>Sneak dice +5  |  Imbue dice +4  |  Spot +29  |  Spellcraft +39  |  PRR 133  |  MRR 73  |  Fortification 244%  |  Dodge 16%  |  HA 78†',28,y,664,10.0,12.6)-5
+y=par('<b>Ruby rule:</b> Acid and Shock 10d6 deal separate on-hit damage; they do not add Spell Power. Frost may replace Acid for Cold. AA imbue scales with its active element’s SP; Volley supplies +169 Equipment Cold/Electric SP, so a lower same-type ruby is redundant.',28,y,664,9.6,12)-5
+y=par('<b>*Source conflicts:</b> INT33 uses Volley16; generic craft15 gives32. Seeker25; 30 only if helm’s +5 is Exceptional (tooltip says Insight). Nearly Complete is irreversible; †HA +63 source conditional. Festive-only event exception. No quiver/augment-set credit. Lawful Sinew: one negative level; Paralyzing needs suitable targets/saves. Haste overlaps Volley. Vest base MDB20; final Dodge cap varies. Ophael: +18 qualifying hit / +27 damage. Totals omit character, trance and filigrees.',28,y,664,9.4,11.7)
 print('p3 final bottom',y)
 assert y>36
 c.showPage();c.save()
