@@ -1,6 +1,6 @@
 # Reader recipe and Field Guide preparation — 29 November 2026
 
-Prepared from .9 candidate `e7481ffc4142ce85013eef10a1ce41959d6fc5d0`, while the coordinator reviews #66. Remote main was independently read with `git ls-remote` as `202ae304aeaae1059883fb94ca3464b4a04ab00e`. Candidate .10 must be reconciled with the actual merged .9 and the Pacific date before publication. No merge or deployment is authorized here.
+Prepared from .9 candidate `e7481ffc4142ce85013eef10a1ce41959d6fc5d0`, while the coordinator reviews #66. Remote main was independently read with `git ls-remote` as `202ae304aeaae1059883fb94ca3464b4a04ab00e`. After #66 merged, remote main was verified as `7ab07122cd54b1e67d48d2923fa704a8d32a5931`. Its tree exactly matched the reviewed .9 candidate; the .10 commit was rebased without content conflicts. The Pacific date/suffix gate passed against this merged base. No merge or deployment is authorized here.
 
 ## Preservation ledger
 
@@ -34,4 +34,4 @@ The HTML text-node word count (scripts/styles excluded, expanded reference table
 
 Local Chromium entry-point checks at 1280px and 390px verified keyboard download, exact downloaded PDF hash, seven loaded tree images, same-page anchors, the Favored Enemy reference link and no horizontal body overflow. Desktop/mobile top sections and PDF pages2/3 were visually inspected; three-page PDF content, versions and return links are checked automatically. Browser print output was generated; not every printed guide page was visually inspected. No live deployment or in-game mechanics test is claimed.
 
-The required source/sequence gate remains intact. New checks bind PDF content and generator/source hashes, reject stale manifests and bytes, and enforce America/Los_Angeles date/suffix sequencing against the prior main. Exact final full-suite and hosted-CI results must be recorded after the .9 base is merged.
+The required source/sequence gate remains intact. New checks bind PDF content and generator/source hashes, reject stale manifests and bytes, and enforce America/Los_Angeles date/suffix sequencing against the prior main. Exact final full-suite and hosted-CI results are recorded in the candidate PR; preparation checks are not represented as a deployment.

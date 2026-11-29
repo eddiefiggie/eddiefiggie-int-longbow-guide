@@ -1,6 +1,6 @@
 # INT Longbow Guide
 
-Prepared next candidate **11-29-26.10** puts the actionable build recipe first, adds the approved three-page [Field Guide](field-guide.pdf), and links concrete Favored Enemy recommendations to the grant/stacking reference. CON 16 is the practical 36-point target; purchases and gear remain unchanged. This is preparation on the .9 candidate, not a deployment receipt. See [preservation and source ledger](docs/knowledge-base/READER-RECIPE-2026-11-29.md).
+Candidate **11-29-26.10** puts the actionable build recipe first, adds the approved three-page [Field Guide](field-guide.pdf), and links concrete Favored Enemy recommendations to the grant/stacking reference. CON 16 is the practical 36-point target; purchases and gear remain unchanged. Based on merged .9 main `7ab07122cd54b1e67d48d2923fa704a8d32a5931`; this candidate is not a deployment receipt. See [preservation and source ledger](docs/knowledge-base/READER-RECIPE-2026-11-29.md).
 
 Candidate **11-29-26.9** synchronizes main/Scourge trained skill targets, with legal catch-up, corrected creation/tome timing and a separate Fighter past-life exception. Run `python3 tools/build_skill_schedule.py` to regenerate the schedules. See [source receipts](evidence/skill-sync-sources-2026-11-29.json). No class split, feat, AP/DP or gear changes.
 
