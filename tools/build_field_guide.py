@@ -35,9 +35,11 @@ def head(title,subtitle,page):
  rect(0,0,W,H,cream);rect(0,H-108,W,108,navy);rect(0,H-111,W,3,terr)
  c.setFillColor(gold);c.setFont('SansBold',11);c.drawString(28,H-24,'INTIANA  /  FIELD REFERENCE');c.drawRightString(W-28,H-24,BUILD_DATE.strftime('%d %b %Y').upper())
  c.setFillColor(white);c.setFont('Serif',30);c.drawString(28,H-62,title);c.setFont('Sans',11);c.drawString(29,H-84,subtitle)
- rect(28,28,W-56,0.7,line);c.setFillColor(ink);c.setFont('Sans',8);c.drawString(28,16,f'Guide {BUILD}  •  Endgame reference  •  Back to online guide')
- c.linkURL(GUIDE_URL,(28,10,W-60,27),relative=0)
- c.setFont('SansBold',8);c.drawRightString(W-28,16,f'{page}/3')
+ rect(28,28,W-56,0.7,line);c.setFillColor(ink);c.setFont('Sans',8);c.drawString(28,14,f'Guide {BUILD}  •  Endgame reference')
+ c.setFont('SansBold',8);c.drawRightString(390,14,f'{page}/3')
+ rect(410,7,W-438,18,navy);c.setFillColor(white);c.setFont('SansBold',10)
+ c.drawCentredString((410+W-28)/2,12,'View the full online guide ↗')
+ c.linkURL(GUIDE_URL,(410,7,W-28,25),relative=0)
 def band(label,x,y,w):
  rect(x,y-23,w,23,navy);return par(label,x+8,y-5,w-16,10.4,12.5,True,white)-8
 def section(title,rows,x,y,w,fs=10.2):
@@ -115,7 +117,7 @@ y=tier('Shadowdancer  •  27 DP',tree_rows('Shadowdancer'),x,y,cw)
 y=tier('Fatesinger  •  14 DP',tree_rows('Fatesinger'),x,y,cw)
 y=section('Extra DP: 77–91',[
  '<b>77–79</b> Sonata 1–3; <b>80</b> Pianissimo 3; <b>81</b> Jack 3; <b>82–83</b> Music of the Spider Queen 1–2; <b>84</b> Hear My Voice Friend; <b>85–87</b> Great Ballads of War 3; <b>88</b> bank; <b>89</b> Resonance of Fate: Arcane; <b>90</b> Rhythm to Reign; <b>91</b> Lithe 3. Final 35/28/28.',
- '<b>Prism</b> only mantle; strikes share cooldown. Pierce Deception grants Watchful Eye; retain feat pending +5% Doubleshot test. Vision grants Ghost Touch; Fey Sight blindness immunity flagged. Darkest Luck upgrades Evasion.',
+ '<b>Prism</b> only mantle; strikes share cooldown. Pierce Deception grants Watchful Eye; selected feat plus enhancement contributes +5% Doubleshot once. Vision grants Ghost Touch; Fey Sight blindness immunity flagged. Darkest Luck upgrades Evasion.',
  '<b>AA dice:</b> Neutral 12 bonus/13 active; Chaotic 14/15; keep-INT Scourge −2; Long Shadow +2 conditional. Dark Imbuement scales with RP/MP, not SP.',
  '<b>Conditional effects:</b> Stay Loud +1d77 per 7 bonus dice (separate RP-scaled Sonic proc). Shadow Loss requires failed Fortitude save; Pluck’s crit stun requires a stunnable target. Doubleshot above 200% scales at half.'
 ],x,y,cw,9.75)

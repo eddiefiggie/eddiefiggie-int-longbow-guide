@@ -25,5 +25,7 @@ class PublishedRecipeSourceNotesTests(unittest.TestCase):
         self.assertNotIn('This draft is not released guidance', guide)
         self.assertNotIn('these exact recipes have not been verified in game', guide)
         self.assertIn('Healing Amplification +63 procurement remains conditional', guide)
-        self.assertIn('not a full-character total, measured DPS', guide)
+        self.assertIn('Projected Doubleshot, not DPS:', guide)
+        self.assertIn('Fractional rounding/display is not established', guide)
+        self.assertIn('it is excluded here', guide)
         self.assertIn('endgame-stacking-audit.html',guide)

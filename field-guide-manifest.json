@@ -149,7 +149,7 @@
       "Legendary Trick Shot"
     ]
   ],
-  "build": "11-29-26.10",
+  "build": "11-29-26.11",
   "sources": {
     "tools/fixtures/wisdom-loadout/selection.json": "1b4635bf70117fc9aad4790bdeae772f03cac75ae9c66351e7a8f81781026413",
     "tools/fixtures/dps-enhancements/selection.json": "2a25eb959df7d79eb7acc66dca18f6bead44f60913101a53e1ad6b93f609a655",
@@ -1566,8 +1566,8 @@
       "z-lithe"
     ]
   },
-  "generator_sha256": "53befe9bac8ab266af8ed87041662732d403469c0f0b126b82fdb99bd032c0e0",
-  "pdf_sha256": "770e678378aed09440f8716d04c9e514e4cb8483cfc1753f158cb25ceeedc596",
+  "generator_sha256": "1cb3b3f30484564a0db9b4f8bef8933b90b0bc57c7a1e1ecfbb8bee5225d3576",
+  "pdf_sha256": "a991ed7f576ad3e098f404f99817d1b540f7c05872ddf6f05b9bbe9e7ee00ec0",
   "pages": 3,
   "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/"
 }
