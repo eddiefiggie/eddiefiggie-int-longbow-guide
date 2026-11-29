@@ -930,3 +930,5 @@ The complete Fatesinger retained text is `tools/fixtures/endgame-evidence/retain
 ## 2026-11-29 — Quarry damage note (.4 candidate)
 
 Root relayed a current direct internal-Chrome Horizon Walker Wiki observation: Corner’s +40% damage and Banish’s Ranged-Power-scaled Force damage do not depend on Listen. The new note separates those from save-dependent immobilization/banishment, the no-save vorpal stun and boss control immunity. No skill or purchase changes. Source and exact unchanged history/map/input hashes: `evidence/quarry-note-2026-11-29.json`. Existing .3 captures remain accurate and retain their original provenance. Validation results are recorded in the draft PR, not assumed here.
+
+The same .4 note revision highlights Stealthy’s rank-3 sneak die and distinguishes Increased Empathy’s Positive Spell Power, Diplomacy and Wild Empathy uses from spell points/elemental DPS, using root’s current direct Chrome DWS observation. Stealthy3 remains selected.

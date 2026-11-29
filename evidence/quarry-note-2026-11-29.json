@@ -121,5 +121,11 @@
     "img/current-shiradi-tree.png": "93867e158de7cdef1498bfecd751a88c8e50c395f691e94ab709f83c119e9786",
     "img/current-shadowdancer-tree.png": "2235a364e9cd015141b53537ef99c2992ae33815fc8b2a2e861c9b0d1b0f4815",
     "img/current-fatesinger-tree.png": "7dfc541f0831cee3b9df9dfc64b6fcdfaed7e5209c69c434b0c7e115dfd28ebb"
+  },
+  "stealthy_source": {
+    "url": "https://ddowiki.com/page/Deepwood_Stalker_enhancements",
+    "observer": "Coordinating root direct current internal Chrome, relayed 2026-11-29",
+    "revision": null,
+    "claims": "Stealthy costs1 AP/rank, +1/+2/+3 Hide and Move Silently; only rank3 grants +1 sneak die. Increased Empathy3 costs3AP: +12 Positive Spell Power,+3 Diplomacy,+3 Wild Empathy uses per rest, not spell points. Allocation unchanged."
   }
 }
