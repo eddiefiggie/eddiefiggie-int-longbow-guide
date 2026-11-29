@@ -4,7 +4,7 @@
   "source": "evidence/sonata-gate-investigation-2026-11-29.json",
   "catalog": {
     "core1": {
-      "name": "Fate Singer's Repertoire",
+      "name": "Fate's Repertoire",
       "cost": 1,
       "ranks": 1,
       "gate": 0,
@@ -13,7 +13,7 @@
       "requires": []
     },
     "pluck": {
-      "name": "Pluck of a String",
+      "name": "The Pluck of a String",
       "cost": 2,
       "ranks": 1,
       "gate": 1,
@@ -103,7 +103,7 @@
       "ranks": 1,
       "gate": 20,
       "tier": 0,
-      "level": 26,
+      "level": 32,
       "requires": [
         "core3"
       ]
@@ -118,7 +118,7 @@
       "requires": []
     },
     "resonance": {
-      "name": "Resonance of Fate: Arcane",
+      "name": "Arcane Resonance",
       "cost": 2,
       "ranks": 1,
       "gate": 20,

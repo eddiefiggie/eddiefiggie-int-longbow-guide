@@ -1,0 +1,49 @@
+{
+  "build": "11-29-26.3",
+  "status": "Review candidate; not deployed or in-game certified",
+  "repository": "eddiefiggie/eddiefiggie-int-longbow-guide",
+  "approved_base": "943e0919b04fee4ccbc7d3aa7f562d7c44355d01",
+  "startup_task_reported": {
+    "inspection": "Bounded local Git identity/status/ref inspection, live main ls-remote check, then isolated worktree at the explicitly approved main.",
+    "prior_worktree": "/workspace/intiana-sonata",
+    "prior_head": "eeb231853223bd0c683bce6f39d6ea3eed4636e2",
+    "target_worktree": "/workspace/intiana-harper",
+    "target_initial_head": "943e0919b04fee4ccbc7d3aa7f562d7c44355d01",
+    "target_branch": "fix/harper-tier-labels-20261129",
+    "target_gate": "PASS: exact authorized repository/base before edits; isolated branch allowed",
+    "independently_verified": false
+  },
+  "authorizations": [
+    "Parent relayed owner approval of Harper/rank/selector corrections, favored-enemy warning, required AP/DP source gate and seven current planner captures.",
+    "Parent relayed explicit approval of Navigator2 R10 default after explaining loss of conditional concealment; Two Places retained as optional swap.",
+    "No merge or deployment authorized to implementation agent."
+  ],
+  "sources": [
+    "tools/fixtures/tree-source-review/reference.json",
+    "evidence/endgame-stacking/source-excerpts.json",
+    "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json"
+  ],
+  "source_method": "Parent current direct internal-Chrome observations plus exact retained Wiki captures. Own new Browser Use failed to read requirements; native Chrome navigated to Wiki but displayed blank. No non-Chrome new Wiki research used.",
+  "preserved": [
+    "All published snapshots and prior images",
+    "Gear and feats",
+    "Harper/DWS/AA purchase selections and AP budgets",
+    "Epic destiny selection and 76\u201391 extension"
+  ],
+  "changed": [
+    "HW Two Places2 -> Skilled Navigator2 at12 on all four paths; 41 HW retained",
+    "Maximum rank/cost and exact selector labels",
+    "Current defensive wording and conditional R10 concealment discussion",
+    "Generated current destiny summary and DP progression tables",
+    "Seven rendered current planner captures",
+    "Required source and purchase gate plus source-mutation regressions"
+  ],
+  "limits": [
+    "Source checks and simulated purchases do not establish in-game behavior or DPS.",
+    "Harper source retains U81.4 warning.",
+    "Master progression5 vs tier10 and Crooked Touch progression10 vs tier20 use stricter gates.",
+    "Step Through Shadow rank field blank, single core purchase independently corroborated.",
+    "Reaper concealment 55% R10 expression conflicts with older30% cap claim; no guaranteed R10 Displacement benefit.",
+    "Current source observations and retained revisions have separate provenance; missing capture timestamps stay missing."
+  ]
+}

@@ -40,6 +40,8 @@ class SonataPlan(unittest.TestCase):
    self.assertIn(t,block)
  def test_unchanged_other_trees_gear_feats_ap_and_history(self):
   s=(ROOT/'index.html').read_text();old=predecessor_html(s)
+  from harper_preservation import predecessor_html as before_harper
+  s=before_harper(s)
   receipt=json.loads((ROOT/'tools/fixtures/fatesinger-sonata/preservation.json').read_text())
   self.assertEqual(hashlib.sha256(s.encode()).hexdigest(),receipt['after_sha256'])
   self.assertEqual(hashlib.sha256(old.encode()).hexdigest(),receipt['before_sha256'])

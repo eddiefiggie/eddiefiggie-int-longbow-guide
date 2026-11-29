@@ -14,5 +14,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+      - name: Check independently reviewed tree sources and purchase legality
+        run: PYTHONDONTWRITEBYTECODE=1 python3 tools/check_tree_sources.py
       - name: Run the full internal test suite
         run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tools -p 'test_*.py' -v

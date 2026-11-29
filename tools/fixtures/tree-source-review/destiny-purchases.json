@@ -1,0 +1,152 @@
+{
+  "baseline": {
+    "20": [
+      "s-core1",
+      "s-prism",
+      "s-luck",
+      "s-luck",
+      "s-luck",
+      "s-stay",
+      "s-stay",
+      "s-stay",
+      "s-phase",
+      "s-phase",
+      "s-phase",
+      "s-enemy"
+    ],
+    "21": [
+      "s-spring",
+      "s-sight",
+      "s-sight",
+      "s-sight"
+    ],
+    "22": [
+      "f-core1",
+      "f-pluck"
+    ],
+    "23": [
+      "s-core2",
+      "s-rainbow",
+      "s-hunt"
+    ],
+    "24": [
+      "s-pierce",
+      "f-harmonic",
+      "f-core2"
+    ],
+    "25": [
+      "f-music",
+      "f-music",
+      "f-pianissimo",
+      "f-pianissimo"
+    ],
+    "26": [
+      "s-core3",
+      "s-cruelty",
+      "s-track",
+      "s-diplomacy"
+    ],
+    "27": [
+      "s-crooked",
+      "s-crooked",
+      "s-crooked",
+      "f-core3"
+    ],
+    "28": [
+      "f-master",
+      "f-master",
+      "f-master",
+      "z-core1"
+    ],
+    "29": [
+      "z-stealth",
+      "z-cover",
+      "z-cover",
+      "z-cover"
+    ],
+    "30": [
+      "s-wild",
+      "s-venom",
+      "s-lore"
+    ],
+    "31": [
+      "s-fey",
+      "s-moment",
+      "z-dance",
+      "z-dance"
+    ],
+    "32": [
+      "-s-wild",
+      "s-core4",
+      "z-dance",
+      "z-strike",
+      "z-lithe"
+    ],
+    "33": [
+      "z-core2",
+      "z-striker",
+      "z-lithe"
+    ],
+    "34": [
+      "z-imbue",
+      "z-grim",
+      "z-grim"
+    ],
+    "35": [
+      "z-grim",
+      "z-core3",
+      "z-gloom",
+      "z-core4"
+    ],
+    "36": [
+      "z-gloom",
+      "z-gloom",
+      "z-darkness"
+    ]
+  },
+  "extension": {
+    "77": [
+      "f-sonata"
+    ],
+    "78": [
+      "f-sonata"
+    ],
+    "79": [
+      "f-sonata"
+    ],
+    "80": [
+      "f-pianissimo"
+    ],
+    "81": [
+      "f-jack"
+    ],
+    "82": [
+      "f-jack"
+    ],
+    "83": [
+      "f-jack"
+    ],
+    "84": [
+      "f-core4"
+    ],
+    "85": [
+      "f-ballads"
+    ],
+    "86": [
+      "f-ballads"
+    ],
+    "87": [
+      "f-ballads"
+    ],
+    "88": [],
+    "89": [
+      "f-resonance"
+    ],
+    "90": [
+      "f-rhythm"
+    ],
+    "91": [
+      "z-lithe"
+    ]
+  }
+}

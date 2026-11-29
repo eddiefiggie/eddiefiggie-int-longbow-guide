@@ -33,7 +33,7 @@ class BowCorrectionTests(unittest.TestCase):
         self.assertIn('<td>7</td><td>listed 19-20/x3 (Keen is not listed)</td>', rows[0])
 
     def test_level_one_roadmap(self):
-        rows = row_containing('<td>Harper: Strategic Combat I</td>')
+        rows = row_containing('<td>Harper: Strategic Combat I (Tier 1)</td>')
         self.assertEqual(len(rows), 1)
         self.assertIn('Any level-1-eligible bow', rows[0])
         self.assertIn('Nicked Longbow from 2', rows[0])

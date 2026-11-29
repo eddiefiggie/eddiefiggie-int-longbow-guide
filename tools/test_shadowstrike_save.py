@@ -114,6 +114,13 @@ def validate(html, raw, record):
             require(norm(visible_text(Document(before).root)) == reviewed_text,
                     'retained precision context predecessor')
             reviewed_text = norm(visible_text(Document(after).root))
+        if section == 'shadowdancer-27' and tag == 'tr':
+            # Reviewed .3 successor: expose selected/max ranks and the literal
+            # selector. Save/DC checks still run against each current occurrence.
+            reviewed_text = ('2Dance in the Dark 3/3, Lithe 2/3, Epic Strike: Shadowstrike (AoE Ranged Attack)7'
+                '+3 sneak dice; +4 Reflex, AC and light-armor Max Dex Bonus; AoE ranged strike '
+                'with +30% damage, +2 multiplier, +3 threat range; Shadow Loss curse '
+                'only if the struck opponent fails its Fortitude save')
         require(text == reviewed_text, 'reviewed curse context changed')
         if tag == 'li':
             require(text.count(DC) == 1, 'literal source DC formula')

@@ -1,3 +1,5 @@
+Candidate **11-29-26.3** clarifies Harper tiers and enhancement rank caps, adds the ranger favored-enemy warning, and selects Skilled Navigator 2 as the approved R10 swap for Two Places at Once. All seven current tree images are rendered Guide planner captures with accessible text maps. A required independent source and purchase-sequence gate covers enhancements and destinies; this candidate is not a release or in-game certification. See [reviewed source records](tools/fixtures/tree-source-review/reference.json).
+
 Candidate **11-29-26.2** replaces Arrow of Discord with Music of the Spider Queen 2 (+6 USP) at 76 DP; Sonata ranks 1–3 follow at 77–79. The conservative Master gate preserves the selected three cores and Master3. Run `python3 tools/build_fatesinger_plan.py` for the accessible map. See [source conflict and builder evidence](evidence/sonata-gate-investigation-2026-11-29.json). This is not a deployment receipt.
 
 Candidate **11-29-26.1** adopts 41 HW / 12 DWS / 15 Harper / 12 AA, with an explicit Scourge keep-INT variant. Run `python3 tools/build_enhancement_plan.py` before the existing builders. The new maintained purchase record is `tools/fixtures/dps-enhancements/selection.json`; `hybrid-build/selection.json` preserves the preceding allocation. Current screenshots show the Guide planner, not the game.
@@ -26,7 +28,7 @@ Build **11-28-26.1** replaces the endgame selection and updates the selected enh
 |---|---|
 | `index.html` | The current guide (self-contained page; images in `img/`) |
 | `versions/` | Every published build, one file each, named by build number (`10-29-26.8.html`; earlier ones `v32.html` … `v44.html`) |
-| `img/` | Cover art and the six enhancement/destiny tree images (rendered on DDO BuildHub) |
+| `img/` | Cover art, seven current Guide-planner tree captures, and preserved historical images |
 | `tools/bowmodel.py` | The preserved historical speed-adjusted bow comparison model; not calibrated DPS or a simulation of the current Wisdom loadout |
 | `tools/fixtures/wisdom-loadout/selection.json` | Shared current endgame recipe, reported query summary and model-only contributions; not a complete solver input |
 | `tools/build_wisdom_loadout.py` | Generates the current recipe, priority table and one-page rows from that record |
@@ -158,3 +160,9 @@ See the [knowledge base](docs/knowledge-base/README.md) for build principles, ev
 `heroic-crafting-print.html` is generated from the three complete heroic crafting blocks in `index.html`, preserving their markup and pinned citations. After changing the Guide or its build stamp, run `python3 tools/build_crafting_sheet.py`; the full suite rejects a stale sheet. It excludes the session-only purchase checkoff. Actual print pagination must be reviewed separately from structural tests.
 
 Current build 11-28-26.1 source update: see the [separately relayed direct Wiki review](evidence/hybrid-wiki-review-2026-11-28.json). The review does not certify in-game activation or resolve conditional HA63 procurement. Selection does not imply deployment.
+
+### Required tree-source release gate
+
+Run `PYTHONDONTWRITEBYTECODE=1 python3 tools/check_tree_sources.py` before the full suite and publication. The independent reviewed rows are in `tools/fixtures/tree-source-review/reference.json`; selected purchases remain separate. Refresh exact Wiki rows in internal Chrome when choices change. Missing receipts, names/selectors, rank caps, rank costs, progression, level/class prerequisites, image-source hashes or illegal purchase sequences block release. This checks source fidelity and modeled purchase legality, not in-game behavior.
+
+Regenerate current purchase views with `python3 tools/build_enhancement_plan.py`, `python3 tools/build_fatesinger_plan.py` and `python3 tools/build_destiny_planner.py`. For changed maps, serve the repo over local HTTP and run `node tools/capture_tree_maps.cjs http://127.0.0.1:8767` (Playwright and Chromium required for capture). The capture script writes seven real rendered images and their source/text/hash receipt. Then run the remaining applicable builders and snapshot builder, the required tree-source gate, focused checks and the full suite. Do not update image hashes without capturing and reviewing the changed rendered map.

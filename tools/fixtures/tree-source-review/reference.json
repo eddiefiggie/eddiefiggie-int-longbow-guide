@@ -1,0 +1,2599 @@
+{
+  "schema": 1,
+  "observed": "2026-11-29",
+  "observer": "Coordinating root, direct rendered DDO Wiki in internal Chrome; relayed to implementation agent",
+  "limits": [
+    "Source comparison and sequence checks are not in-game verification.",
+    "Missing independently observed fields block release.",
+    "Fatesinger Master row progression5 conflicts with tier3 heading10; enforce stricter10, consistent with the previously pinned builder.",
+    "Shiradi Crooked Touch row progression10 conflicts with tier4 heading20; enforce stricter20.",
+    "Shadowdancer second core has a blank rank field; explicit single core purchase was separately corroborated by root."
+  ],
+  "sources": {
+    "HW": {
+      "url": "https://ddowiki.com/page/Horizon_Walker_enhancements",
+      "revision": null,
+      "receipt": "Retained exact row capture plus coordinating root direct Chrome selected-node recheck 2026-11-29; retained capture timestamp absent, not invented.",
+      "retained_revision": "https://ddowiki.com/index.php?title=Horizon_Walker_enhancements&oldid=721857",
+      "retained_observed": null,
+      "retained_file": "evidence/endgame-stacking/source-excerpts.json",
+      "retained_file_sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8"
+    },
+    "Harper": {
+      "url": "https://ddowiki.com/page/Harper_Agent_enhancements",
+      "revision": null,
+      "receipt": "Retained exact row capture plus coordinating root direct Chrome selected-node recheck 2026-11-29; retained capture timestamp absent, not invented.",
+      "retained_revision": "https://ddowiki.com/index.php?title=Harper_Agent_enhancements&oldid=723355",
+      "retained_observed": null,
+      "retained_file": "evidence/endgame-stacking/source-excerpts.json",
+      "retained_file_sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8"
+    },
+    "DWS": {
+      "url": "https://ddowiki.com/page/Deepwood_Stalker_enhancements",
+      "revision": null,
+      "receipt": "Retained exact row capture plus coordinating root direct Chrome selected-node recheck 2026-11-29; retained capture timestamp absent, not invented.",
+      "retained_revision": "https://ddowiki.com/index.php?title=Deepwood_Stalker_enhancements&oldid=723274",
+      "retained_observed": null,
+      "retained_file": "evidence/endgame-stacking/source-excerpts.json",
+      "retained_file_sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8"
+    },
+    "AA": {
+      "url": "https://ddowiki.com/page/Arcane_Archer_enhancements",
+      "revision": null,
+      "receipt": "Retained exact row capture plus coordinating root direct Chrome selected-node recheck 2026-11-29; retained capture timestamp absent, not invented.",
+      "retained_revision": "https://ddowiki.com/index.php?title=Arcane_Archer_enhancements&oldid=722900",
+      "retained_observed": null,
+      "retained_file": "evidence/endgame-stacking/source-excerpts.json",
+      "retained_file_sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8"
+    },
+    "Shiradi": {
+      "url": "https://ddowiki.com/page/Shiradi_Champion",
+      "revision": null,
+      "receipt": "Retained exact row capture plus coordinating root direct Chrome selected-node recheck 2026-11-29; retained capture timestamp absent, not invented.",
+      "retained_revision": "https://ddowiki.com/index.php?title=Shiradi_Champion&oldid=720961",
+      "retained_observed": null,
+      "retained_file": "evidence/endgame-stacking/source-excerpts.json",
+      "retained_file_sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8"
+    },
+    "Shadowdancer": {
+      "url": "https://ddowiki.com/page/Shadowdancer",
+      "revision": null,
+      "receipt": "Retained exact row capture plus coordinating root direct Chrome selected-node recheck 2026-11-29; retained capture timestamp absent, not invented.",
+      "retained_revision": "https://ddowiki.com/index.php?title=Shadowdancer&oldid=720964",
+      "retained_observed": null,
+      "retained_file": "evidence/endgame-stacking/source-excerpts.json",
+      "retained_file_sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8"
+    },
+    "Fatesinger": {
+      "url": "https://ddowiki.com/page/Fatesinger",
+      "revision": null,
+      "receipt": "Retained exact Wiki text corroborated by coordinating root current internal-Chrome selected-row recheck on 2026-11-29. No capture timestamp was retained; not an in-game check.",
+      "retained_revision": "https://ddowiki.com/index.php?title=Fatesinger&oldid=726700",
+      "retained_file": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+      "retained_file_sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+      "retained_observed": null
+    }
+  },
+  "nodes": {
+    "h-hit": {
+      "tree": "Harper",
+      "name": "Strategic Combat I",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "requires": [],
+      "source_excerpt": "Strategic Combat I: You can use your Intelligence modifier to hit with Melee and Missile weapons.\n\nNotes: This does not function with shields.\n\n\nAP Cost: 2\tRanks: 1\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "harper",
+        "quote_sha256": "86b46f91154377f68f2b3fef0013e3a562064ff3e92197720ee62a987fea1ed3"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires character level 1, 1 AP spent in tree"
+    },
+    "h-damage": {
+      "tree": "Harper",
+      "name": "Strategic Combat II",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 3,
+      "requires": [],
+      "source_excerpt": "Strategic Combat II: You can use your Intelligence modifier for damage with Melee and Missile weapons.\n\nNotes: This does not function with shields.\n\n\nAP Cost: 2\tRanks: 1\tProgression: 10",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "harper",
+        "quote_sha256": "f15979d3e1cc87e11a514cbcebd4ecd60ac9d1e64cc6ff244247fc2719e30ba5"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires character level 3, 10 APs spent in tree"
+    },
+    "h-va2": {
+      "tree": "Harper",
+      "name": "Versatile Adept II",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 3,
+      "requires": [],
+      "source_excerpt": "Versatile Adept II: +[1/2/3] Melee Power, Ranged Power, and +[3/6/9] Universal Spell Power.\n\nAP Cost: 1\tRanks: 3\tProgression: 10",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "harper",
+        "quote_sha256": "715a3312f5ad6b49b9a23a7f21a1123c46d344e012985a26a9e879a97f3fa22f"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires character level 3, 10 APs spent in tree"
+    },
+    "w-protect": {
+      "tree": "HW",
+      "name": "Protection from Evil and Good",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        2
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 2,
+      "requires": [],
+      "source_excerpt": "Protection from Evil and Good: Rank 1: You permanently gain +2 deflection bonus to Armor Class and a +2 resistance bonus to saves versus attacks from Evil creatures.\nRank 2: You permanently gain this for Good creatures as well.\nRank 3 (2 AP cost): You are also warded from magical mental control and compulsions from both Evil and Good creatures.\n\nAP Cost: 1/2 (total 4)\tRanks: 3\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "816d76bc42c8962038f82fec6d22ffb09fc03bf80e134bc8e90143d3d812c059"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires character level 2, 5 APs spent in tree"
+    },
+    "w-evil": {
+      "tree": "HW",
+      "name": "Favored Enemy",
+      "selector": "Evil Outsiders",
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 2,
+      "requires": [],
+      "source_excerpt": "Favored Enemy: You gain Evil Outsiders as a Favored Enemy.\n\nWhen fighting a Favored Enemy, you gain +2 Damage for each Favored Enemy feat you have. If you have more than one Favored Enemy feat that applies to a particular Enemy, the damage applies for each type that matches a Favored Enemy feat you have.\n\nAP Cost: 1\tRanks: 1\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "a8056682b8d3eec1175905af2bff132280c151bdb32c592aad95660eaa989d15"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires character level 2, 5 APs spent in tree"
+    },
+    "d-core": {
+      "tree": "DWS",
+      "name": "Far Shot",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 1,
+      "requires": [],
+      "source_excerpt": "Far Shot: +1 Sneak Attack Die. +10 Positive Spell Power. Your Point Blank Shot and Ranged Sneak Attack range is increased by 5 meters for each Deepwood Stalker Core Ability you possess.\n\nAP Cost: 1\tRanks: 1\tProgression: 0\tRequires: Ranger level 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "deepwood",
+        "quote_sha256": "9225909b1ed600cfd885b37b19c37e69a9f094f52fe71e68c375f47aca3e7986"
+      },
+      "ranger": 1,
+      "source_tier_heading": ""
+    },
+    "d-sneak": {
+      "tree": "DWS",
+      "name": "Sneak Attack",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 1,
+      "requires": [
+        "d-core"
+      ],
+      "source_excerpt": "Sneak Attack: +1 Sneak Attack Die. +10 Positive Spell Power. +1 Use of Wild Empathy. Each Deepwood Stalker Core Ability you acquire after this one also grants +1 use.\n\nAP Cost: 1\tRanks: 1\tProgression: 5\tRequires: Far Shot, Ranger level 3",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "deepwood",
+        "quote_sha256": "0a33dc7768f88b6658f6e80baf5b888e53fe5eaa0f45c601d5bec76cab05de12"
+      },
+      "ranger": 3,
+      "source_tier_heading": ""
+    },
+    "d-sniper": {
+      "tree": "DWS",
+      "name": "Called Shot",
+      "selector": "Sniper Shot",
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 1,
+      "requires": [
+        "d-sneak"
+      ],
+      "source_excerpt": "Called Shot: Passive: +10 Positive Spell Power. Select a melee or ranged attack that deals extra damage and renders a target vulnerable to sneak attacks.\n Exposing Strike: Melee Attack: Deals +20% Damage. Performs a melee attack with a +4 bonus to-hit, +1 to critical threat range, and +1 to Critical Damage Multiplier. On Damage: The target will become momentarily confused and rendered vulnerable to sneak attacks for four seconds as if affected by the bluff skill. (Cooldown 6 seconds)\n Sniper Shot: Ranged Attack: Deals +20% Damage. Performs a ranged attack with a +4 bonus to-hit, +2 to critical threat range, and +2 to Critical Damage Multiplier. On Damage: The target will become momentarily confused and rendered vulnerable to sneak attacks for four seconds as if affected by the bluff skill. (Cooldown 6 seconds)\n\nNotes:\n\nThe Bluff effect works on basically everything, including monsters not normally susceptible to influence skills, such as skeletons. It does not natively remove Sneak Attack immunity.\nThe effect propagates on Strikethrough or Improved Precise Shot, and thus can affect multiple targets.\nThere appears to be a recurring save, as the effect does not always last the full four seconds.needs verification\n\nAP Cost: 1\tRanks: 1\tProgression: 10\tRequires: Sneak Attack, Ranger level 6",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "deepwood",
+        "quote_sha256": "b903b7cd7094e8b270aa06920ffd008d15e44116dc9c40656eb9742a5b94deda"
+      },
+      "ranger": 6,
+      "source_tier_heading": ""
+    },
+    "d-stealth": {
+      "tree": "DWS",
+      "name": "Stealthy",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "requires": [
+        "d-core"
+      ],
+      "source_excerpt": "Stealthy: +[1/2/3] Hide and Move silently. Rank 3: You gain +1 Sneak Attack Die.\n\nAP Cost: 1\tRanks: 3\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "deepwood",
+        "quote_sha256": "9593816e0c1eea7ac89f21050643c7ac8e68a854e3c85699cf2974c11cad261d"
+      },
+      "ranger": 1,
+      "source_tier_heading": "Tier One[edit]\n\nRequires: Far Shot, Ranger Level 1"
+    },
+    "d-defense": {
+      "tree": "DWS",
+      "name": "Favored Defense",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "requires": [
+        "d-core"
+      ],
+      "source_excerpt": "Favored Defense: You gain +[2/4/6] Armor Class when attacked by Favored Enemies. You gain +[1/2/3] to Saving Throws against spells or effects from Favored Enemies.\n\nAP Cost: 1\tRanks: 3\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "deepwood",
+        "quote_sha256": "7d6611ac56256c637c0f3253a4e7575e44c73d186e852acc173ba306e3fac832"
+      },
+      "ranger": 1,
+      "source_tier_heading": "Tier One[edit]\n\nRequires: Far Shot, Ranger Level 1"
+    },
+    "d-finesse": {
+      "tree": "DWS",
+      "name": "Improved Weapon Finesse",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 1,
+      "requires": [],
+      "source_excerpt": "Improved Weapon Finesse: You gain +3 To Hit and +15% Fortification Bypass.\n\nNotes: The Weapon Finesse feat is NOT required to take this enhancement.\n\n\nAP Cost: 1\tRanks: 1\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "deepwood",
+        "quote_sha256": "81bfaa835c31e7dda3f261d20c298ddef3cab65ff40a18a83b9cfe09e2e6223d"
+      },
+      "ranger": 2,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires Ranger Level 2, 5 APs spent in tree"
+    },
+    "d-boost": {
+      "tree": "DWS",
+      "name": "Action Boost",
+      "selector": "Melee/Ranged Power Boost",
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 1,
+      "requires": [],
+      "source_excerpt": "Action Boost: Select Damage or Skill Boost\n Melee/Ranged Power Boost: Activate to gain a +30 Action Boost bonus to Melee/Ranged Power for 20 seconds. (Cooldown: 30 seconds.)\n Skill Boost: Activate to gain a +6 Action Boost bonus to all skills for 20 seconds. (Cooldown: 30 seconds.)\n\nAP Cost: 2\tRanks: 1\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "deepwood",
+        "quote_sha256": "7b2481adc845a11c2d337f2e945f1e79688ffa3c5adc11a43bba848848bf6162"
+      },
+      "ranger": 2,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires Ranger Level 2, 5 APs spent in tree"
+    },
+    "d-survival": {
+      "tree": "DWS",
+      "name": "Survivalist",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 1,
+      "requires": [],
+      "source_excerpt": "Survivalist: You gain 10 hit points. While wearing light armor you gain 3 Physical Resistance Rating.\n\nNotes:\n\nPRR bonus does not apply while wearing cloth or no armor.\nFor Warforged and Bladeforged the PRR bonus works with Composite Plating but not with Mithral Body.\n\nAP Cost: 2\tRanks: 1\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "deepwood",
+        "quote_sha256": "2a8ff723cdd098e6bef4e9337c94435861b8c662f071d6aff9b41e344098046c"
+      },
+      "ranger": 2,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires Ranger Level 2, 5 APs spent in tree"
+    },
+    "s-core1": {
+      "tree": "Shiradi",
+      "name": "Fey Favor",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Fey Favor: Each core ability in this tree, including this one, grants +1 Epic bonus to Spell DCs, +15 Maximum Hit Points, +25 Maximum Spell Points, +5 Ranged Power, +5 Force, Chaos and Universal Spell Power.\n\nEDP Cost: 1\tRanks: 1\tProgression: 0\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "56f1bcf30b1641d1e8f3bb6ef31b16c442f071b086b9b91d3ae40c131cd8808c"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "s-core2": {
+      "tree": "Shiradi",
+      "name": "Vision",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 23,
+      "requires": [
+        "s-core1"
+      ],
+      "source_excerpt": "Vision: Your attacks have Ghost Touch and you bypass 5% Dodge and Fortification. If you have the Holy Strike feat, double the Dodge and Fortification bypass.\n\nEDP Cost: 1\tRanks: 1\tProgression: 5\tRequires: Fey Favor, Character Level 23",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "e6f08fdb5f0147ebecc7da68c0570b1b2403e5ddfb31d1b4b36223f987aafc80"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "s-core3": {
+      "tree": "Shiradi",
+      "name": "Audience with the Queen",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 26,
+      "requires": [
+        "s-core2"
+      ],
+      "source_excerpt": "Audience with the Queen: Get some tea! When you rest at a shrine, you pop off for some tea, and randomly get a beneficial effect based on the type of tea you receive. These effects last for 10 minutes. Possible effects:\nAudience with the Queen: Double: +5% Doublestrike and Doubleshot.\nAudience with the Queen: Efficacy: +1 to all Spell DCs.\nAudience with the Queen: Evasiveness: +5% Dodge.\nAudience with the Queen: Magical Endurance: +10 Magical Resistance Rating.\nAudience with the Queen: Physical Endurance: +10 Physical Resistance Rating.\nAudience with the Queen: Power: +10 Melee and Ranged Power, +20 Universal Spell Power.\nAudience with the Queen: Saves: +1 Determination Bonus to Saving Throws.\nAudience with the Queen: Vital: +10 Positive, Negative, and Repair Healing Amplification.\n\nEDP Cost: 1\tRanks: 1\tProgression: 10\tRequires: Vision, Character Level 26",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "06bd3a18ddd72366ed046aeedc9e05ef3a0a1bd91d2a1b48ba051e886f4449dc"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "s-core4": {
+      "tree": "Shiradi",
+      "name": "Fey Countenance",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 32,
+      "requires": [
+        "s-core3"
+      ],
+      "source_excerpt": "Fey Countenance: You gain +1 to Saving Throws vs. Spells, with an additional +1 for every Favored Enemy feat you've acquired. +2 damage with ranged weapons.\n\nEDP Cost: 1\tRanks: 1\tProgression: 20\tRequires: Audience with the Queen, Level 32",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "03961e047c797446d961d65a8a5e6bfb2c0f79a2efbde159d5ba8de24963f4ea"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "s-prism": {
+      "tree": "Shiradi",
+      "name": "Prism",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Prism: Shiradi Champion Destiny Mantle: Your ranged and thrown attacks have a 15% chance to deal 7d77 extra damage of a random type. This damage scales with 200% Ranged Power. Your offensive spells have a 7% chance to deal 7d77 extra damage of a random type. This damage scales with that type's Spell Power.\n\nEDP Cost: 1\tRanks: 1\tProgression: 0\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "21c9ab97a29088ec144f66bc05697e139c476ab1e229fdbdd34bfe5cc3a9ed62"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "s-luck": {
+      "tree": "Shiradi",
+      "name": "Good Luck",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Good Luck: +1/2/3 Luck bonus to all Saving Throws and Skills. If you have the Luck of Heroes feat, double this bonus.\n\nEDP Cost: 1\tRanks: 3\tProgression: 0\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "89e57c86c6eb3485791bd7fae05bc1f51753253859711b0ebfa2f82648109cd6"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "s-sight": {
+      "tree": "Shiradi",
+      "name": "Fey Sight",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Fey Sight: +2/4/6 Listen, Search, and Spot. Rank 3: You are immune to Blindness. \u00a0Bug: This ability does not actually make you immune to Blindness.\n\nEDP Cost: 1\tRanks: 3\tProgression: 0\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "debf383e9efd2e3bb011783f13bb4872ad190868722283ee9dbb486b27688a92"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "s-wild": {
+      "tree": "Shiradi",
+      "name": "Wild Magics",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Wild Magics: +30/60/100 Spell Points. Rank 3: +5 Force and Universal Spell Power.\n\nEDP Cost: 1\tRanks: 3\tProgression: 0\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "43df2e9bc682d2642fdf0558b74bfab836239375dfe08e49bdc73ff46a3e9d92"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "s-stay": {
+      "tree": "Shiradi",
+      "name": "Stay",
+      "selector": "Stay Loud",
+      "tier": 2,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 20,
+      "requires": [
+        "s-prism"
+      ],
+      "source_excerpt": "Stay: Multiselector:\n Stay Good: While in your Shiradi Champion Destiny Mantle, Ranged and thrown attacks have a 15% chance to deal [1/3/7]d77 extra Light damage. Your offensive spells have a 7% chance to proc this damage. This Light damage scales with 200% Ranged Power if from a Ranged attack, or 100% Light Spell Power if from a spell. Rank 3: Enemies hit by your ranged attacks or spells have a 25% chance to be blinded for 10 seconds, and the damage is increased by 1d77 for every 7 bonus Imbue \u00a0Dice. Info: Blind also affects creatures usually immune to blindness like plants or undead.\n Stay Loud: While in your Shiradi Champion Destiny Mantle, Ranged and thrown attacks have a 15% chance to deal [1/3/7]d77 extra Sonic damage. Your offensive spells have a 7% chance to proc this damage. This Sonic damage scales with 200% Ranged Power if from a Ranged attack, or 100% Sonic Spell Power if from a spell. Rank 3: Enemies hit by your ranged attacks or spells have a 25% chance to be silenced for 10 seconds, and the damage is increased by 1d77 for every 7 bonus Imbue Dice.\n Stay Strong: While in your Shiradi Champion Destiny Mantle, Ranged and thrown attacks have a 15% chance to deal [1/3/7]d77 extra Force damage. Your offensive spells have a 7% chance to proc this damage. This Force damage scales with 200% Ranged Power if from a Ranged attack, or 100% Force Spell Power if from a spell. Rank 3: Enemies hit by your ranged attacks or spells have a 25% chance to be slowed for 10 seconds, and the damage is increased by 1d77 for every 7 bonus Imbue Dice.\n Stay Toxic: While in your Shiradi Champion Destiny Mantle, Ranged and thrown attacks have a 15% chance to deal [1/3/7]d77 extra Poison damage. Your offensive spells have a 7% chance to proc this damage. This Poison damage scales with 200% Ranged Power if from a Ranged attack, or 100% Poison Spell Power if from a spell. Rank 3: Enemies hit by your ranged attacks or spells have a 25% chance to be cursed for 10 seconds, and the damage is increased by 1d77 for every 7 bonus Imbue Dice.\n\n\nNotes:\n\nBased on a similar effect in the Attune the Arcane, it is likely that an offensive spell can trigger these Extra Damage effects even if the spell does no damage (such as Charm Monster) or when the target is immune to the triggering spell. If the triggering :spell is an area effect, only one target in the area would be targeted by this extra damage.\nEach hit of a multi-projectile spell or ranged attack rolls separately. It's possible for one activation (attack or spell) to trigger the bonus damage more than once.\n\nEDP Cost: 1\tRanks: 3\tProgression: 5\tRequires: Prism",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "823ad45fb667aa70cdb8087da880ceda2e41cf3a9ac2d7114176a12bc4b9ed9e"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires level 20 and 5 points spent in tree."
+    },
+    "s-phase": {
+      "tree": "Shiradi",
+      "name": "Fade or Presence",
+      "selector": "Phase Double",
+      "tier": 2,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Fade or Presence: Select between Doubleshot and defensive ability. Multiselector:\n Phase Double: +2/4/6% Doubleshot.\n Fey Presence: +2/4/6% Incorporeality.\n\nEDP Cost: 1\tRanks: 3\tProgression: 5\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "c9d4d56f68c4a6fbfb9b330048e62df80581fd0d9f6456131ce29338b46949a4"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires level 20 and 5 points spent in tree."
+    },
+    "s-enemy": {
+      "tree": "Shiradi",
+      "name": "Friend or Foe",
+      "selector": "Enemy of My Own",
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Friend or Foe: Embrace your Fey nature or reject it. Multiselector:\n Enemy of My Own: You gain the Favored Enemy: Fey feat.\n Fey Form: You gain DR 10/Cold Iron, +5 Force, Chaos, and Universal Spell Power, and your main hand weapon becomes an Implement.\n\nNotes: Implement bonus is equal to equipped weapon's Minimum Level. Both mainhand and offhand weapons are treated as Implements.\n\n\nEDP Cost: 1\tRanks: 1\tProgression: 5\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "d03935928e9b6c0ec89d9d96eb4d90b9d1d9181c13feb3696c7c2e90d3d1d428"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires level 20 and 5 points spent in tree."
+    },
+    "s-spring": {
+      "tree": "Shiradi",
+      "name": "Healing Spring",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Healing Spring: Cost: 1 Wild Empathy Charge. Casts Greater Vigor on multiple targets. A positive energy conjuration that heals 1d8, +1 per 3 caster levels (max +13 at caster level 39), every 2 seconds for 8 seconds. When the initial effect expires, a smaller healing effect that heals 1 HP every 5 seconds for 30 seconds is applied. Only one Vigor spell can be active at a time, with the most beneficial taking priority. If multiple Vigor spells are cast on the same target, then the duration is extended. (Cooldown: 30 seconds.) Passive: +1 Wild Empathy charge.\n\nEDP Cost: 1\tRanks: 1\tProgression: 5\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "10e4f6c85e24122ef18d9ebcbff11aa3fa4d7f9e6d429324736ea2697d064dea"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires level 20 and 5 points spent in tree."
+    },
+    "s-rainbow": {
+      "tree": "Shiradi",
+      "name": "Double Rainbow",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 23,
+      "requires": [
+        "s-stay"
+      ],
+      "source_excerpt": "Double Rainbow: While in your Shiradi Champion Destiny Mantle, your ranged and thrown attacks and offensive spells have a 7% chance to inflict a random effect on your target. These effects scale with various different things depending on their origins, including Melee, Ranged, and Spell Power.\n\nEDP Cost: 2\tRanks: 1\tProgression: 10\tRequires: Stay",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "fc1b027fcf81983b6fb37a730aac8b8015607b1b68bb9d91c1b8979ac8b314a8"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires level 23 and 10 points spent in tree."
+    },
+    "s-pierce": {
+      "tree": "Shiradi",
+      "name": "Pierce Deception",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 23,
+      "requires": [],
+      "source_excerpt": "Pierce Deception: You gain the Watchful Eye feat: If you pass within 5 feet of a trap, you make a Search check to notice it as if actively Searching (You still need the Trapfinding feat to successfully Search for difficult traps). If you have the Watchful Eye feat, +5% Doubleshot.\n\nEDP Cost: 2\tRanks: 1\tProgression: 10\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "9656ae38ec161d88f46f54eea7570d1d9af0eaf93c4f96a01e4ebba9a6eeeecb"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires level 23 and 10 points spent in tree."
+    },
+    "s-hunt": {
+      "tree": "Shiradi",
+      "name": "Beguile or Hunt\u2019s End",
+      "selector": "Hunt\u2019s End",
+      "tier": 3,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 23,
+      "requires": [],
+      "source_excerpt": "Beguile or Hunt's End: Multiselector:\n Beguiling Charm: Target must make a Will save versus (20 + Highest of INT/WIS/CHA + Enchantment bonuses) or be Charmed for 12 seconds. While under this Charm, they deal double damage. SP cost: 10. Cooldown: 15 seconds.\n Hunt's End: Ranged Attack: Deals +250% damage. +20 Critical Threat Range (automatically crits). Cooldown: 9 seconds. End the hunt with a single, decisive shot.\n\nEDP Cost: 1\tRanks: 1\tProgression: 10\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "a5737e97ed30ebabbee1579569593a54dd3f5df02fb00f350d18a87974386f6a"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires level 23 and 10 points spent in tree."
+    },
+    "s-cruelty": {
+      "tree": "Shiradi",
+      "name": "Cruelty of the Hunt",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 26,
+      "requires": [
+        "s-rainbow"
+      ],
+      "source_excerpt": "Cruelty of the Hunt: While in your Shiradi Champion Destiny Mantle, you deal +10% damage against Helpless opponents.\n\nEDP Cost: 1\tRanks: 1\tProgression: 20\tRequires: Double Rainbow",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "0daf522a3e9f894a4332ef026388abbcc0a3b131eb8cc2f5ab02c448bf567527"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Four[edit]\n\nRequires level 26 and 20 points spent in tree."
+    },
+    "s-track": {
+      "tree": "Shiradi",
+      "name": "Track",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 26,
+      "requires": [],
+      "source_excerpt": "Track: Dealing damage to enemies with spells or ranged attacks reduces their Saving Throws and Armor Class by 1 and Fortification by 2%. Stacks up to 10 times.\n\nEDP Cost: 1\tRanks: 1\tProgression: 20\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "23780a55550b73a57f93597564485e58c659da8ae06745c170d2c3835a172c61"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Four[edit]\n\nRequires level 26 and 20 points spent in tree."
+    },
+    "s-diplomacy": {
+      "tree": "Shiradi",
+      "name": "Queen\u2019s Diplomacy",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 26,
+      "requires": [],
+      "source_excerpt": "Queen's Diplomacy: You generate -30% less Threat from all sources.\n\nEDP Cost: 1\tRanks: 1\tProgression: 20\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "e656dbc8e0e29f2127ed3fec8d9fac3b52efa4c0f691f1afd1991bdccfb811df"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Four[edit]\n\nRequires level 26 and 20 points spent in tree."
+    },
+    "s-crooked": {
+      "tree": "Shiradi",
+      "name": "Crooked Touch",
+      "selector": "Flickering Fingers",
+      "tier": 4,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 20,
+      "source_progression": 10,
+      "level": 26,
+      "requires": [],
+      "source_excerpt": "Crooked Touch: Multiselector:\n Flickering Fingers: +1/2/3 bonus Imbue \u00a0dice.\n Whirling Wrists: +1/2/3 to Critical Hit Confirmation and Critical Hit Damage.\n\nEDP Cost: 1\tRanks: 3\tProgression: 10\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "3a9b0e10054907f4d139fb5b39f1a5a5234b3ef865522d0c159067c06abe5738"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Four[edit]\n\nRequires level 26 and 20 points spent in tree."
+    },
+    "s-venom": {
+      "tree": "Shiradi",
+      "name": "Nerve Venom",
+      "selector": null,
+      "tier": 5,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 30,
+      "requires": [
+        "s-cruelty"
+      ],
+      "source_excerpt": "Nerve Venom: While in your Shiradi Champion Destiny Mantle, your ranged and thrown attacks and offensive spells have a 7% chance to paralyze living creatures for 6 seconds.\n\nNotes: Enemies Paralyzed this way are Helpless. Bosses are immune to this effect.\n\n\nEDP Cost: 2\tRanks: 1\tProgression: 30\tRequires: Cruelty of the Hunt",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "1e611190e0d1af5f3930b71a07721fcabc04b8d15b81b66a536cbc121e57f6bb"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Five[edit]\n\nRequires level 30 and 30 points spent in tree."
+    },
+    "s-lore": {
+      "tree": "Shiradi",
+      "name": "Lore of the Hunt",
+      "selector": null,
+      "tier": 5,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 30,
+      "requires": [],
+      "source_excerpt": "Lore of the Hunt: Ranged Weapons gain +1 Critical Damage Multiplier on rolls of 19-20.\n\nEDP Cost: 1\tRanks: 1\tProgression: 30\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "ea3249c307710a1be31952434d882131b14213095d88125b6d4750c1b1dce1d1"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Five[edit]\n\nRequires level 30 and 30 points spent in tree."
+    },
+    "s-fey": {
+      "tree": "Shiradi",
+      "name": "Feywild Attunement",
+      "selector": null,
+      "tier": 5,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 30,
+      "requires": [],
+      "source_excerpt": "Feywild Attunement: Feywild Attunement: Every 4 Wilderness Lore feats grant you +1% Dodge. You are always considered to be in Point Blank Shot range. You have Base Attack Bonus equal to your Character Level. +10 Force, Chaos, and Universal Spell Power.\n\nEDP Cost: 1\tRanks: 1\tProgression: 30\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "abbd2a54e1eb6ebd101f49ee79a287efdccfcddccf15042001c8f2002777e5b5"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Five[edit]\n\nRequires level 30 and 30 points spent in tree."
+    },
+    "s-moment": {
+      "tree": "Shiradi",
+      "name": "Epic Moment",
+      "selector": "Inexorable Advance",
+      "tier": 5,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 30,
+      "requires": [],
+      "source_excerpt": "Epic Moment: Multiselector:\n Inexorable Advance: For 30 seconds, you gain +30 Ranged Power, you can move while still gaining Archer's Focus stacks, and you do not take the normal 20% damage penalty while using Improved Precise Shot. You also gain 30% Action Boost bonus to Movement Speed for the duration. In addition, your Ranged attacks have a 30% chance to deal 10d100+180 Cold damage and 10d100+180 Light damage which scale with 200% Ranged Power. Cooldown: 5 minutes.\n Mass Chaos: Enemies in an area are Confused with no save for 30 seconds, gain a stack of Fey Chaos, and apply a stack of Fey Chaos on hitting non-Player, non-Hireling targets while Confused. 5 minute cooldown. Fey Chaos: This creature takes 5% more damage from all sources for 10 seconds. This effect can stack up to 10 times, and all stacks expire after not gaining new ones for 10 seconds. This effect works on Bosses and Raid Bosses.\n\nEDP Cost: 1\tRanks: 1\tProgression: 30\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shiradi",
+        "quote_sha256": "1e1c07db5677c3b0b687514513664a825be03bd65307a8027762a6166b4deef2"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Five[edit]\n\nRequires level 30 and 30 points spent in tree."
+    },
+    "z-core1": {
+      "tree": "Shadowdancer",
+      "name": "Shadow Training",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Shadow Training: Each Core ability in this tree, including this one, grants the following:\n+1 Epic bonus to Spell DCs\n+15 Maximum Hit Points\n+25 Maximum Spell Points\n+5 Melee Power\n+5 Ranged Power\n+1 Sneak Attack Dice\n+5 Force and Universal Spell Power.\n\nEDP Cost: 1\tRanks: 1\tProgression: 0\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "fa8d32ab1c709198a573bba24c1e94bb4e827253576587cd5f3ae130847b0978"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "z-core2": {
+      "tree": "Shadowdancer",
+      "name": "Step Through Shadow",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 23,
+      "requires": [
+        "z-core1"
+      ],
+      "source_excerpt": "Step Through Shadow: Dimension Door SLA. Cooldown of 2 minutes.\n\nEDP Cost: 1\tRanks:\tProgression: 5\tRequires: Shadow Training, Character Level 23",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "a0b44a920b0d4d5373abb441a9262da44444fc41b5cf68b80089afab4da0161e"
+      },
+      "ranger": 0,
+      "rank_field_note": "Wiki Ranks blank; single core purchase corroborated by root direct Chrome.",
+      "source_tier_heading": ""
+    },
+    "z-core3": {
+      "tree": "Shadowdancer",
+      "name": "The Darkest Luck",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 26,
+      "requires": [
+        "z-core2"
+      ],
+      "source_excerpt": "The Darkest Luck: You gain the Evasion feat (normal Evasion rules apply). If you have Evasion, you gain the Improved Evasion feat. If you already have Improved Evasion, you no longer fail Reflex Saves automatically by rolling a 1. Temporarily acquired versions of these feats from other sources will not cause this enhancement to give you greater bonuses.\n\nEDP Cost: 1\tRanks: 1\tProgression: 10\tRequires: Step Through Shadow, Character Level 26",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "45ca96f52414cf47ef1c855ded13fffe0821c7fa6dc81874b622f1306106c746"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "z-core4": {
+      "tree": "Shadowdancer",
+      "name": "Cut to the Soul",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 32,
+      "requires": [
+        "z-core3"
+      ],
+      "source_excerpt": "Cut to the Soul: +3% Dodge Bypass, +3% Fortification Bypass, +3% Damage versus the helpless. When you cast the spell Trap the Soul, it automatically applies 3 stacks of the Darkness debuff even if the enemy survives the spell. Darkness debuff: You are vulnerable to Sneak Attacks. -3 Spell Resistance, -3 PRR and -3 MRR per stack. Lasts 12 seconds, stacks drop 1 at a time. Max 3 stacks.\n\nEDP Cost: 1\tRanks: 1\tProgression: 20\tRequires: Third core, Level 32",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "497de7ba8cea37d2ab64b0bab8ed7a025e180d6495354648a8cf888321b455d2"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "z-stealth": {
+      "tree": "Shadowdancer",
+      "name": "Stealthy",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Stealthy: +1/2/3 Reflex Saves, +2/4/6 Hide and Move Silently. Rank 3: You gain the Hide in Plain Sight feat.\n\nEDP Cost: 1\tRanks: 3\tProgression: 0\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "8a12dc73e8b45475533149077492acb15840384ffb225a836391a8ffe37cd806"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "z-cover": {
+      "tree": "Shadowdancer",
+      "name": "Cover of Darkness",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Cover of Darkness: +10/20/30% less threat from all sources. Rank 3: Gain the benefits of the Nightshield spell.\n\nEDP Cost: 1\tRanks: 3\tProgression: 0\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "637fc6670e207e83bc27a79c327f98fc25d7030f1170bcd488dd957de196b084"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "z-technician": {
+      "tree": "Shadowdancer",
+      "name": "Technician",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Technician: +2/4/6 to Search, Spot, Disable Device, Open Lock. Rank 3: If you have the Nimble Fingers feat, +1 Sneak Attack dice.\n\nEDP Cost: 1\tRanks: 3\tProgression: 0\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "e6bd5b12b18e1a4f18ecd033cf15ab9bac17905140c5a0f3cc34b69bedcf0ee3"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "z-dance": {
+      "tree": "Shadowdancer",
+      "name": "Dance in the Dark",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Dance in the Dark: +1/2/3 Sneak Attack Dice.\n\nEDP Cost: 1\tRanks: 3\tProgression: 5\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "c66727ae60d4e5a68222209315da59d4ff65fc0543e5b22b8c2c37287244bd93"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires level 20 and 5 points spent in tree."
+    },
+    "z-lithe": {
+      "tree": "Shadowdancer",
+      "name": "Lithe",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Lithe: +2/4/6 Reflex Saving Throws, Armor Class and Light Armor Max Dex bonus. Rank 3: +5 Force and Universal Spellpower.\n\nEDP Cost: 1\tRanks: 3\tProgression: 5\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "6fbd1320494c8ea148d5216bea8ad751939711415028dc473b113690bbb21f08"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires level 20 and 5 points spent in tree."
+    },
+    "z-strike": {
+      "tree": "Shadowdancer",
+      "name": "Epic Strike",
+      "selector": "Shadowstrike (AoE Ranged Attack)",
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Epic Strike: Multiselector:\n Nightmare Lance (spell): Epic Strike: Conjure a lance of pure nightmares to impale your foes, dealing 1d6+6 Force damage per character level to all enemies in a line. On hit, opponent must make a Fortitude Save vs (DC 20 + Highest of INT/WIS/CHA Modifier + Illusion bonuses) or be cursed with Shadow Loss. Cooldown: 8 seconds. 15 SP.\n Shadowstrike (Melee Attack): Epic Strike: Deals +50% Damage. +3 Critical Multiplier. +3 Critical Threat Range. On hit, opponent must make a Fortitude save vs (DC 20 + highest ability score + Assassinate Bonuses) or be cursed with Shadow Loss. Cooldown: 8 seconds.\n Shadowstrike (AoE Ranged Attack): Epic Strike: Deals 30% Damage. +2 Critical Multiplier. +3 Critical Threat Range. Fire a single shot, hitting every enemy in an area around where the shot hits. On hit, opponent must make a Fortitude save vs (DC 20 + highest ability score + Assassinate Bonuses) or be cursed with Shadow Loss. Cooldown: 8 seconds.\n\n\nShadow Loss: You no longer cast a shadow. In addition, you have -5 Physical and Magical Resistance Rating, and -5 Spell Resistance. This effect lasts 5 minutes.\n\nEDP Cost: 2\tRanks: 1\tProgression: 5\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "ee8ec5a12f2198c9ec55a1764d4daedb90248c3792bf610da6f612c993b10d67"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires level 20 and 5 points spent in tree."
+    },
+    "z-grim": {
+      "tree": "Shadowdancer",
+      "name": "Grim Precision",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 23,
+      "requires": [],
+      "source_excerpt": "Grim Precision: +1/2/3 Spell Penetration, and you bypass 5/10/15% enemy Fortification.\n\nEDP Cost: 1\tRanks: 3\tProgression: 10\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "dd426ad81029e304b65036a9acb899f15fbabd1adc30062ab481fef64a51f438"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires level 23 and 10 points spent in tree."
+    },
+    "z-striker": {
+      "tree": "Shadowdancer",
+      "name": "Shadowcaster",
+      "selector": "Shadowstriker",
+      "tier": 3,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 23,
+      "requires": [],
+      "source_excerpt": "Shadowcaster: Multiselector:\n Shadowcaster: -10% Spell Cooldowns. You are immune to Energy Drain.\n Shadowstriker: +5% Doublestrike and Doubleshot. You are immune to Energy Drain.\n\nEDP Cost: 2\tRanks: 1\tProgression: 10\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "4f1fa6f5807ae0504e669709122ec44d715377e51c76191d0af428676eca3a50"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires level 23 and 10 points spent in tree."
+    },
+    "z-imbue": {
+      "tree": "Shadowdancer",
+      "name": "Epic Strike Upgrade",
+      "selector": "Dark Imbuement",
+      "tier": 3,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 23,
+      "requires": [],
+      "source_excerpt": "Epic Strike Upgrade: Multiselector:\n Dark Imbuement: When you activate your Shadowdancer Epic Strike, you imbue your weapons and spells with Evil energies for 10 seconds. You deal 1d6 per Sneak Attack Dice in Untyped damage on hit (scaling with the higher of Melee or Ranged Power), and on a Vorpal strike, your attacks blind enemies with no save. This blind lasts 5 seconds and can only apply to each monster once per 60 seconds.\nHidden: +2% Doublestrike and Doubleshot.\n Meld into Darkness: When you activate your Shadowdancer Epic Strike, you gain 10% Dodge that is not affected by your Dodge Cap for 10 seconds.\n Paranoia: When you activate your Shadowdancer Epic Strike, you imbue your weapons and spells with Evil energies for 10 seconds. You deal 1d6 per Sneak Attack Dice in Untyped damage on hit (scaling with Force Spellpower), and on a Vorpal strike, your attacks blind enemies with no save. This blind lasts 5 seconds and can apply to each monster once per 60 seconds.\nNote: Paranoia has a 1 second internal cooldown between damage instances.\nNote: As a Spell Proc, Paranoia is affected by Force Spell Critical chance and Spell Critical Damage when applied by a spell effect.\n\nEDP Cost: 2\tRanks: 1\tProgression: 10\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "43614f7b9d8ce73ed60d04e3a799bbcd91edb05bf163aad366488fea52c24275"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires level 23 and 10 points spent in tree."
+    },
+    "z-gloom": {
+      "tree": "Shadowdancer",
+      "name": "Pierce the Gloom",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 26,
+      "requires": [],
+      "source_excerpt": "Pierce the Gloom: +1/2/3 to hit, to hit for Sneak Attacks, and to hit while Flanking. Rank 3: You gain immunity to Silence, Quell, and Blindness.\n\nEDP Cost: 1\tRanks: 3\tProgression: 20\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "12bf2c91a4e74c273e4f1a54d28283788612fca989bd4ba119686f4c6fb9964d"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Four[edit]\n\nRequires level 26 and 20 points spent in tree."
+    },
+    "z-darkness": {
+      "tree": "Shadowdancer",
+      "name": "Bring Darkness",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 26,
+      "requires": [],
+      "source_excerpt": "Bring Darkness: When you roll a natural 20 on a Melee or Ranged attack, you envelop the target in shadow, applying a stack of Darkness.\n\nIf you have the feat First Blood, it now triggers off of your harmful spellcasts, and when it procs, it also applies a stack of Darkness. This version of First Blood is a Spell Proc, scaling with 100% of your Force Spell Power, Critical Chance, and Critical Damage, and deals a base of 50d6 Untyped damage.\n\nDarkness: You are vulnerable to Sneak Attacks, -3 Spell Resistance, -3 PRR and -3 MRR per stack. Lasts 12 seconds, stacks drop 1 at a time. Max 3 stacks.\n\nHidden: +1 Sneak Attack dice.\n\nminor bug: As of 10/2/2025, Darkness does not make the the target vulnerable to Sneak Attacks.\n\nNotes: The wording of this enhancement is a little unclear on the interaction between Darkness and First Blood. First Blood only causes a stack of Darkness if it triggers off a spellcast. In addition, the stack from a spellcast lasts 5 seconds, not 12.\n\n\nEDP Cost: 2\tRanks: 1\tProgression: 20\tRequires: None",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "shadowdancer",
+        "quote_sha256": "923f0cf570fb0e6bf664cadbd640578e9064a57ae33401017a3b13d089d977c8"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Four[edit]\n\nRequires level 26 and 20 points spent in tree."
+    },
+    "f-core1": {
+      "tree": "Fatesinger",
+      "name": "Fate's Repertoire",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Fate's Repertoire: You gain the Magical Training feat. Each core of this tree grants the following:\n+1 Epic Bonus to all Spell DCs\n+15 Maximum Hit Points\n+25 Maximum Spell Points\n+5 Melee Power\n+5 Ranged Power\n+5 Positive, Sonic and Universal Spell Power\n\nEDP Cost: 1\tRanks: 1\tProgression: 0\tRequires: none",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "e59ad52b3ae9181ef6ec4d407ac958b94481b8f806fe104de4f711189c652a63"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "f-core2": {
+      "tree": "Fatesinger",
+      "name": "Intoxicating Presence",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 23,
+      "requires": [
+        "f-core1"
+      ],
+      "source_excerpt": "Intoxicating Presence: Passive: Enemies that strike you have a 5% chance of becoming Fascinated for 12 seconds, with no saving throw.\n\nEDP Cost: 1\tRanks: 1\tProgression: 5\tRequires: Fatesinger's Repertoire, Character Level 23",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "36e48b32f65a7a64a06fa8298135438a1ce25d3450ad1980863c4b46c40ad62a"
+      },
+      "ranger": 0,
+      "prerequisite_alias_note": "The source prerequisite calls the first core Fatesinger's Repertoire; its actual row is Fate's Repertoire. These identify the same first core.",
+      "source_tier_heading": ""
+    },
+    "f-core3": {
+      "tree": "Fatesinger",
+      "name": "Glitter of Fame",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 26,
+      "requires": [
+        "f-core2"
+      ],
+      "source_excerpt": "Glitter of Fame: +1 to all ability scores and saves\n\nEDP Cost: 1\tRanks: 1\tProgression: 10\tRequires: Intoxicating Presence, Character Level 26",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "7f71b5702039f37176f7f95dd15f8ca1e624f079d877038603efa2ac8934d056"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "f-core4": {
+      "tree": "Fatesinger",
+      "name": "Hear my Voice Friend",
+      "selector": null,
+      "tier": 0,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 32,
+      "requires": [
+        "f-core3"
+      ],
+      "source_excerpt": "Hear my Voice Friend: Greatest Shout, Greater Shout, Shout, and Echoes of Discord spells now target allies inside their areas of effect and heal them for 10% of the damage potential of the spell.\n\nEDP Cost: 1\tRanks: 1\tProgression: 20\tRequires: Third core, Level 32",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "d196c58d7b3b4adbb26c2f7d50dce3cb849a684998165770b7bef570a6af1112"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "f-pluck": {
+      "tree": "Fatesinger",
+      "name": "Epic Strike",
+      "selector": "The Pluck of a String",
+      "tier": 1,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Epic Strike: Multiselector:\n Strike a Chord (Epic Strike): SLA: Cost: 2 Spell Points, Blasts a single target with a random note of music for 1d6+3 Sonic damage per character level scaling with Spell Power.On use, you gain a stack of Chords of Fate. Chords of Fate stacks lasts 30 seconds and stack up to 3 times. Cooldown: 2 seconds.\n The Sword Sings (Epic Strike): Melee Attack: Deals +50% Damage. +4 Critical Threat Range. Your weapon swings with the power of song, causing an additional 2d10 Sonic Damage per Character Level that scales 200% with Melee Power. Critical hits cause the target to be Stunned for 2 seconds, no save. On use, you gain a stack of Chords of Fate. Chords of Fate stacks lasts 30 seconds and stack up to 3 times. Cooldown: 4 seconds\n The Pluck of a String (Epic Strike): Ranged Attack: Deals +30% Damage. +4 Critical Threat Range. Your ranged weapon sings with the power of song, causing an additional 2d10 Sonic Damage per character level that scales 200% with Ranged power. Critical Hits cause the target to be Stunned for 2 seconds, no save. On use, you gain a stack of Chords of Fate. Chords of Fate stacks last 30 seconds and stack up to 3 times. Cooldown: 5 seconds.\n\nEDP Cost: 2\tRanks: 1\tProgression: 0\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "d13550cf5029426124e410d21b7fddc98e2393718ac0119b1223aa059045c015"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "f-harmonic": {
+      "tree": "Fatesinger",
+      "name": "Harmonic Resonance",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Harmonic Resonance: Your weapon attacks and offensive spells have a 20% chance to build up a stacking Harmonic Resonance on your enemies. Harmonic Resonance: Each stack increases the creature's vulnerability to Sonic damage by 10% and reduces their Armor Class by 5. The effect may stack up to 3 times and lasts up to 20 seconds.\nNote: This ability works particularly well with the Sonic imbues from Swashbuckler or Tiefling racial enhancements, as well as Stay Loud from Shiradi Champion.\n\nEDP Cost: 2\tRanks: 1\tProgression: 0\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "ed7395417da5101e30de34b9f1be4b96bf5a5531f7be4b31af9ca79181ebb129"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "f-music": {
+      "tree": "Fatesinger",
+      "name": "Music of the Spider Queen",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Music of the Spider Queen: You gain +3/6/10 Universal Spell Power. Rank 3: If you have Fascinate it now gains the power to mesmerize Vermin and if you have Bardic Inspiration it now applies Neutralize Poison. Mesmerized Vermin are not susceptible to suggestion.\n\nEDP Cost: 1\tRanks: 3\tProgression: 0\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "51eb023a2fe6865f8176f26dad8e65aa429ffd8f16c7096deb2f6e8833cec054"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "f-jack": {
+      "tree": "Fatesinger",
+      "name": "Jack of all trades",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Jack of all trades: +1/2/3 bonus to all Skills. Rank 3: If you have the Inspire Competence Bardic Ability it now also grants +3 Skills to those you inspire.\n\nEDP Cost: 1\tRanks: 3\tProgression: 0\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "552175e184428f6903f65f398fce94ba20a6b3cc8cb37e85949b62a06a92415b"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires level 20."
+    },
+    "f-pianissimo": {
+      "tree": "Fatesinger",
+      "name": "Pianissimo",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 20,
+      "requires": [],
+      "source_excerpt": "Pianissimo: You generate 15/25/35% less threat from all sources and +5/10/15 Positive Spell Power.\n\nEDP Cost: 1\tRanks: 3\tProgression: 5\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "3f6dca522670d9b3b780a80378111457382d39523c9b598f49ba1881665aeb17"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires level 20 and 5 points spent in tree."
+    },
+    "f-arrow": {
+      "tree": "Fatesinger",
+      "name": "Discord",
+      "selector": "Arrow of Discord",
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 20,
+      "requires": [
+        "f-pluck"
+      ],
+      "source_excerpt": "Discord: Multiselector:\n Echoes of Discord: Spell: Consumes all Chords of Fate. Creates a blast of music on the target that strikes nearby enemies for 1d6+1 Sonic damage per Character Level, scales with 100% with Sonic Spell Power. Each Chords of Fate you have increases the damage by a further 1d6+1 per Character Level. Enemies must also make a Fortitude saving throw (DC:20 + highest of INT/WIS/CHA mod + Evocation bonuses) or be stunned for 1 second per Chord of Fate consumed. Releasing 3 Chords of Fate restores 10 Spell Points. Cooldown: 15 seconds.\n Blade of Discord: Melee Cleave Attack: Deals +30% Damage. +2 to Critical Threat Range. Consumes all Chords of Fate. You cleave your enemies with the power of music. Enemies must also make a Fortitude saving throw or (DC 20 + highest Ability Score mod + Stunning bonuses) or be stunned for 1 second per Chord of Fate consumed. Releasing 3 Chords of Fate restores 10 Spell Points. Cooldown: 15 seconds.\n(Unlisted: Deals an additional 1d6+1 Sonic damage per character level, scaling with 200% Melee power. Each Chords of Fate you have increases the damage by 100%.)\n Arrow of Discord: AOE Ranged Attack: Deals +20% Damage. +2 Critical Threat Range. Consumes all Chords of Fate: Fire a single discordant shot, hitting every enemy in an area around where the shot hits. Enemies must make a Fortitude saving throw (DC 20 + highest Ability Score mod + Stunning bonuses) or be stunned for 1 second per Chord of Fate consumed. Consuming 3 Chords of Fate restores 10 Spell Points. Cooldown: 15 seconds.\n\nEDP Cost: 2\tRanks: 1\tProgression: 5\tRequires: Epic Strike",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "a6af988cf1b70bc6be5c8c1d650e2b4ab3718613345ac7f9a3f78481b4a63970"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires level 20 and 5 points spent in tree."
+    },
+    "f-master": {
+      "tree": "Fatesinger",
+      "name": "Master the Acoustics",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 10,
+      "source_progression": 5,
+      "level": 23,
+      "requires": [],
+      "source_excerpt": "Master the Acoustics: 5/10/15 Sonic Spell Power. Rank 3: The damage of the spells Sonic Blast (spell) & Reverberate are increased by 50%. The sonic damage of your Epic Strikes from this tree is Doubled.\n\nEDP Cost: 1\tRanks: 3\tProgression: 5\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "032f81abd07fca827b451380722a33c187bbc807677dece068754cc279cd74cc"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires level 23 and 10 points spent in tree."
+    },
+    "f-sonata": {
+      "tree": "Fatesinger",
+      "name": "The Sonata to Serve",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 23,
+      "requires": [],
+      "source_excerpt": "The Sonata to Serve: +1/2/3 Spell Penetration and 3/6/9% Fortification Bypass. Rank 3: If you are actively using the Mantle of Sound & Fury you are now immune to Arcane Spell Failure.\n\nEDP Cost: 1\tRanks: 3\tProgression: 10\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "914be3a1b8db040c0da491dfa081dc582cf7e1acc9850ab7cb9a353bdd82216d"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires level 23 and 10 points spent in tree."
+    },
+    "f-rhythm": {
+      "tree": "Fatesinger",
+      "name": "The Rhythm to Reign",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 23,
+      "requires": [],
+      "source_excerpt": "The Rhythm to Reign: +1/2/3 to Hit. On a Vorpal Strike, you unleash a thunderclap, dealing 7/9/11d20 Electric and Sonic damage. Scales with Spell Power.\n\nEDP Cost: 1\tRanks: 3\tProgression: 10\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "98ce0644c5bc64c58ce83163e6189ae54fd11724d601f63a9a6b77fb32c03821"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Three[edit]\n\nRequires level 23 and 10 points spent in tree."
+    },
+    "f-ballads": {
+      "tree": "Fatesinger",
+      "name": "Great Ballads of War",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 26,
+      "requires": [],
+      "source_excerpt": "Great Ballads of War: You gain +1/2/3 to Attack and Damage. If you have the Bardic Ballad Feat this also applies to your Ballad's bonus to others.\n\nEDP Cost: 1\tRanks: 3\tProgression: 20\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "81432c7fced6c6f1e9895fb1cbdba7973b4a559955d76c9ab715ec526a9ef462"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Four[edit]\n\nRequires level 26 and 20 points spent in tree."
+    },
+    "f-resonance": {
+      "tree": "Fatesinger",
+      "name": "Resonance of Fate",
+      "selector": "Arcane Resonance",
+      "tier": 4,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 26,
+      "requires": [],
+      "source_excerpt": "Resonance of Fate: Multiselector:\n Arcane Resonance: +1 to Intelligence, Wisdom and Charisma. When using the Mantle of Sound & Fury gain +10 Universal Spell Power, +2 Spell Penetration, +4 Use Magic Device, +10% to your Fire, Cold, Acid and Electric Absorption.\n Divine Resonance: +1 to Strength, Charisma and Wisdom. When using the Mantle of Sound & Fury gain +1 to hit damage, and to confirm critical hits, +5 Physical Resistance Rating, and +15 Positive and Negative Spell Power.\n Martial Resonance: +1 to Strength, Dexterity and Constitution. When using the Mantle of Sound & Fury gain +5 Physical and Magical Resistance rating, +5 Armor Class, and +10 Melee and Ranged Power\n Primal Resonance: +1 to Strength, Constitution and Wisdom. When using the Mantle of Sound & Fury +25 Maximum Hit Points, +10 Spell Resistance, +10 Healing Amplification, and an additional +3 Strength while Raging.\n\nEDP Cost: 2\tRanks: 1\tProgression: 20\tNo requirements",
+      "source_binding": {
+        "path": "tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json",
+        "sha256": "3a29bd7c79c4688d03f18b4483d60d7c8bf0dfc9f2d177f5c0be210f3118bb09",
+        "key": "text",
+        "quote_sha256": "9659958b7f5d31f41c755cce9355ffc344a820393aee35975666bfafcb56ae06"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Four[edit]\n\nRequires level 26 and 20 points spent in tree."
+    },
+    "w-mark": {
+      "tree": "HW",
+      "name": "Mark Target",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 1,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Mark Target: +1 to Spot and Listen. You gain the ability to Mark one target at a time. Targets you Mark have -2 AC. (Debuffs to Marked Targets from these Core abilites do not stack with other players' Marks - Only the highest set of debuffs will apply.) Cooldown: 4 Seconds.\n\nAP Cost: 1\tRanks: 1\tProgression: 0\tRequires: Character level 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "918116af0125d9de2e2181cb02781d630dafca799c3ca9ce56d8e06380e363ce"
+      },
+      "source_tier_heading": ""
+    },
+    "w-improved": {
+      "tree": "HW",
+      "name": "Improved Marking",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 1,
+      "ranger": 0,
+      "requires": [
+        "w-mark"
+      ],
+      "source_excerpt": "Improved Marking: Your Marked Targets get -10% Fortification. The AC penalty your Marked Targets take increases to -4. You also gain +3 to Maximum Dexterity Bonus while wearing Light armor.\n\nAP Cost: 1\tRanks: 1\tProgression: 5\tRequires: Character level 1, Mark Target",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "f1633aba0e6042e3792b0d2a9f8cac8f2c7c17c61140162543a43e26423ceaa0"
+      },
+      "source_tier_heading": ""
+    },
+    "w-haste": {
+      "tree": "HW",
+      "name": "Haste",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 6,
+      "ranger": 0,
+      "requires": [
+        "w-improved"
+      ],
+      "source_excerpt": "Haste: Your Marked Targets get -2 to Saving Throws. Their Fortification penalty increases to -20%, and AC penalty increases to -6. In addition you gain Haste as a Spell Like Ability: 0 SP cost, 2 minute cooldown.\n\nAP Cost: 1\tRanks: 1\tProgression: 10\tRequires: Character level 6, Improved Marking",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "b8e960a61aa986db74e429ac1bd1a47a947125a926bb479c122da68ceefc70ff"
+      },
+      "source_tier_heading": ""
+    },
+    "w-dauntless": {
+      "tree": "HW",
+      "name": "Dauntless Marking",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 12,
+      "ranger": 0,
+      "requires": [
+        "w-haste"
+      ],
+      "source_excerpt": "Dauntless Marking: Your Marked Target's Saving Throw penalty increases to -4, Fortification penalty increases to -25%, and AC penalty increases to -10. You gain +3 Maximum Dodge.\n\nAP Cost: 1\tRanks: 1\tProgression: 20\tRequires: Character level 12, Haste",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "22b269cf68d1aa312fb55c108317873ac9ceb4fc886418a04f2f10a2f746266a"
+      },
+      "source_tier_heading": ""
+    },
+    "w-door": {
+      "tree": "HW",
+      "name": "Dimension Door",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 18,
+      "ranger": 0,
+      "requires": [
+        "w-dauntless"
+      ],
+      "source_excerpt": "Dimension Door: Once per rest, you can cast Dimension Door as a Spell Like Ability.\n Dimension Door SLA: (SP Cost: 0, Cooldown: 10 minutes, 1 charge per rest.)\nPassive: Your Marked Targets get -20% to movement speed.\n\nAP Cost: 1\tRanks: 1\tProgression: 30\tRequires: Character level 18, Dauntless Marking",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "000c956d56631a45f4f257439816b02363cdd89bee801756ae90c41ad59cf304"
+      },
+      "source_tier_heading": ""
+    },
+    "w-horizon": {
+      "tree": "HW",
+      "name": "Horizon",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 40,
+      "source_progression": 40,
+      "level": 20,
+      "ranger": 0,
+      "requires": [
+        "w-door"
+      ],
+      "source_excerpt": "Horizon: +2 to all Ability Scores, +10 Ranged Power. You gain Favored Enemy: Marked Target: You always consider Marked Targets to be Favored Enemies, and deal extra damage against them.\nNote: If your Marked Target is also a Favored Enemy type you have from another Feat, you get Favored Enemy bonuses twice.\n\nAP Cost: 1\tRanks: 1\tProgression: 40\tRequires: Character level 20, Dimension Door",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "d774f8477bd6234f60857915b5d4885b8f59725393f732f9917be71efd309a41"
+      },
+      "source_tier_heading": ""
+    },
+    "w-eye": {
+      "tree": "HW",
+      "name": "Eye for Accuracy",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Eye for Accuracy: +[1/2/3] to Attack with Weapons.\n\nAP Cost: 1\tRanks: 3\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "a7005f38bdbda4bc29a94ac574c24f9f049a99cbeb9ae06fc80f45ce0d8ffcc8"
+      },
+      "source_tier_heading": "Tier One[edit]\n\nRequires character level 1, 1 AP spent in tree"
+    },
+    "w-open": {
+      "tree": "HW",
+      "name": "Opening Shot",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Opening Shot: Deals +30% Damage. Bow Attack: Adds 3d6 Force damage on hit. This damage scales with Ranged Power. (Cooldown: 6 seconds.)\n\nAP Cost: 1\tRanks: 1\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "62ffbcaa10923cce7da074efa81fa4fa3c801b79721ba2972e4a4934e32eddef"
+      },
+      "source_tier_heading": "Tier One[edit]\n\nRequires character level 1, 1 AP spent in tree"
+    },
+    "w-skills": {
+      "tree": "HW",
+      "name": "Skills",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Skills: +[1/2/3] to Tumble, Spot and Listen.\n\nAP Cost: 1\tRanks: 3\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "6cd21fc3db660de56c1e5a0aace459622f8ceb85051aa685f17374cac86a4641"
+      },
+      "source_tier_heading": "Tier One[edit]\n\nRequires character level 1, 1 AP spent in tree"
+    },
+    "w-dodge": {
+      "tree": "HW",
+      "name": "Planar Dodge",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Planar Dodge: +[1/2/3] to Dodge.\n\nAP Cost: 1\tRanks: 3\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "5397c7ec36f50855807e3b332e94419c063c19beb86839459dbc5b089fee7dbe"
+      },
+      "source_tier_heading": "Tier One[edit]\n\nRequires character level 1, 1 AP spent in tree"
+    },
+    "w-conjure": {
+      "tree": "HW",
+      "name": "Conjure Arrow",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Conjure Arrow: Activate to create a stack of returning +1 arrows. These arrows are destroyed when you log out for an extended period of time.\n\nAP Cost: 2\tRanks: 1\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "953713177adede2168bbbe773ecde29ae0e8a5f234a941f68f5a5500ae2413b0"
+      },
+      "source_tier_heading": "Tier One[edit]\n\nRequires character level 1, 1 AP spent in tree"
+    },
+    "w-training1": {
+      "tree": "HW",
+      "name": "Walker Training I",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 2,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Walker Training I: +1 to Attack and +1 to Damage with \u00a0Longbows and Shortbows.\n\nAP Cost: 1\tRanks: 1\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "60af050d1a60dbb14877e983068300e10553d6ca8358d9730908b4f10533150a"
+      },
+      "source_tier_heading": "Tier Two[edit]\n\nRequires character level 2, 5 APs spent in tree"
+    },
+    "w-take": {
+      "tree": "HW",
+      "name": "Take the Opening",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 2,
+      "ranger": 0,
+      "requires": [
+        "w-open"
+      ],
+      "source_excerpt": "Take the Opening: If Opening Shot hits a creature that is at 100% of their hitpoints, it deals an extra 1d10 Force damage for every 2 Character levels you have. This damage scales with Ranged Power.\nAdditionally, your Force damage from Opening Shot is now applied twice when used against Marked Targets.\n\nAP Cost: 2\tRanks: 1\tProgression: 5\tRequires: Opening Shot",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "52c2030e2e886350454679bf17259a5e618e0167039ed8050d51fa56960f0bff"
+      },
+      "source_tier_heading": "Tier Two[edit]\n\nRequires character level 2, 5 APs spent in tree"
+    },
+    "w-two": {
+      "tree": "HW",
+      "name": "Two Places At Once",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 3,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Two Places At Once: When you use Manyshot or Scattershot, you gain Displacement for 12 seconds.\n\nAP Cost: 2\tRanks: 1\tProgression: 10",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "8e6cef60334da711ba9fb8613b0741e59201752ab35f8e552cfbba3c1e7b34cd"
+      },
+      "source_tier_heading": "Tier Three[edit]\n\nRequires character level 3, 10 APs spent in tree"
+    },
+    "w-focus": {
+      "tree": "HW",
+      "name": "Hunter\u2019s Focus",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 3,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Hunter's Focus: If Archer's Focus is enabled, remaining stationary for 6 seconds grants you 1d4+4 stacks of Archer's Focus. This can trigger once per time you remain stationary.\n\nNotes: As Archer's Focus stacks fall off once every 3 seconds, and this enhancement generates at minimum 5 every 6 seconds, it's possible to stutter-step with this enhancement and remain at near-maximum stacks, while still retaining mobility, or to maintain Archers Focus stacks during downtime.\n\n\nAP Cost: 1\tRanks: 1\tProgression: 10",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "ffd6be13f3f1e985399f128a08ad5f4f36c23c76329bb4849270cb82a4a6c5c4"
+      },
+      "source_tier_heading": "Tier Three[edit]\n\nRequires character level 3, 10 APs spent in tree"
+    },
+    "w-tenacious": {
+      "tree": "HW",
+      "name": "Tenacious Hunter",
+      "selector": null,
+      "tier": 3,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 3,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Tenacious Hunter: Against Extraplanar creatures and Marked Targets (regardless of whether or not they are extraplanar), you deal an additional +[2/4/6] damage with Longbows and Shortbows.\n\nNotes: Effects do not stack. Extraplanar Marked Targets still receive only +[2/4/6] damage.\n\n\nAP Cost: 1\tRanks: 3\tProgression: 10",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "45e424bc0a13ef79bae2838b11803ff1a60bd956fc280be31377eae6e4a5a8cf"
+      },
+      "source_tier_heading": "Tier Three[edit]\n\nRequires character level 3, 10 APs spent in tree"
+    },
+    "w-training2": {
+      "tree": "HW",
+      "name": "Walker Training II",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 4,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Walker Training II: +1 to Attack and +1 to Damage with Longbows and Shortbows.\n\nAP Cost: 1\tRanks: 1\tProgression: 20",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "e1263bd99b4d60cb2a2855e9ddce5599000ca279e09f6a92df9afd91d42df93c"
+      },
+      "source_tier_heading": "Tier Four[edit]\n\nRequires character level 4, 20 APs spent in tree"
+    },
+    "w-corner": {
+      "tree": "HW",
+      "name": "Corner the Quarry",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 4,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Corner the Quarry: Deals +40% Damage. Bow Attack: If this is used against your Marked Target, they must make a Reflex Save (d20 + your Listen skill) or be immobilized for 12 seconds. On a Vorpal hit, the target is also Stunned with no save. On bosses, this does not immobilize or stun. (Cooldown: 20 seconds.)\n\nAP Cost: 2\tRanks: 1\tProgression: 20",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "dfefe0be869755ccd6b3b99da5990f4973d321f58e736584d2d62a4b00af8b75"
+      },
+      "source_tier_heading": "Tier Four[edit]\n\nRequires character level 4, 20 APs spent in tree"
+    },
+    "w-guidance": {
+      "tree": "HW",
+      "name": "Walker\u2019s Guidance",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 4,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Walker's Guidance: You and targeted ally gain Evasion, Improved Evasion and +5 to Saving Throws vs. Traps for 12 seconds. 60 second cooldown.\n\nNotes: Characters in Medium or Heavy armor cannot benefit from Evasion and effectively only receive +5 Saving Throws vs. Traps.\n\n\nAP Cost: 1\tRanks: 1\tProgression: 20",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "3e136c06928fdf63942ed5d6d658fad18410e282376bd774f89956fd730718a5"
+      },
+      "source_tier_heading": "Tier Four[edit]\n\nRequires character level 4, 20 APs spent in tree"
+    },
+    "w-scatter": {
+      "tree": "HW",
+      "name": "Scattershot",
+      "selector": null,
+      "tier": 4,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 20,
+      "source_progression": 20,
+      "level": 4,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Scattershot: AOE Ranged Bow Attack: Take a shot with +2 Critical Threat Range and Critical Multiplier that shatters on impact, dealing your attack damage to all enemies in a small area around the enemy hit. Requires a \u00a0Longbow or Shortbow to use. Shares a cooldown with Manyshot. (Cooldown: 8 seconds.)\n\nAP Cost: 2\tRanks: 1\tProgression: 20",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "06d3d48d74c0b5e78529331f83192f22c24c3f81c0d1dc520861b3f6aae70610"
+      },
+      "source_tier_heading": "Tier Four[edit]\n\nRequires character level 4, 20 APs spent in tree"
+    },
+    "w-fey": {
+      "tree": "HW",
+      "name": "Feywild Attunement",
+      "selector": null,
+      "tier": 5,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 12,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Feywild Attunement: +1 Competence Bonus to Threat Range and Multiplier with \u00a0Longbows and Shortbows. You have Base Attack Bonus equal to your Character Level while using Longbows and Shortbows.\n\nAP Cost: 1\tRanks: 1\tProgression: 30",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "67dd6823459f6de2cb38f4de5ce54a4ac21e40bcbaa4616cb7f48028666a3927"
+      },
+      "source_tier_heading": "Tier Five[edit]\n\nRequires character level 12, 30 APs spent in tree"
+    },
+    "w-misty": {
+      "tree": "HW",
+      "name": "Misty Step",
+      "selector": null,
+      "tier": 5,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 12,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Misty Step: As Misty Escape. +5 Reflex Save and 20% stacking incorporeality while Stepping. (Cooldown: 12 seconds.)\nAdditionally, when you tumble or use Misty Step, you gain Ranged Power equal to your Character Level for 12 seconds. This effect may trigger only once every 12 seconds.\n\nNotes: Using this ability will put all other Dash Abilities on a 12 second cooldown.\n\n\nAP Cost: 1\tRanks: 1\tProgression: 30",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "a27e65c172ec65e61fe7c6b97e2208e3917932be4b1f2825ebfbad900ad75913"
+      },
+      "source_tier_heading": "Tier Five[edit]\n\nRequires character level 12, 30 APs spent in tree"
+    },
+    "w-iaf": {
+      "tree": "HW",
+      "name": "Improved Archer\u2019s Focus",
+      "selector": null,
+      "tier": 5,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 12,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Improved Archer's Focus: Your Archer's Focus stance can now stack up to 25 times instead of 15. Passive: +10% Doubleshot.\n\nAP Cost: 2\tRanks: 1\tProgression: 30",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "e264d7f47582b38447da28b9b41f63d3fcf159ab999eb21278cc3e241d797c15"
+      },
+      "source_tier_heading": "Tier Five[edit]\n\nRequires character level 12, 30 APs spent in tree"
+    },
+    "w-power": {
+      "tree": "HW",
+      "name": "Powershot",
+      "selector": null,
+      "tier": 5,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 12,
+      "ranger": 0,
+      "requires": [],
+      "source_excerpt": "Powershot: Whenever you Critically Hit an enemy with Manyshot or Scattershot, that enemy takes 1d10 Force damage per Character Level that scales with 200% of Ranged Power.\n\nAP Cost: 1\tRanks: 1\tProgression: 30",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "639bd09e05439e7e640f780f2783fea5fe50296fa365452456fab4200088c110"
+      },
+      "source_tier_heading": "Tier Five[edit]\n\nRequires character level 12, 30 APs spent in tree"
+    },
+    "w-banish": {
+      "tree": "HW",
+      "name": "Banish the Quarry",
+      "selector": null,
+      "tier": 5,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 30,
+      "source_progression": 30,
+      "level": 12,
+      "ranger": 0,
+      "requires": [
+        "w-corner"
+      ],
+      "source_excerpt": "Banish the Quarry: If Corner the Quarry is used against a Marked Target, they take an additional 1d6 Force Damage per Character Level. This damage scales with Ranged Power. If the creature is Extraplanar, it must make a Will Save (d20 + your Listen skill) or be Banished. (Bosses cannot be banished).\n\nAP Cost: 1\tRanks: 1\tProgression: 30\tRequires: Corner the Quarry",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "c6b8bcd0ae90ca057c5235e9335c93b1bf766b90e04d86a9f9ae9d446b91f444"
+      },
+      "source_tier_heading": "Tier Five[edit]\n\nRequires character level 12, 30 APs spent in tree"
+    },
+    "a-core": {
+      "tree": "AA",
+      "name": "Arcane Archer",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 1,
+      "ranger": 1,
+      "requires": [],
+      "source_excerpt": "Arcane Archer: Equipped bows gain a +1 Enhancement bonus for each Arcane Archer core ability you possess. All bows are treated as Implements in your hands, granting Spell Power.\nAntirequisite: Elf Arcane Archer\n\nNotes:\n\nImplement bonus uses the Legacy version: You gain a +3 Implement bonus to Spell Power per Enhancement bonus of your bow.\nEnhancement bonus improvement stacks with weapon's existing Enhancement bonus as well as most other effects to raise Enhancement bonus eg: Enchant Weapons.\n\nAP Cost: 1\tRanks: 1\tProgression: 0\tRequires: Ranger level 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "arcane-archer",
+        "quote_sha256": "ab81e65046e2d163b44f8a952a1ae62a1352e7cff6a4d8c3ecf9910d4d169ea2"
+      },
+      "source_tier_heading": ""
+    },
+    "a-element": {
+      "tree": "AA",
+      "name": "Elemental Arrows",
+      "selector": "Shock Arrows (or Frost Arrows)",
+      "tier": 1,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "ranger": 1,
+      "requires": [
+        "a-core"
+      ],
+      "source_excerpt": "Elemental Arrows: Select one of four elemental arrow imbues. (SP Cost: 20, Cooldown: 10 seconds.) Passive: +5 Universal Spell Power\n Corrosive Arrows: Imbue Toggle: Your arrows gain the Corrosive ability, dealing 1d6 acid damage on hit, scaling with Acid Spell Power.\n Flaming Arrows: Imbue Toggle: Your arrows gain the Flaming ability, dealing 1d6 fire damage on hit, scaling with Fire Spell Power.\n Frost Arrows: Imbue Toggle: Your arrows gain the Frost ability, dealing 1d6 cold damage on hit, scaling with Cold Spell Power.\n Shock Arrows: Imbue Toggle: Your arrows gain the Shock ability, dealing 1d6 electrical damage on hit, scaling with Electric Spell Power.\n\nAP Cost: 2\tRanks: 1\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "arcane-archer",
+        "quote_sha256": "dc067b28e562d77a0bbe916ce7412a9442fb013258c26a5cd7a26112de7582e2"
+      },
+      "source_tier_heading": "Tier One[edit]\n\nRequires Arcane Archer, Ranger Level 1"
+    },
+    "a-awareness": {
+      "tree": "AA",
+      "name": "Awareness",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "ranger": 1,
+      "requires": [
+        "a-core"
+      ],
+      "source_excerpt": "Awareness: +[1/2/3] Listen, Search, Spot, and to-hit.\n\nAP Cost: 1\tRanks: 3\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "arcane-archer",
+        "quote_sha256": "6d0263c23189c8915a37f682833c4806468ce1360b1a776ff5ca3872d90e8a46"
+      },
+      "source_tier_heading": "Tier One[edit]\n\nRequires Arcane Archer, Ranger Level 1"
+    },
+    "a-damage2": {
+      "tree": "AA",
+      "name": "Elemental Arrows",
+      "selector": "Elemental Damage",
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 1,
+      "ranger": 2,
+      "requires": [
+        "a-element"
+      ],
+      "source_excerpt": "Elemental Arrows: Select one of four elemental arrow imbues (Can't choose the same type again, gain +1 bonus Imbue dice), or:\n Elemental Damage: +2 bonus Imbue dice\nPassive: +5 Universal Spell Power\n\nAP Cost: 2\tRanks: 1\tProgression: 5\tRequires: Elemental Arrows (Tier 1)",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "arcane-archer",
+        "quote_sha256": "ca98d670ea0f1e50938726a39a68f620d2ac1d4fa15d2f2649f86dbec0ba5e5c"
+      },
+      "source_tier_heading": "Tier Two[edit]\n\nRequires Ranger level 2, 5 APs spent in tree,"
+    },
+    "a-morphic": {
+      "tree": "AA",
+      "name": "Morphic Arrows",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 1,
+      "ranger": 3,
+      "requires": [
+        "a-core"
+      ],
+      "source_excerpt": "Morphic Arrows: Arcane Archer Secondary Imbue Toggle: Your arrows deal bludgeoning, piercing, and slashing damage. (SP Cost: 20, Cooldown: 10 seconds.)\n\nNotes: Secondary Imbue Toggles can be activated at the same time as a regular Imbue toggle. However, you may only have one Secondary Imbue Toggle active at a time.\n\n\nAP Cost: 1\tRanks: 1\tProgression: 5\tRequires: Arcane Archer, Ranger level 3",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "arcane-archer",
+        "quote_sha256": "9137b938a6f8e48887ab8d4dff1e1f7a8a672e258bd9144b4fb8c7471fe7167d"
+      },
+      "source_tier_heading": ""
+    },
+    "a-inferno": {
+      "tree": "AA",
+      "name": "Elemental Inferno",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 1,
+      "ranger": 2,
+      "requires": [],
+      "source_excerpt": "Elemental Inferno: AOE Ranged Archery Attack: Fire a single shot with +10% Damage, hitting every enemy in an area around where the shot hits with magical flames that can change their element. Affected enemies take 1 stack of Elemental Inferno. (SP Cost: 6, Cooldown: 3 seconds.)\nElemental Inferno: Target takes 1d6 damage every 2 second for 6 seconds. This is Fire damage, unless you have Corrosive, Frost, Shock or Force Arrows active, in which case the damage type is the type of your Imbue. Elemental Inferno's damage scales with the relevant Spell Power. This effect can stack 20 times, and loses one stack on expiration.\n\nAP Cost: 1\tRanks: 1\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "arcane-archer",
+        "quote_sha256": "8d0160e98ab0884d4521a069749a36ba2ce8c15f15127a328db1ea67e2c6c7ab"
+      },
+      "source_tier_heading": "Tier Two[edit]\n\nRequires Ranger level 2, 5 APs spent in tree,"
+    },
+    "a-damage3": {
+      "tree": "AA",
+      "name": "Elemental Arrows",
+      "selector": "Elemental Damage",
+      "tier": 3,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 1,
+      "ranger": 3,
+      "requires": [
+        "a-damage2"
+      ],
+      "source_excerpt": "Elemental Arrows: Select one of four elemental arrow imbues (Can't choose the same type again), or Elemental Damage. Passive: +5 Universal Spell Power\n\nAP Cost: 2\tRanks: 1\tProgression: 10\tRequires: Elemental Arrows (Tier 2)",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "arcane-archer",
+        "quote_sha256": "095576fbe256b6578b605993ae4f3ed19d17e742f672f2773c7f52943bbbbc64"
+      },
+      "source_tier_heading": "Tier Three[edit]\n\nRequires Ranger level 3, 10 APs spent in tree"
+    },
+    "h-core": {
+      "tree": "Harper",
+      "name": "Agent of Good I",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 0,
+      "source_progression": 0,
+      "level": 1,
+      "requires": [],
+      "source_excerpt": "Agent of Good I: +1 to hit and damage, +1 to hit vs. Evil, +1 Universal Spell Power.\n\nAP Cost: 1\tRanks: 1\tProgression: 0\tRequires: Character level 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "harper",
+        "quote_sha256": "4f27881cc7f94fc7e689713b1bc365926284ba696990dac4f2630cb7fc47bc08"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "h-enchant": {
+      "tree": "Harper",
+      "name": "Harper Enchantment",
+      "selector": null,
+      "tier": 1,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 1,
+      "source_progression": 1,
+      "level": 1,
+      "requires": [],
+      "source_excerpt": "Harper Enchantment: Your weapon gains an additional +1 to its Enhancement bonus. You gain +20 to your maximum Spell Points.\n\nNotes: Enhancement bonus only applies to weapons, including offhand weapons. Does not apply to Shields or Orbs.\n\n\nAP Cost: 2\tRanks: 1\tProgression: 1",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "harper",
+        "quote_sha256": "d45eefe26b0f1ecfa363d21d303a779105b18701cc3901203ff84a44bc11a680"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier One[edit]\n\nRequires character level 1, 1 AP spent in tree"
+    },
+    "h-va1": {
+      "tree": "Harper",
+      "name": "Versatile Adept I",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 2,
+      "requires": [],
+      "source_excerpt": "Versatile Adept I: +[1/2/3] Melee Power, Ranged Power, and +[3/6/9] Universal Spell Power.\n\nAP Cost: 1\tRanks: 3\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "harper",
+        "quote_sha256": "74c37323f0cb592adac69975f06d706641da46f760a66cc591a36335a9036f4a"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires character level 2, 5 APs spent in tree"
+    },
+    "h-kta": {
+      "tree": "Harper",
+      "name": "Know the Angles",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 2,
+      "requires": [],
+      "source_excerpt": "Know the Angles: Battle Trance: You gain an Insight bonus to damage and the DC of tactical feats equal to 1/2 of your Intelligence modifier for 120 seconds. (SP Cost: 15, Cooldown: 20 seconds.)\nAntirequisite: This enhancement can not be trained if you have any other Trance ability.\nBug: Know the Angles damage does not appear on the character sheet, but does work correctly.\n\nAP Cost: 2\tRanks: 1\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "harper",
+        "quote_sha256": "e525dca1d0c725b48f7cc3fa793a80db63f3262458cef5ecc6d137d6650b1d6a"
+      },
+      "ranger": 0,
+      "antirequisite": "Any other Trance ability",
+      "source_tier_heading": "Tier Two[edit]\n\nRequires character level 2, 5 APs spent in tree"
+    },
+    "h-int": {
+      "tree": "Harper",
+      "name": "Harper Training I / Ability Score",
+      "selector": "Intelligence",
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        2
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 3,
+      "requires": [
+        "h-core"
+      ],
+      "source_excerpt": "Harper Training I / Ability Score: Choose one.\n +1 Dexterity\n +1 Intelligence\n +1 Charisma\n\nAP Cost: 2\tRanks: 1\tProgression: 5\tRequires: Character level 3, Agent of Good I",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "harper",
+        "quote_sha256": "ec79c98f0a8da6760c9cd38d841f72d41fa781dc6514592deb8a1a2d1dc4c717"
+      },
+      "ranger": 0,
+      "source_tier_heading": ""
+    },
+    "w-navigator": {
+      "tree": "HW",
+      "name": "Skilled Navigator",
+      "selector": null,
+      "tier": 2,
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        1
+      ],
+      "gate": 5,
+      "source_progression": 5,
+      "level": 2,
+      "requires": [],
+      "source_excerpt": "Skilled Navigator: +[2/4/6] to Saving Throws vs. Traps\n\nAP Cost: 1\tRanks: 3\tProgression: 5",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "horizon",
+        "quote_sha256": "1802900155e3baf54d11fd65a369db7e8397987e1d31b803fda7d3c70f960f9e"
+      },
+      "ranger": 0,
+      "source_tier_heading": "Tier Two[edit]\n\nRequires character level 2, 5 APs spent in tree"
+    }
+  },
+  "unresolved": []
+}

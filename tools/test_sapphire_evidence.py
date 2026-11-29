@@ -17,7 +17,7 @@ from sapphire_evidence import (FIXTURE, ROOT, load_record, validate_guide,
 # remain current. The original complete contract still runs on exact .6.
 CURRENT_ROADMAP_CONTEXT = (
     '4-5Arcane Archer: Arcane Archer, Elemental Arrows (Frost or Shock). Deepwood: Far Shot, '
-    'Stealthy 3, Favored Defense 1Cheap Shot from 5; Sapphire Sting from 7 (not at 4-5)'
+    'Stealthy 3, Favored Defense 1/3Cheap Shot from 5; Sapphire Sting from 7 (not at 4-5)'
     'The selected Frost or Shock imbue: one base d6 now. Bonus dice are added only as their '
     'trees, feats and gear become available; the finished accounting is detailed '
     'separately. +1 bow enhancement; three sneak dice, the fourth at 6')
