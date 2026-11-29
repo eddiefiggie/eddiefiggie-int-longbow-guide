@@ -13,7 +13,19 @@
   "rejected_proposed_sequence": "(25, 'master', 8, 10)",
   "minimum_with_retained_three_cores_master3_sonata2": 16,
   "minimum_proof": "10 points must precede all purchases of Master (3), Sonata (2) and third core (1): at least 10+3+2+1=16. No ordering reduces this.",
-  "unselected_14_point_alternative": [
+  "alternative_trade": "Approved route: replace Arrow2 with Music of the Spider Queen2 (+6 USP). Preserve all three cores, Pianissimo2, Harmonic and Master3. Sonata begins at77, reaches2 at78 and3 at79. This supersedes the original requested Sonata2-at76 timing.",
+  "limits": [
+    "Supporting XML-based gates and source observations, not in-game training or global DPS verification",
+    "Direct Wiki discrepancy remains visible; selected route meets both five- and ten-point interpretations.",
+    "Music +6 USP supported by retained Wiki revision726700 and pinned builder. Current direct Wiki observation of Music is not claimed."
+  ],
+  "excerpts": {
+    "master": "<EnhancementTreeItem>\n      <Name>Fatesinger: Master the Acoustics</Name>\n      <InternalName>U51FatesingerMasterTheAcoustics</InternalName>\n      <Description>+[5/10/15] Sonic Spell Power.\nRank 3: The damage of the spells Sonic Blast and Reverberate are increased by 50%.\nThe Sonic damage of your Epic Strikes from this tree is Doubled.</Description>\n      <Icon>MasterTheAcoustics</Icon>\n      <XPosition>0</XPosition>\n      <YPosition>3</YPosition>\n      <CostPerRank size=\"1\">1</CostPerRank>\n      <Ranks>3</Ranks>\n      <MinSpent>10</MinSpent>\n      <Requirements>\n        <Requirement>\n          <Type>Level</Type>\n          <Value>23</Value>\n        </Requirement>\n      </Requirements>\n      <Effect>\n        <Type>SpellPower</Type>\n        <Bonus>Destiny</Bonus>\n        <AType>Stacks</AType>\n        <Amount size=\"3\">5 10 15</Amount>\n        <Item>Sonic</Item>\n      </Effect>\n    </EnhancementTreeItem>\n    ",
+    "sonata": "<EnhancementTreeItem>\n      <Name>Fatesinger: The Sonata to Serve</Name>\n      <InternalName>U51FatesingerTheSonataToServe</InternalName>\n      <Description>+[1/2/3] Spell Penetration and [3/6/9]% Fortification Bypass.\n\nRank 3: While in your Fatesinger Destiny Mantle, you no longer have Arcane Spell\nFailure.</Description>\n      <Icon>TheSonataToServe</Icon>\n      <XPosition>3</XPosition>\n      <YPosition>3</YPosition>\n      <CostPerRank size=\"1\">1</CostPerRank>\n      <Ranks>3</Ranks>\n      <MinSpent>10</MinSpent>\n      <Requirements>\n        <Requirement>\n          <Type>Level</Type>\n          <Value>23</Value>\n        </Requirement>\n      </Requirements>\n      <Effect>\n        <Type>SpellPenetrationBonus</Type>\n        <Bonus>Destiny</Bonus>\n        <AType>Stacks</AType>\n        <Amount size=\"3\">1 2 3</Amount>\n      </Effect>\n      <Effect>\n        <Type>FortificationBypass</Type>\n        <Bonus>Destiny</Bonus>\n        <AType>Stacks</AType>\n        <Amount size=\"3\">3 6 9</Amount>\n      </Effect>\n      <Effect>\n        <Type>ArcaneSpellFailure</Type>\n        <Bonus>Enhancement</Bonus>\n        <AType>Simple</AType>\n        <Amount size=\"1\">-100</Amount>\n        <Requirements>\n          <Requirement>\n            <Type>Stance</Type>\n            <Item>Mantle of Sound and Fury</Item>\n          </Requirement>\n        </Requirements>\n      </Effect>\n    </EnhancementTreeItem>\n    ",
+    "music": "<EnhancementTreeItem>\n      <Name>Fatesinger: Music of the Spider Queen</Name>\n      <InternalName>U51FatesingerMusicOfTheSpiderQueen</InternalName>\n      <Description>You gain +[3/6/10] Universal Spell Power.\nRank 3: If you have Fascinate it now gains the power to mesmerize Vermin and if\nyou have Bardic Inspiration it now Neutralizes Poison.</Description>\n      <Icon>MusicOfTheSpiderQueen</Icon>\n      <XPosition>0</XPosition>\n      <YPosition>1</YPosition>\n      <CostPerRank size=\"1\">1</CostPerRank>\n      <Ranks>3</Ranks>\n      <MinSpent>1</MinSpent>\n      <Requirements>\n        <Requirement>\n          <Type>Level</Type>\n          <Value>20</Value>\n        </Requirement>\n      </Requirements>\n      <Effect>\n        <Type>UniversalSpellPower</Type>\n        <Bonus>Destiny</Bonus>\n        <AType>Stacks</AType>\n        <Amount size=\"3\">3 6 10</Amount>\n      </Effect>\n    </EnhancementTreeItem>\n    "
+  },
+  "approved_route": "Parent relayed explicit owner voice approval on 2026-11-29.",
+  "selected_14_point_route": [
     [
       22,
       "core1",
@@ -75,7 +87,7 @@
       14
     ]
   ],
-  "unselected_16_point_extension": [
+  "model_at_78_total_dp": [
     [
       22,
       "core1",
@@ -146,17 +158,5 @@
       "sonata",
       16
     ]
-  ],
-  "alternative_trade": "Replace Arrow2 with Music of the Spider Queen2 (+6 USP). Preserve all three cores, Pianissimo2, Harmonic and Master3. Sonata begins at77, reaches2 at78 and3 at79. This changes the approved timing/benefit and needs a decision.",
-  "limits": [
-    "Supporting XML-based gates and source observations, not in-game training or global DPS verification",
-    "Direct Wiki discrepancy remains visible; selected route meets both five- and ten-point interpretations.",
-    "Music +6 USP supported by retained Wiki revision726700 and pinned builder. Current direct Wiki observation of Music is not claimed."
-  ],
-  "excerpts": {
-    "master": "<EnhancementTreeItem>\n      <Name>Fatesinger: Master the Acoustics</Name>\n      <InternalName>U51FatesingerMasterTheAcoustics</InternalName>\n      <Description>+[5/10/15] Sonic Spell Power.\nRank 3: The damage of the spells Sonic Blast and Reverberate are increased by 50%.\nThe Sonic damage of your Epic Strikes from this tree is Doubled.</Description>\n      <Icon>MasterTheAcoustics</Icon>\n      <XPosition>0</XPosition>\n      <YPosition>3</YPosition>\n      <CostPerRank size=\"1\">1</CostPerRank>\n      <Ranks>3</Ranks>\n      <MinSpent>10</MinSpent>\n      <Requirements>\n        <Requirement>\n          <Type>Level</Type>\n          <Value>23</Value>\n        </Requirement>\n      </Requirements>\n      <Effect>\n        <Type>SpellPower</Type>\n        <Bonus>Destiny</Bonus>\n        <AType>Stacks</AType>\n        <Amount size=\"3\">5 10 15</Amount>\n        <Item>Sonic</Item>\n      </Effect>\n    </EnhancementTreeItem>\n    ",
-    "sonata": "<EnhancementTreeItem>\n      <Name>Fatesinger: The Sonata to Serve</Name>\n      <InternalName>U51FatesingerTheSonataToServe</InternalName>\n      <Description>+[1/2/3] Spell Penetration and [3/6/9]% Fortification Bypass.\n\nRank 3: While in your Fatesinger Destiny Mantle, you no longer have Arcane Spell\nFailure.</Description>\n      <Icon>TheSonataToServe</Icon>\n      <XPosition>3</XPosition>\n      <YPosition>3</YPosition>\n      <CostPerRank size=\"1\">1</CostPerRank>\n      <Ranks>3</Ranks>\n      <MinSpent>10</MinSpent>\n      <Requirements>\n        <Requirement>\n          <Type>Level</Type>\n          <Value>23</Value>\n        </Requirement>\n      </Requirements>\n      <Effect>\n        <Type>SpellPenetrationBonus</Type>\n        <Bonus>Destiny</Bonus>\n        <AType>Stacks</AType>\n        <Amount size=\"3\">1 2 3</Amount>\n      </Effect>\n      <Effect>\n        <Type>FortificationBypass</Type>\n        <Bonus>Destiny</Bonus>\n        <AType>Stacks</AType>\n        <Amount size=\"3\">3 6 9</Amount>\n      </Effect>\n      <Effect>\n        <Type>ArcaneSpellFailure</Type>\n        <Bonus>Enhancement</Bonus>\n        <AType>Simple</AType>\n        <Amount size=\"1\">-100</Amount>\n        <Requirements>\n          <Requirement>\n            <Type>Stance</Type>\n            <Item>Mantle of Sound and Fury</Item>\n          </Requirement>\n        </Requirements>\n      </Effect>\n    </EnhancementTreeItem>\n    ",
-    "music": "<EnhancementTreeItem>\n      <Name>Fatesinger: Music of the Spider Queen</Name>\n      <InternalName>U51FatesingerMusicOfTheSpiderQueen</InternalName>\n      <Description>You gain +[3/6/10] Universal Spell Power.\nRank 3: If you have Fascinate it now gains the power to mesmerize Vermin and if\nyou have Bardic Inspiration it now Neutralizes Poison.</Description>\n      <Icon>MusicOfTheSpiderQueen</Icon>\n      <XPosition>0</XPosition>\n      <YPosition>1</YPosition>\n      <CostPerRank size=\"1\">1</CostPerRank>\n      <Ranks>3</Ranks>\n      <MinSpent>1</MinSpent>\n      <Requirements>\n        <Requirement>\n          <Type>Level</Type>\n          <Value>20</Value>\n        </Requirement>\n      </Requirements>\n      <Effect>\n        <Type>UniversalSpellPower</Type>\n        <Bonus>Destiny</Bonus>\n        <AType>Stacks</AType>\n        <Amount size=\"3\">3 6 10</Amount>\n      </Effect>\n    </EnhancementTreeItem>\n    "
-  },
-  "approved_route": "Parent relayed explicit owner voice approval on 2026-11-29."
+  ]
 }
