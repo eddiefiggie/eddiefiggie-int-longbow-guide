@@ -37,6 +37,14 @@ def validate(html):
     headers = [guide_text(n) for n in tables[0].nodes('th')]
     assert len(headers) == 6 and headers[-1].startswith('Where'), 'six columns including Where'
     table = re.search(r'<table>.*?</table>', html[html.index('<h3 id="bow-ladder-levels-1-36">'):], re.S)[0]
+    # The two source-reviewed .10 additions are exact; all preceding rows retain
+    # the independently pinned released-table hash after removing only those rows.
+    additions = {'heroic-sinew-ladder': 'ff0997b3dd8f85a0654aa2deec2f129399673c01986fe0378680a9a5cd8857db', 'petrifying-war-bow-option': 'bed2ef27ed92dbe70eccd4ca1b5aa209c028c0164afa603ef0800e9206f9dfc4'}
+    for row_id, digest in additions.items():
+        matches = re.findall(r'<tr id="'+row_id+r'">.*?</tr>', table, re.S)
+        assert len(matches) == 1, ('one reviewed added bow row', row_id)
+        assert hashlib.sha256(matches[0].encode()).hexdigest() == digest, ('reviewed bow row', row_id)
+        table = table.replace(matches[0]+'\n', '', 1)
     assert hashlib.sha256(table.encode()).hexdigest() == TABLE_SHA256, 'exact released ladder table preserved'
     assert '.tw{overflow-x:auto;' in html, 'native horizontal scroll retained'
     assert ':focus-visible{outline:2px solid var(--accent);outline-offset:2px}' in html, 'existing focus styling retained'

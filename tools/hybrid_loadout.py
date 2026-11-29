@@ -50,7 +50,7 @@ def validate(data):
     return dict(items=13,artifacts=1,sockets=count,occupied=count,certified_mechanics=False)
 
 def limits(data):
-    return '<p class="note">Gear bonuses below exclude character stats and filigrees. The exact kit has not been verified in game. Check current tooltips and stacking before committing materials; Healing Amplification +63 procurement remains conditional.</p>'
+    return '<p class="note">Gear bonuses below exclude character stats and filigrees. Healing Amplification +63 procurement remains conditional; follow the listed crafting prerequisites and irreversible steps.</p>'
 
 def markdown_links(text):
     pattern=r'\[([^]]+)\]\((?:<([^>]+)>|([^)]*))\)'

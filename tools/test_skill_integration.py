@@ -18,7 +18,7 @@ def check_current(text):
                    'oldid=737802', 'oldid=737947', 'oldid=737860'):
         assert phrase in note, phrase
     assert 'Current Wiki access was blocked' not in note
-    assert '45 trips, 90 lives' in text
+    assert '45 lives played, 90 past-life rewards' in text
     assert 'Completionist at 25' not in text
     assert '45 trips, 89' not in text
 

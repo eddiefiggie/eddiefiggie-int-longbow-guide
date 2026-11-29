@@ -45,5 +45,7 @@ class PagesArtifactTests(unittest.TestCase):
 
     def test_other_publish_configuration_is_unchanged(self):
         artifact_names(self.workflow)
-        baseline = self.workflow.replace('          name: '+NAME+'\n', '').replace('        with:\n          artifact_name: '+NAME+'\n', '')
+        from reader_preservation import predecessor
+        reviewed = predecessor(self.workflow.encode(), '.github/workflows/pages.yml').decode()
+        baseline = reviewed.replace('          name: '+NAME+'\n', '').replace('        with:\n          artifact_name: '+NAME+'\n', '')
         self.assertEqual(hashlib.sha256(baseline.encode()).hexdigest(), '168b4b930f4474439a507955000156abdb18add129d97b7a85620f94905981cc')

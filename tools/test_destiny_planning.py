@@ -28,4 +28,5 @@ class DestinyPlanningTests(unittest.TestCase):
   m=json.loads((ROOT/'evidence/tree-image-sources.json').read_text());gate.check_capture_inventory(m)
   for tree in ('shiradi','shadowdancer','fatesinger'):self.assertIn('img/11-29-26.4-'+tree+'-tree.png',m)
   r=json.loads((ROOT/'evidence/destiny-planning-2026-11-29.json').read_text())
-  self.assertEqual((ROOT/'.github/workflows/guide-checks.yml').read_text(),r['prior_workflow'].replace('timeout-minutes: 15','timeout-minutes: 25'))
+  from reader_preservation import predecessor as before_reader
+  self.assertEqual(before_reader((ROOT/'.github/workflows/guide-checks.yml').read_bytes(), '.github/workflows/guide-checks.yml').decode(),r['prior_workflow'].replace('timeout-minutes: 15','timeout-minutes: 25'))

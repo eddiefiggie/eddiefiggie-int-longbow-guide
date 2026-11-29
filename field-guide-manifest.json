@@ -1,0 +1,1573 @@
+{
+  "filigrees": [
+    {
+      "host": "Bow",
+      "name": "Crackshot Negotiator: Attack and Damage"
+    },
+    {
+      "host": "Artifact",
+      "name": "Crackshot Negotiator: Diplomacy"
+    },
+    {
+      "host": "Bow",
+      "name": "Crackshot Negotiator: Ranged Power"
+    },
+    {
+      "host": "Bow",
+      "name": "Crackshot Negotiator: Reflex"
+    },
+    {
+      "host": "Bow",
+      "name": "Spines of the Manticore / The Wreath of Flame: Ranged Power (Raid)"
+    },
+    {
+      "host": "Bow",
+      "name": "Spines of the Manticore: Attack and Damage"
+    },
+    {
+      "host": "Bow",
+      "name": "Spines of the Manticore: Ranged Power"
+    },
+    {
+      "host": "Artifact",
+      "name": "Spines of the Manticore: Reflex"
+    },
+    {
+      "host": "Artifact",
+      "name": "The Long Shadow: Attack and Damage"
+    },
+    {
+      "host": "Bow",
+      "name": "The Long Shadow: Intelligence"
+    },
+    {
+      "host": "Bow",
+      "name": "The Long Shadow: Ranged Power"
+    },
+    {
+      "host": "Artifact",
+      "name": "Wildhunter: Attack and Damage"
+    },
+    {
+      "host": "Bow",
+      "name": "Wildhunter: Deception"
+    },
+    {
+      "host": "Bow",
+      "name": "Wildhunter: Ranged Power"
+    },
+    {
+      "host": "Artifact",
+      "name": "Wildhunter: Universal Spell Power"
+    }
+  ],
+  "heroic_feats": [
+    [
+      "1",
+      "Point Blank Shot",
+      "Point Blank Shot"
+    ],
+    [
+      "3",
+      "Precision",
+      "Precision"
+    ],
+    [
+      "6",
+      "Insightful Reflexes",
+      "Insightful Reflexes"
+    ],
+    [
+      "7",
+      "Manyshot (Ranger 6; level 8 on racial and iconic lives)",
+      "same"
+    ],
+    [
+      "9",
+      "Improved Critical: Ranged",
+      "Improved Critical: Ranged"
+    ],
+    [
+      "12",
+      "Improved Precise Shot",
+      "Weapon Finesse"
+    ],
+    [
+      "15",
+      "Weapon Finesse",
+      "Improved Precise Shot"
+    ],
+    [
+      "18",
+      "Weapon Focus: Ranged",
+      "Weapon Focus: Ranged"
+    ]
+  ],
+  "epic_feats": [
+    [
+      "21",
+      "Combat Archery"
+    ],
+    [
+      "22",
+      "Pierce Adamantine"
+    ],
+    [
+      "24",
+      "Overwhelming Critical"
+    ],
+    [
+      "25",
+      "Doubleshot"
+    ],
+    [
+      "27",
+      "Patience (default); Epic Precision conditional alternative"
+    ],
+    [
+      "28",
+      "Harbinger of Chaos"
+    ],
+    [
+      "30",
+      "Scion of Arborea (legendary), Watchful Eye (epic)"
+    ],
+    [
+      "31",
+      "Legendary Aim"
+    ],
+    [
+      "33",
+      "Trick Shot"
+    ],
+    [
+      "34",
+      "Pierce Cold Iron, or Titan\u2019s Blood"
+    ],
+    [
+      "36",
+      "Legendary Trick Shot"
+    ]
+  ],
+  "build": "11-29-26.10",
+  "sources": {
+    "tools/fixtures/wisdom-loadout/selection.json": "1b4635bf70117fc9aad4790bdeae772f03cac75ae9c66351e7a8f81781026413",
+    "tools/fixtures/dps-enhancements/selection.json": "2a25eb959df7d79eb7acc66dca18f6bead44f60913101a53e1ad6b93f609a655",
+    "tools/fixtures/tree-source-review/reference.json": "623d5a270ddff7a4af32a452731b4652dd7cfe9de1a2cdfb166997df25b00da8",
+    "tools/fixtures/tree-source-review/destiny-purchases.json": "d5ad892c879d1183a542d9ee5c2c31f74a5cab53c82c21afdf3c1dcad553a7b0",
+    "tools/fixtures/skill-sync/selection.json": "2062d0e85bf370ea18be079e1487ee1d9dfb328a435bdf6d2dc8a15f9f5a53ba",
+    "evidence/hybrid-component-transfer-2026-11-28.json": "f80adc343c4b7640e050e52cb8cf7be8e9c9356a68563605782ec53e5adf9623"
+  },
+  "items": [
+    {
+      "id": "Legendary Abyssal Compass",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Abyssal_Compass",
+      "slot": "Trinket",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Colorless",
+          "fill": "Diamond of Spot +22",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Spot_%2B22",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Green",
+          "fill": "Sapphire of False Life +60",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_False_Life_%2B60",
+          "acquisition": "Terror of Demogorgon [Randall Lyric (Gravenhollow)](<https://ddowiki.com/page/Randall_Lyric_(Gravenhollow)>)6,000 Mysterious Remnants or 48 Astral Shards"
+        },
+        {
+          "color": "Sun",
+          "fill": "Solar Gem of Imbuement (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Solar_Gem_of_Imbuement_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Magic of Myth Drannor (Legendary)](<https://ddowiki.com/page/Magic_of_Myth_Drannor_(Legendary)>)Elite and True Elite+ 5 alternate source s"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Construct Legendary Abyssal Compass",
+          "slot": "Trinket",
+          "acquisition": "Terror of Demogorgon [Strange Catalyst Forge](https://ddowiki.com/page/Catalyst_Crafting)Planar Compass + its catalyst + 5 gems",
+          "wiki_url": "https://ddowiki.com/page/Catalyst_Crafting"
+        }
+      ],
+      "acquisition": "Terror of Demogorgon [Strange Catalyst Forge](https://ddowiki.com/page/Catalyst_Crafting)Convert Planar Compass with its Catalyst and 5 Legendary Abyssal Gems",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary Coldlight Runners",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Coldlight_Runners",
+      "slot": "Boots",
+      "base_ml": 34,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Colorless",
+          "fill": "Essence of the Epic Litany of the Dead",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Essence_of_the_Epic_Litany_of_the_Dead",
+          "acquisition": "Hall of Heroes [Soulforge](https://ddowiki.com/page/Soulforge)Hall of Heroes ; (50) Thread of Fate ; (1) Empty Soul Vessel ; (1) Epic Litany of the Dead"
+        },
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Ranged Power (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Ranged_Power_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Times Long Past](https://ddowiki.com/page/Times_Long_Past)end chest+ 4 alternate source s"
+        },
+        {
+          "color": "Green",
+          "fill": "Ravil's Book of Legendary Recipes",
+          "ml": 32,
+          "wiki_url": "https://ddowiki.com/page/Item:Ravil%27s_Book_of_Legendary_Recipes",
+          "acquisition": "Vecna Unleashed [Vecna Unleashed](https://ddowiki.com/page/Vecna_Unleashed)Any quest end chest"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Dolorous Quality Accuracy (legendary)",
+          "slot": "Dolorous",
+          "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)50 each common Legendary Bleak material",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        },
+        {
+          "name": "Melancholic Doubleshot (legendary)",
+          "slot": "Melancholic",
+          "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)25 each common Legendary Bleak material",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        }
+      ],
+      "acquisition": "The Chill of Ravenloft [A Light in the Attic](https://ddowiki.com/page/A_Light_in_the_Attic)End chest",
+      "filled_ml": 34
+    },
+    {
+      "id": "Legendary Demogorgon's Sinew",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Demogorgon%27s_Sinew",
+      "slot": "Main Hand",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Orange",
+          "fill": "Ruby of Acid (10d6)",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Ruby_of_Acid_(10d6)",
+          "acquisition": "Terror of Demogorgon [Randall Lyric (Gravenhollow)](<https://ddowiki.com/page/Randall_Lyric_(Gravenhollow)>)6,000 Mysterious Remnants or 48 Astral Shards"
+        },
+        {
+          "color": "Purple",
+          "fill": "Ruby of Shock (10d6)",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Ruby_of_Shock_(10d6)",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "Terror of Demogorgon [Back to the Abyss](https://ddowiki.com/page/Back_to_the_Abyss)End chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary Downcast Vest",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Downcast_Vest",
+      "slot": "Armor",
+      "base_ml": 34,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Colorless",
+          "fill": "Diamond of Constitution +15",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Constitution_%2B15",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Green",
+          "fill": "Legendary Sapphire of Riposte",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Legendary_Sapphire_of_Riposte",
+          "acquisition": "The Temple of Elemental Evil [ToEE: Depths of the Temple](https://ddowiki.com/page/ToEE:_Depths_of_the_Temple)Any rare encounter chest+ 2 alternate source s"
+        },
+        {
+          "color": "Sun",
+          "fill": "Solar Gem of Damage (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Solar_Gem_of_Damage_(Legendary)",
+          "acquisition": "The Chill of Ravenloft [The Wish](https://ddowiki.com/page/The_Wish)end chest (rare)+ 2 alternate source s"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Dolorous Silencer (legendary)",
+          "slot": "Dolorous",
+          "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)50 each common Legendary Bleak material + 50 Legendary Bleak Transformers",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        },
+        {
+          "name": "Melancholic Plating (legendary)",
+          "slot": "Melancholic",
+          "acquisition": "The Chill of Ravenloft [Legendary Viktranium workbench, Ludendorf City Hall](https://ddowiki.com/page/Viktranium_Experiment_crafting)25 each common Legendary Bleak material + 100 Legendary Bleak Wires",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        },
+        {
+          "name": "Miserable: Legendary Armor Piercing",
+          "slot": "Miserable",
+          "acquisition": "The Chill of Ravenloft [Wicked Viktranium device, Relentless / Wax Museum](https://ddowiki.com/page/Viktranium_Experiment_crafting)25 each of four common Legendary Bleak materials + 50 Legendary Bleak Transformers; station in Relentless or matching wilderness Wax Museum",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        },
+        {
+          "name": "Woeful: Quality Seeker",
+          "slot": "Woeful",
+          "acquisition": "The Chill of Ravenloft [Wicked Viktranium device, Relentless / Wax Museum](https://ddowiki.com/page/Viktranium_Experiment_crafting)50 each of four common Legendary Bleak materials + 50 Legendary Bleak Mementos (raid-only Relentless)",
+          "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting"
+        }
+      ],
+      "acquisition": "The Chill of Ravenloft [The Body Snatchers](https://ddowiki.com/page/The_Body_Snatchers)Rare end chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary Eyes of the Black Earth",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Eyes_of_the_Black_Earth",
+      "slot": "Goggles",
+      "base_ml": 31,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Yellow",
+          "fill": "Diamond of Festive Constitution +2",
+          "ml": 22,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Festive_Constitution_%2B2",
+          "acquisition": "Night Revels [Joe Candymaker](https://ddowiki.com/page/Joe_Candymaker)80 Darkest Chocolate and 60 each seasonal ingredient (see Wiki)"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "The Temple of Elemental Evil [ToEE: Earth Node](https://ddowiki.com/page/ToEE:_Earth_Node)End chest or random locked chest",
+      "filled_ml": 31
+    },
+    {
+      "id": "Legendary Helm of the Warblade",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Helm_of_the_Warblade",
+      "slot": "Helmet",
+      "base_ml": 33,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Colorless",
+          "fill": "Diamond of Festive Wisdom +2",
+          "ml": 22,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Festive_Wisdom_%2B2",
+          "acquisition": "Night Revels [Joe Candymaker](https://ddowiki.com/page/Joe_Candymaker)80 Darkest Chocolate and 60 each seasonal ingredient (see Wiki)"
+        },
+        {
+          "color": "Green",
+          "fill": "Sapphire of Accuracy +24",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Accuracy_%2B24",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Sun",
+          "fill": "Solar Gem of Doubleshot (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Solar_Gem_of_Doubleshot_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Portal to Below](https://ddowiki.com/page/Portal_to_Below)end chest+ 5 alternate source s"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "Magic of Myth Drannor [Ruins of Myth Drannor](https://ddowiki.com/page/Ruins_of_Myth_Drannor)Yegora\u2019s chest or Romira and Juvian\u2019s right chest (rare; latter requires Sleeping with the Fishes)",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary Ring of Unnatural Accuracy",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Ring_of_Unnatural_Accuracy",
+      "slot": "Ring",
+      "base_ml": 32,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Diamond of Spellcraft +22",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Spellcraft_%2B22",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Colorless",
+          "fill": "Diamond of Wisdom +15",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Wisdom_%2B15",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "Illithid Invasion [Pilgrims' Peril](https://ddowiki.com/page/Pilgrims%27_Peril)End chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "Legendary The Earth and the Sky",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_The_Earth_and_the_Sky",
+      "slot": "Ring",
+      "base_ml": 31,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Blue",
+          "fill": "Sapphire of Greater Heroism",
+          "ml": 28,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Greater_Heroism",
+          "acquisition": "Fables of the Feywild [Immortality Lessons](https://ddowiki.com/page/Immortality_Lessons)end chest and Sweet Granny's chest"
+        }
+      ],
+      "crafts": [],
+      "acquisition": "The Temple of Elemental Evil [ToEE: Depths of the Temple](https://ddowiki.com/page/ToEE:_Depths_of_the_Temple)End chest",
+      "filled_ml": 31
+    },
+    {
+      "id": "Ophael's Cincture",
+      "wiki_url": "https://ddowiki.com/page/Item:Ophael%27s_Cincture",
+      "slot": "Belt",
+      "base_ml": 33,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Diamond of Festive Intelligence +2",
+          "ml": 22,
+          "wiki_url": "https://ddowiki.com/page/Item:Diamond_of_Festive_Intelligence_%2B2",
+          "acquisition": "Night Revels [Joe Candymaker](https://ddowiki.com/page/Joe_Candymaker)80 Darkest Chocolate and 60 each seasonal ingredient (see Wiki)"
+        },
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Intelligence (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Intelligence_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [The House of Gems](https://ddowiki.com/page/The_House_of_Gems)end chest+ 4 alternate source s"
+        },
+        {
+          "color": "Yellow",
+          "fill": "Topaz of Damage +12",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Topaz_of_Damage_%2B12",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Sealed in Undeath: Quality Constitution +3",
+          "slot": "Belt",
+          "acquisition": "Magic of Myth Drannor [Ritual Table, Threats Old and New](https://ddowiki.com/page/Ritual_Table)20 Barrier Fragments; table accessible once Threats Old and New raid completed",
+          "wiki_url": "https://ddowiki.com/page/Ritual_Table"
+        }
+      ],
+      "acquisition": "Magic of Myth Drannor [Threats Old and New](https://ddowiki.com/page/Threats_Old_and_New)Raid warded chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "Rocard, Champion's Cuffs",
+      "wiki_url": "https://ddowiki.com/page/Item:Rocard,_Champion%27s_Cuffs",
+      "slot": "Bracers",
+      "base_ml": 33,
+      "minor_artifact": true,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Emerald of Arcane Empowerment",
+          "ml": 28,
+          "wiki_url": "https://ddowiki.com/page/Item:Emerald_of_Arcane_Empowerment",
+          "acquisition": "Hunter and Hunted [Hunt or Be Hunted](https://ddowiki.com/page/Hunt_or_Be_Hunted)End chest+ 1 alternate source"
+        },
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Weapon Damage (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Weapon_Damage_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Secrets of the Red Wizards](https://ddowiki.com/page/Secrets_of_the_Red_Wizards)end chest+ 3 alternate source s"
+        },
+        {
+          "color": "Blue",
+          "fill": "Sapphire of Healing Amplification +63",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Healing_Amplification_%2B63",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Yellow",
+          "fill": "Topaz of Ranged Power +14",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Topaz_of_Ranged_Power_%2B14",
+          "acquisition": "Terror of Demogorgon [Randall Lyric (Gravenhollow)](<https://ddowiki.com/page/Randall_Lyric_(Gravenhollow)>)6,000 Mysterious Remnants or 48 Astral Shards"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Sealed in Gloom: Quality Intelligence +3",
+          "slot": "Bracers",
+          "acquisition": "Free to Play [Augmentation Altar, Den of Vipers](https://ddowiki.com/page/Augmentation_Altar)20 Hydra Scales from Den of Vipers raid chests",
+          "wiki_url": "https://ddowiki.com/page/Augmentation_Altar"
+        }
+      ],
+      "acquisition": "Free to Play [Den of Vipers](https://ddowiki.com/page/Den_of_Vipers)Raid end chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "The Queen of Rot",
+      "wiki_url": "https://ddowiki.com/page/Item:The_Queen_of_Rot",
+      "slot": "Cloak",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Sapphire of Good Luck +3",
+          "ml": 28,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Good_Luck_%2B3",
+          "acquisition": "Sinister Secret of Saltmarsh [The Haunting of Saltmarsh](https://ddowiki.com/page/The_Haunting_of_Saltmarsh)end chest"
+        },
+        {
+          "color": "Sun",
+          "fill": "Solar Gem of Sneak Attack Dice (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Solar_Gem_of_Sneak_Attack_Dice_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Magic of Myth Drannor (Legendary)](<https://ddowiki.com/page/Magic_of_Myth_Drannor_(Legendary)>)Elite and True Elite+ 7 alternate source s"
+        },
+        {
+          "color": "Yellow",
+          "fill": "Topaz of Blindness Immunity",
+          "ml": 8,
+          "wiki_url": "https://ddowiki.com/page/Item:Topaz_of_Blindness_Immunity",
+          "acquisition": "The Twelve [Lahar, The Twelve](https://ddowiki.com/page/Augment_Slot/Purchasable_Augments)20 Tokens of the Twelve"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Nearly Complete: Insight Constitution +7",
+          "slot": "Cloak",
+          "acquisition": "Terror of Demogorgon [Duergar Completion Forge](https://ddowiki.com/page/Nearly_Complete)25 Legendary Abyssal Gems; irreversible on that copy",
+          "wiki_url": "https://ddowiki.com/page/Nearly_Complete"
+        }
+      ],
+      "acquisition": "Terror of Demogorgon [Terror of the Demon Lords](https://ddowiki.com/page/Terror_of_the_Demon_Lords)Raid end chest",
+      "filled_ml": 35
+    },
+    {
+      "id": "The Unbreakable Divinity",
+      "wiki_url": "https://ddowiki.com/page/Item:The_Unbreakable_Divinity",
+      "slot": "Necklace",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Constitution (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Constitution_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Oghma's Song](https://ddowiki.com/page/Oghma%27s_Song)end chest+ 1 alternate source"
+        },
+        {
+          "color": "Green",
+          "fill": "Sapphire of Dodge +16%",
+          "ml": 36,
+          "wiki_url": "https://ddowiki.com/page/Item:Sapphire_of_Dodge_%2B16%25",
+          "acquisition": "Unspecified [Common chest loot / Auction House](https://ddowiki.com/page/Augment_Slot)Unbound common augment; precise ML36 vendor not listed on Wiki"
+        },
+        {
+          "color": "Yellow",
+          "fill": "The Art of Sabotage, Vol. 3",
+          "ml": 32,
+          "wiki_url": "https://ddowiki.com/page/Item:The_Art_of_Sabotage,_Vol._3",
+          "acquisition": "Vecna Unleashed [Vecna Unleashed](https://ddowiki.com/page/Vecna_Unleashed)Any quest end chest"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Nearly Complete: Insight Intelligence +7",
+          "slot": "Necklace",
+          "acquisition": "Terror of Demogorgon [Duergar Completion Forge](https://ddowiki.com/page/Nearly_Complete)25 Legendary Abyssal Gems; irreversible on that copy",
+          "wiki_url": "https://ddowiki.com/page/Nearly_Complete"
+        }
+      ],
+      "acquisition": "Terror of Demogorgon [Terror of the Demon Lords](https://ddowiki.com/page/Terror_of_the_Demon_Lords)Raid end chest",
+      "filled_ml": 36
+    },
+    {
+      "id": "The Volley's Aria",
+      "wiki_url": "https://ddowiki.com/page/Item:The_Volley%27s_Aria",
+      "slot": "Gloves",
+      "base_ml": 35,
+      "minor_artifact": false,
+      "sockets": [
+        {
+          "color": "Green",
+          "fill": "Globe of True Imperial Blood",
+          "ml": 25,
+          "wiki_url": "https://ddowiki.com/page/Item:Globe_of_True_Imperial_Blood",
+          "acquisition": "Ruins of Gianthold [Return to Gianthold Tor](https://ddowiki.com/page/Return_to_Gianthold_Tor)Black Dragon (Epic Elite or higher) optional chest"
+        },
+        {
+          "color": "Moon",
+          "fill": "Lunar Gem of Physical Protection (Legendary)",
+          "ml": 30,
+          "wiki_url": "https://ddowiki.com/page/Item:Lunar_Gem_of_Physical_Protection_(Legendary)",
+          "acquisition": "Magic of Myth Drannor [Portal to Below](https://ddowiki.com/page/Portal_to_Below)end chest+ 3 alternate source s"
+        },
+        {
+          "color": "Yellow",
+          "fill": "Topaz of Fear Immunity",
+          "ml": 8,
+          "wiki_url": "https://ddowiki.com/page/Item:Topaz_of_Fear_Immunity",
+          "acquisition": "The Twelve [Lahar, The Twelve](https://ddowiki.com/page/Augment_Slot/Purchasable_Augments)20 Tokens of the Twelve"
+        }
+      ],
+      "crafts": [
+        {
+          "name": "Nearly Complete: Enhancement Intelligence +16",
+          "slot": "Gloves",
+          "acquisition": "Terror of Demogorgon [Duergar Completion Forge](https://ddowiki.com/page/Nearly_Complete)25 Legendary Abyssal Gems; irreversible on that copy",
+          "wiki_url": "https://ddowiki.com/page/Nearly_Complete"
+        }
+      ],
+      "acquisition": "Terror of Demogorgon [Terror of the Demon Lords](https://ddowiki.com/page/Terror_of_the_Demon_Lords)Raid end chest",
+      "filled_ml": 35
+    }
+  ],
+  "totals": {
+    "Ranged Power": 44,
+    "Doubleshot": 35,
+    "Sneak Attack Dice": 5,
+    "Imbue Dice": 4,
+    "Deception": 18,
+    "Deadly": 27,
+    "Seeker": 30,
+    "Armor-Piercing": 38,
+    "Intelligence": 33,
+    "Accuracy": 33,
+    "Constitution": 32,
+    "Physical Sheltering": 133,
+    "Magical Sheltering": 73,
+    "Fortification": 244,
+    "Healing Amplification": 78,
+    "Spellcraft": 39,
+    "False Life": 108,
+    "Reflex Save": 28,
+    "Fortitude Save": 29,
+    "Will Save": 28,
+    "Ranged Alacrity": 20,
+    "Spot": 29,
+    "Dodge": 16,
+    "Wisdom": 20,
+    "Corrosion": 30,
+    "Acid Lore": 22,
+    "Glaciation": 169,
+    "Magnetism": 169,
+    "Freedom of Movement": 1,
+    "Fear Immunity": 1,
+    "Blindness Immunity": 1,
+    "Improved Deception": 22,
+    "Paralyzing": 1,
+    "Disable Device": 7,
+    "Search": 7,
+    "Open Lock": 7,
+    "Sneak Attack Damage": 0,
+    "Damage to helpless enemies": 0,
+    "Conditioning": 0,
+    "MRR Cap": 0,
+    "Dodge Cap": 0,
+    "Maximum Dexterity Bonus": 0,
+    "Acid Intensity": 0,
+    "Ice Lore": 0,
+    "Ice Intensity": 0,
+    "Lightning Lore": 0,
+    "Lightning Intensity": 0,
+    "Combustion": 0,
+    "Fire Lore": 0,
+    "Fire Intensity": 0,
+    "Universal Spell Power": 0,
+    "Universal Spell Lore": 0
+  },
+  "trees": {
+    "Harper": [
+      {
+        "id": "h-core",
+        "name": "Agent of Good I",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "h-hit",
+        "name": "Strategic Combat I",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "h-enchant",
+        "name": "Harper Enchantment",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "h-va1",
+        "name": "Versatile Adept I",
+        "tier": 2,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "h-kta",
+        "name": "Know the Angles",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "h-damage",
+        "name": "Strategic Combat II",
+        "tier": 3,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "h-va2",
+        "name": "Versatile Adept II",
+        "tier": 3,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      }
+    ],
+    "DWS": [
+      {
+        "id": "d-core",
+        "name": "Far Shot",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "d-stealth",
+        "name": "Stealthy",
+        "tier": 1,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "d-defense",
+        "name": "Favored Defense",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 3,
+        "cost": 1
+      },
+      {
+        "id": "d-sneak",
+        "name": "Sneak Attack",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "d-finesse",
+        "name": "Improved Weapon Finesse",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "d-boost",
+        "name": "Action Boost: Melee/Ranged Power Boost",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "d-survival",
+        "name": "Survivalist",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "d-sniper",
+        "name": "Called Shot: Sniper Shot",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      }
+    ],
+    "AA": [
+      {
+        "id": "a-core",
+        "name": "Arcane Archer",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "a-element",
+        "name": "Elemental Arrows: Shock Arrows (or Frost Arrows)",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "a-awareness",
+        "name": "Awareness",
+        "tier": 1,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "a-damage2",
+        "name": "Elemental Arrows: Elemental Damage",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "a-morphic",
+        "name": "Morphic Arrows",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "a-inferno",
+        "name": "Elemental Inferno",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "a-damage3",
+        "name": "Elemental Arrows: Elemental Damage",
+        "tier": 3,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      }
+    ],
+    "HW": [
+      {
+        "id": "w-mark",
+        "name": "Mark Target",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-eye",
+        "name": "Eye for Accuracy",
+        "tier": 1,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "w-open",
+        "name": "Opening Shot",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-skills",
+        "name": "Skills",
+        "tier": 1,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "w-improved",
+        "name": "Improved Marking",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-dodge",
+        "name": "Planar Dodge",
+        "tier": 1,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "w-haste",
+        "name": "Haste",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-training1",
+        "name": "Walker Training I",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-take",
+        "name": "Take the Opening",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "w-evil",
+        "name": "Favored Enemy: Evil Outsiders",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-protect",
+        "name": "Protection from Evil and Good",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 3,
+        "cost": 1
+      },
+      {
+        "id": "w-navigator",
+        "name": "Skilled Navigator",
+        "tier": 2,
+        "selected": 2,
+        "max_ranks": 3,
+        "cost": 2
+      },
+      {
+        "id": "w-dauntless",
+        "name": "Dauntless Marking",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-focus",
+        "name": "Hunter\u2019s Focus",
+        "tier": 3,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-tenacious",
+        "name": "Tenacious Hunter",
+        "tier": 3,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "w-training2",
+        "name": "Walker Training II",
+        "tier": 4,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-corner",
+        "name": "Corner the Quarry",
+        "tier": 4,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "w-guidance",
+        "name": "Walker\u2019s Guidance",
+        "tier": 4,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-scatter",
+        "name": "Scattershot",
+        "tier": 4,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "w-fey",
+        "name": "Feywild Attunement",
+        "tier": 5,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-misty",
+        "name": "Misty Step",
+        "tier": 5,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-iaf",
+        "name": "Improved Archer\u2019s Focus",
+        "tier": 5,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "w-power",
+        "name": "Powershot",
+        "tier": 5,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-banish",
+        "name": "Banish the Quarry",
+        "tier": 5,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-conjure",
+        "name": "Conjure Arrow",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "w-door",
+        "name": "Dimension Door",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "w-horizon",
+        "name": "Horizon",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      }
+    ],
+    "Shiradi": [
+      {
+        "id": "s-core1",
+        "name": "Fey Favor",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-prism",
+        "name": "Prism",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-luck",
+        "name": "Good Luck",
+        "tier": 1,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "s-stay",
+        "name": "Stay: Stay Loud",
+        "tier": 2,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "s-phase",
+        "name": "Fade or Presence: Phase Double",
+        "tier": 2,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "s-enemy",
+        "name": "Friend or Foe: Enemy of My Own",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-spring",
+        "name": "Healing Spring",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-sight",
+        "name": "Fey Sight",
+        "tier": 1,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "s-core2",
+        "name": "Vision",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-rainbow",
+        "name": "Double Rainbow",
+        "tier": 3,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "s-hunt",
+        "name": "Beguile or Hunt\u2019s End: Hunt\u2019s End",
+        "tier": 3,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-pierce",
+        "name": "Pierce Deception",
+        "tier": 3,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "s-core3",
+        "name": "Audience with the Queen",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-cruelty",
+        "name": "Cruelty of the Hunt",
+        "tier": 4,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-track",
+        "name": "Track",
+        "tier": 4,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-diplomacy",
+        "name": "Queen\u2019s Diplomacy",
+        "tier": 4,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-crooked",
+        "name": "Crooked Touch: Flickering Fingers",
+        "tier": 4,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "s-venom",
+        "name": "Nerve Venom",
+        "tier": 5,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "s-lore",
+        "name": "Lore of the Hunt",
+        "tier": 5,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-fey",
+        "name": "Feywild Attunement",
+        "tier": 5,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-moment",
+        "name": "Epic Moment: Inexorable Advance",
+        "tier": 5,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "s-core4",
+        "name": "Fey Countenance",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      }
+    ],
+    "Fatesinger": [
+      {
+        "id": "f-core1",
+        "name": "Fate's Repertoire",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "f-pluck",
+        "name": "Epic Strike: The Pluck of a String",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "f-harmonic",
+        "name": "Harmonic Resonance",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "f-core2",
+        "name": "Intoxicating Presence",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "f-jack",
+        "name": "Jack of all trades",
+        "tier": 1,
+        "selected": 2,
+        "max_ranks": 3,
+        "cost": 2
+      },
+      {
+        "id": "f-pianissimo",
+        "name": "Pianissimo",
+        "tier": 2,
+        "selected": 2,
+        "max_ranks": 3,
+        "cost": 2
+      },
+      {
+        "id": "f-core3",
+        "name": "Glitter of Fame",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "f-master",
+        "name": "Master the Acoustics",
+        "tier": 3,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      }
+    ],
+    "Shadowdancer": [
+      {
+        "id": "z-core1",
+        "name": "Shadow Training",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "z-technician",
+        "name": "Technician",
+        "tier": 1,
+        "selected": 1,
+        "max_ranks": 3,
+        "cost": 1
+      },
+      {
+        "id": "z-cover",
+        "name": "Cover of Darkness",
+        "tier": 1,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "z-dance",
+        "name": "Dance in the Dark",
+        "tier": 2,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "z-strike",
+        "name": "Epic Strike: Shadowstrike (AoE Ranged Attack)",
+        "tier": 2,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "z-lithe",
+        "name": "Lithe",
+        "tier": 2,
+        "selected": 2,
+        "max_ranks": 3,
+        "cost": 2
+      },
+      {
+        "id": "z-core2",
+        "name": "Step Through Shadow",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "z-striker",
+        "name": "Shadowcaster: Shadowstriker",
+        "tier": 3,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "z-imbue",
+        "name": "Epic Strike Upgrade: Dark Imbuement",
+        "tier": 3,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      },
+      {
+        "id": "z-grim",
+        "name": "Grim Precision",
+        "tier": 3,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "z-core3",
+        "name": "The Darkest Luck",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "z-gloom",
+        "name": "Pierce the Gloom",
+        "tier": 4,
+        "selected": 3,
+        "max_ranks": 3,
+        "cost": 3
+      },
+      {
+        "id": "z-core4",
+        "name": "Cut to the Soul",
+        "tier": 0,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
+      },
+      {
+        "id": "z-darkness",
+        "name": "Bring Darkness",
+        "tier": 4,
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 2
+      }
+    ]
+  },
+  "skills": {
+    "base_int": 18,
+    "human_bonus": false,
+    "routes": {
+      "main": [
+        "Rogue",
+        "Rogue",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Rogue",
+        "Rogue",
+        "Rogue",
+        "Rogue",
+        "Rogue",
+        "Rogue",
+        "Rogue",
+        "Rogue",
+        "Rogue"
+      ],
+      "scourge": [
+        "Ranger",
+        "Rogue",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger",
+        "Ranger"
+      ]
+    },
+    "critical": [
+      "Search",
+      "Spot",
+      "Disable Device",
+      "Use Magic Device"
+    ],
+    "additional": [
+      "Spellcraft",
+      "Open Lock",
+      "Tumble"
+    ],
+    "spellcraft_final_purchased": 11,
+    "spellcraft_literal_max_option": 11.5,
+    "secondary_targets": {
+      "Jump": 10,
+      "Listen": 13
+    },
+    "residual_choices": [
+      "Heal",
+      "Balance"
+    ],
+    "catchup": "After critical skills and Spellcraft, bring the lower of Open Lock/Tumble up first, Open Lock first on ties.",
+    "fighter_exception": "Keep previous past-life priorities; no new compromise selected."
+  },
+  "dp_extension": {
+    "77": [
+      "f-sonata"
+    ],
+    "78": [
+      "f-sonata"
+    ],
+    "79": [
+      "f-sonata"
+    ],
+    "80": [
+      "f-pianissimo"
+    ],
+    "81": [
+      "f-jack"
+    ],
+    "82": [
+      "f-music"
+    ],
+    "83": [
+      "f-music"
+    ],
+    "84": [
+      "f-core4"
+    ],
+    "85": [
+      "f-ballads"
+    ],
+    "86": [
+      "f-ballads"
+    ],
+    "87": [
+      "f-ballads"
+    ],
+    "88": [],
+    "89": [
+      "f-resonance"
+    ],
+    "90": [
+      "f-rhythm"
+    ],
+    "91": [
+      "z-lithe"
+    ]
+  },
+  "generator_sha256": "53befe9bac8ab266af8ed87041662732d403469c0f0b126b82fdb99bd032c0e0",
+  "pdf_sha256": "770e678378aed09440f8716d04c9e514e4cb8483cfc1753f158cb25ceeedc596",
+  "pages": 3,
+  "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/"
+}

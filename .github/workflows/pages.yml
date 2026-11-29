@@ -18,6 +18,12 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Install field-guide PDF checks
+        run: python3 -m pip install -r tools/requirements-field-guide.txt
+      - name: Verify release before upload
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/check_field_guide.py
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/check_pages_release.py
       - uses: actions/configure-pages@v5
         with:
           enablement: true
@@ -25,6 +31,10 @@ jobs:
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: .
+      - name: Recheck release immediately before deployment
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/check_field_guide.py
+          PYTHONDONTWRITEBYTECODE=1 python3 tools/check_pages_release.py
       - id: deployment
         uses: actions/deploy-pages@v4
         with:

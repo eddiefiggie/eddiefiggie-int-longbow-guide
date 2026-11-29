@@ -1,0 +1,59 @@
+"""Required content/version gate for the downloadable endgame reference."""
+from pathlib import Path
+from hashlib import sha256
+import json,re,ast
+from collections import Counter
+from pypdf import PdfReader
+from field_guide_data import collect
+ROOT=Path(__file__).resolve().parents[1]
+def normal(text):
+    return re.sub(r'\s+',' ',text).replace('’',"'").strip()
+def check(root=ROOT):
+    m=json.loads((root/'field-guide-manifest.json').read_text());facts=collect(root)
+    for k,v in facts.items():assert m[k]==v, ('Stale PDF fact/source',k)
+    assert m['generator_sha256']==sha256((root/'tools/build_field_guide.py').read_bytes()).hexdigest(),'Stale PDF generator'
+    raw=(root/'field-guide.pdf').read_bytes()
+    assert m['pdf_sha256']==sha256(raw).hexdigest(),'PDF bytes differ from checked output'
+    pdf=PdfReader(root/'field-guide.pdf');assert len(pdf.pages)==3,'Field guide must have three pages'
+    text=normal(' '.join(p.extract_text() or '' for p in pdf.pages))
+    assert m['build'] in text and m['build'] in str(pdf.metadata),'PDF version'
+    for row in facts['heroic_feats']+facts['epic_feats']:
+        assert normal(row[1]) in text,('PDF feat',row)
+    for tree,nodes in facts['trees'].items():
+        for node in nodes:
+            label=node['name']+(' '+str(node['selected'])+'/'+str(node['max_ranks']) if node['max_ranks']>1 else '')
+            assert normal(label) in text,('PDF selected node/ranks',tree,label)
+    for route in ('main','scourge'):
+        counts=Counter(facts['skills']['routes'][route])
+        for cls,amount in counts.items():assert f'{cls} {amount}' in text,('PDF class split',route,cls,amount)
+    for item in facts['items']:
+        assert normal(item['id']) in text,('PDF item',item['id'])
+        for sock in item['sockets']:
+            assert normal(sock['fill'].replace('(Legendary)','(Leg.)')) in text,('PDF socket',sock)
+    totals=facts['totals']
+    labels={'Ranged Power':'RP ', 'Doubleshot':'DS ', 'Intelligence':'INT +', 'Constitution':'CON +', 'Wisdom':'WIS +', 'Deadly':'Deadly ', 'Seeker':'Seeker ', 'Armor-Piercing':'Armor-Piercing ', 'Accuracy':'Accuracy ', 'Sneak Attack Dice':'Sneak dice +', 'Imbue Dice':'Imbue dice +', 'Spot':'Spot +', 'Spellcraft':'Spellcraft +', 'Physical Sheltering':'PRR ', 'Magical Sheltering':'MRR ', 'Fortification':'Fortification ', 'Dodge':'Dodge ', 'Healing Amplification':'HA '}
+    for affix,label in labels.items():assert label+str(totals[affix]) in text,('PDF total',affix)
+    code=ast.parse((root/'tools/build_field_guide.py').read_text())
+    crafts=next(ast.literal_eval(n.value) for n in code.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='crafts' for t in n.targets))
+    for item in facts['items']:
+        if item['id'] in crafts:
+            for line in crafts[item['id']].split('<br/>'):assert normal(line) in text,('PDF craft',item['id'],line)
+    for host in ('Bow','Artifact'):
+        groups={}
+        for f in facts['filigrees']:
+            if f['host']==host:
+                name,value=f['name'].split(': ',1);groups.setdefault(name,[]).append(value)
+        for name,values in groups.items():
+            assert normal(name+': '+'; '.join(values)) in text,('PDF filigrees',host,name)
+    assert '11 effective trained' in text and 'optional 11.5 purchased' in text,'PDF skill cap distinction'
+    assert 'CON 16*' in text and '32 points spent, 4 flexible' in text,'PDF CON point buy'
+    assert 'R10 field experience' in text and 'Repeat first-time Reaper XP' in text,'PDF purpose'
+    for page in pdf.pages[1:]:
+        links=[a.get_object().get('/A',{}).get('/URI') for a in page.get('/Annots',[])]
+        assert m['return_url'] in links,'Missing PDF return link'
+    html=(root/'index.html').read_text()
+    assert re.search(r'<a href="field-guide.pdf" download>Download Field Guide \(PDF\)</a>',html),'Download button'
+    assert html.index('Download Field Guide')<html.index('id="the-build-in-one-page"'),'Button must follow title'
+    return True
+if __name__=='__main__':
+    check();print('Three-page PDF source/content/version/link gate passed.')
