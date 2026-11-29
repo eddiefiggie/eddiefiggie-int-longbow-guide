@@ -23,11 +23,14 @@ def validate(html):
     html = re.sub(r'<!--.*?-->', '', html, flags=re.S)
     row = next(r for r in re.findall(r'<tr>.*?</tr>', html, re.S)
                if r.startswith('<tr><td><a href="#heroic-feats">Heroic feats</a>'))
-    assert 'Point Blank Shot 1, Precision 3, Insightful Reflexes 6, Improved Critical: Ranged 9.' in row
-    assert 'For levels 12–18, follow the <a href="#heroic-feats">full-BAB and 3/4-BAB schedules</a>' in row
-    assert '<a href="#aasimar-scourge-feats">Aasimar Scourge has a separate schedule and class grant</a>' in row
-    assert 'See those instructions for the selected order and optional alternative.' in row
-    assert 'Improved Precise Shot 12' not in row, 'no unconditional late schedule'
+    for choice in ('1 Point Blank Shot; 3 Precision; 6 Insightful Reflexes; 9 Improved Critical: Ranged',
+                   '12 Improved Precise Shot; 15 Weapon Finesse; 18 Weapon Focus: Ranged',
+                   '<a href="#heroic-feats">3/4-BAB past-life class</a>, swap 12 and 15',
+                   'the main racial-life route keeps the order above',
+                   '<a href="#aasimar-scourge-feats">Scourge:</a>',
+                   '12 Weapon Finesse, 15 Weapon Focus, 18 Power Critical',
+                   'Ranger grants Improved Precise Shot at character 12'):
+        assert choice in row, choice
     target = '<p id="aasimar-scourge-feats"><strong>Aasimar Scourge lives, feat by feat.</strong>'
     assert html.count('id="aasimar-scourge-feats"') == 1 and target in html
     # Routing above is checked on actual current content. Only the historical
@@ -57,11 +60,11 @@ class FeatSummaryRoutingTests(unittest.TestCase):
     def test_negative_controls(self):
         html = (ROOT/'index.html').read_text()
         mutations = [
-            ('full-BAB and 3/4-BAB schedules', 'full-BAB schedule'),
+            ('3/4-BAB past-life class</a>, swap 12 and 15', '3/4-BAB past-life class</a>, keep the same picks'),
             ('href="#aasimar-scourge-feats"', 'href="#heroic-feats"'),
             ('id="aasimar-scourge-feats"', 'id="wrong-target"'),
-            ('separate schedule and class grant', 'same schedule'),
-            ('selected order and optional alternative', 'selected order'),
+            ('Ranger grants Improved Precise Shot at character 12', 'Select Improved Precise Shot at character 12'),
+            ('12 Weapon Finesse, 15 Weapon Focus, 18 Power Critical', '12 Weapon Focus, 15 Weapon Finesse, 18 Power Critical'),
             ('<td><strong>Improved Precise Shot</strong></td><td>Weapon Finesse</td>', '<td>Weapon Finesse</td><td>Weapon Finesse</td>'),
             ('<td><strong>Weapon Finesse</strong></td><td><strong>Improved Precise Shot</strong></td>', '<td><strong>Weapon Finesse</strong></td><td>Weapon Finesse</td>'),
             ('<td><strong>Power Critical</strong></td>', '<td>Weapon Focus: Ranged</td>'),

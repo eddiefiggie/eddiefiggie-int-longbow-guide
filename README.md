@@ -1,5 +1,7 @@
 # INT Longbow Guide
 
+Prepared next candidate **11-29-26.10** puts the actionable build recipe first, adds the approved three-page [Field Guide](field-guide.pdf), and links concrete Favored Enemy recommendations to the grant/stacking reference. CON 16 is the practical 36-point target; purchases and gear remain unchanged. This is preparation on the .9 candidate, not a deployment receipt. See [preservation and source ledger](docs/knowledge-base/READER-RECIPE-2026-11-29.md).
+
 Candidate **11-29-26.9** synchronizes main/Scourge trained skill targets, with legal catch-up, corrected creation/tome timing and a separate Fighter past-life exception. Run `python3 tools/build_skill_schedule.py` to regenerate the schedules. See [source receipts](evidence/skill-sync-sources-2026-11-29.json). No class split, feat, AP/DP or gear changes.
 
 Published **11-29-26.8** clarified weapon damage versus Spell Power rubies; its snapshot is preserved. This candidate reconciles the separate skill work with that release.
@@ -62,11 +64,11 @@ Build **11-28-26.1** replaces the endgame selection and updates the selected enh
 
 ## Updating
 
-Edit `index.html` and set its displayed build to `MM-DD-YY.x` (x = iteration that day). The current selected recipe, priorities and one-page summary are generated: update their shared selection record and provenance deliberately, then run `python3 tools/build_wisdom_loadout.py`; do not hand-edit those marker blocks. Reconcile the selected evidence ledger without upgrading unsupported claims, then run `python3 tools/build_stacking_audit.py`. Regenerate the print reference with `python3 tools/build_crafting_sheet.py`, then run `python3 tools/build_snapshot.py` to create the matching new file in `versions/`, with relative image, evidence and print links rebased. Do not byte-copy the index or overwrite an existing published snapshot. Run the checks before committing. GitHub Pages serves `main` from the repo root; a local update or PR is not a deployment.
+Edit `index.html` and set its displayed build to `MM-DD-YY.x` (x = iteration that day). The current selected recipe, priorities and one-page summary are generated: update their shared selection record and provenance deliberately, then run `python3 tools/build_wisdom_loadout.py`; do not hand-edit those marker blocks. Reconcile the selected evidence ledger without upgrading unsupported claims, then run `python3 tools/build_stacking_audit.py`. Regenerate the print reference with `python3 tools/build_crafting_sheet.py`, then run `python3 tools/build_snapshot.py` to create the matching new file in `versions/`, with relative image, evidence and print links rebased. Do not byte-copy the index or overwrite an existing published snapshot. Regenerate `field-guide.pdf` with `python3 tools/build_field_guide.py`, then run `python3 tools/check_field_guide.py` and the Pacific-date gate `python3 tools/check_release_stamp.py --base-ref <previous-main-sha>`. Install PDF dependencies from `tools/requirements-field-guide.txt`. Review all three pages; version matching alone does not establish content consistency. Run the checks before committing. GitHub Pages serves `main` from the repo root; a local update or PR is not a deployment.
 
 ## Testing
 
-From the repository root, run `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tools -p 'test_*.py' -v` (Python standard library; Node.js is also required for the purchase-checkoff JavaScript execution tests).
+From the repository root, run `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tools -p 'test_*.py' -v` (install `tools/requirements-field-guide.txt` for PDF checks; Node.js is also required for the purchase-checkoff JavaScript execution tests).
 
 The [Guide checks workflow](.github/workflows/guide-checks.yml) runs that same discovery command on pull requests, including drafts. It automates the existing internal regression and structural checks; passing them does not certify game mechanics. The workflow uses read-only repository access and does not persist checkout credentials. Pages deployment and branch-protection settings are unchanged.
 

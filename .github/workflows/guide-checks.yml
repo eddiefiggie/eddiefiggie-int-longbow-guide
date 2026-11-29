@@ -14,6 +14,15 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Install field-guide PDF checks
+        run: python3 -m pip install -r tools/requirements-field-guide.txt
+      - name: Check Pacific release stamp
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: PYTHONDONTWRITEBYTECODE=1 python3 tools/check_release_stamp.py --base-ref "$BASE_SHA"
+      - name: Check field-guide content and version
+        run: PYTHONDONTWRITEBYTECODE=1 python3 tools/check_field_guide.py
       - name: Check independently reviewed tree sources and purchase legality
         run: PYTHONDONTWRITEBYTECODE=1 python3 tools/check_tree_sources.py
       - name: Run the full internal test suite

@@ -42,7 +42,7 @@ class HybridRecipeTests(unittest.TestCase):
             with self.assertRaises(ValueError):render_filigrees(d)
     def test_alignment_and_source_scope_visible(self):
         text=render_recipe(load())+limits(load())
-        for required in ['one negative level','no quiver','not been verified in game','procurement','Permanent']:
+        for required in ['one negative level','no quiver','irreversible steps','procurement','Permanent']:
             self.assertIn(required,text)
 
 if __name__=='__main__':unittest.main()

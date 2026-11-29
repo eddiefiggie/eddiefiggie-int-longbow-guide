@@ -162,7 +162,7 @@ def check_outputs(ref):
  require(dr(html)==html,'guide','destiny generated figures')
  require(dp(ref)==(ROOT/'destiny-planner.html').read_text(),'destiny planner','generated source')
  require(fp(fl())==(ROOT/'fatesinger-planner.html').read_text(),'Fatesinger planner','generated source')
- for text in ('<td>Tier 1</td><td>Strategic Combat I','<td>Tier 3</td><td>Strategic Combat II','Core 3 is Agent of Good II','Protection from Evil and Good 1/3','Favored Defense 1/3','don’t pick Evil Outsider','+3% dodge bypass and fortification bypass'):
+ for text in ('<td>Tier 1</td><td>Strategic Combat I','<td>Tier 3</td><td>Strategic Combat II','Core 3 is Agent of Good II','Protection from Evil and Good 1/3','Favored Defense 1/3','Avoid spending Ranger choices on those same types','+3% dodge bypass and fortification bypass'):
   require(text in html,'guide',text)
  require('Core 3 Strategic Combat' not in html,'guide','false Harper core label')
  manifest=json.loads((ROOT/'evidence/tree-image-sources.json').read_text())

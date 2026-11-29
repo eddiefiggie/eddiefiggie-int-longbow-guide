@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def plain(s):return unescape(re.sub('<[^>]+>','',s))
 def rows(s):
  section=s[s.index('id="the-sequence"'):]
- table=next(t for t in re.findall(r'<table\b.*?</table>',section,re.S) if '<th>Trips</th>' in t)
+ table=next(t for t in re.findall(r'<table\b.*?</table>',section,re.S) if ('<th>Lives</th>' in t or '<th>Trips</th>' in t))
  return [re.findall(r'<td>(.*?)</td>',r,re.S) for r in re.findall(r'<tr>.*?</tr>',table,re.S)[1:]]
 def count_route(s):
  total=dict(trips=0,iconic=0,heroic=0,classes=0,racial=0,epic=0)
@@ -26,10 +26,11 @@ def count_route(s):
  return total
 def validate(s):
  assert count_route(s)==dict(trips=45,iconic=27,heroic=18,classes=37,racial=8,epic=18,rewards=90)
- assert 'The journey: 45 trips, 90 past lives' in s
- assert '37 class lives, 27 iconic lives, 8 racial lives, 18 epic lives (90 total)' in s
- assert 'trip 25 (the seven one-off class lives complete)' in s
- assert 'trips 19–25 alone do not establish it' in s
+ assert '45 lives played / 90 past-life rewards plan' in s
+ assert 'The journey: 45 lives played, 90 past-life rewards' in s
+ assert '37 class, 27 iconic, 8 racial and 18 epic past-life rewards (90 total)' in s
+ assert 'life 25 (the seven one-off class lives complete)' in s
+ assert 'lives 19–25 alone do not establish it' in s
  assert 'the seven one-off class lives sit between Tier A and Tier B' in s
  assert 'Completionist' not in plain(rows(s)[6][5]),'unsupported block-7 reward'
  for stale in ('89 past lives','89 lives','36 class lives','Completionist at 25','Completionist at trip 25','trip 25 (Completionist)','one-off Completionist lives'):
@@ -42,5 +43,5 @@ class JourneyCounts(unittest.TestCase):
   for a,b in zip(current,prior):self.assertEqual(a[:5],b[:5])
  def test_wrong_counts_and_milestone_fail(self):
   s=(ROOT/'index.html').read_text()
-  for old,new in [('90 lives','89 lives'),('seven one-off class lives by 25','Completionist at 25'),('90 past lives','89 past lives'),('37 class lives','36 class lives'),('trip 25 (the seven one-off class lives complete)','trip 25 (Completionist)'),('trips 19–25 alone do not establish it','unlocked at trip 25'),('the seven one-off class lives sit','the seven one-off Completionist lives sit'),('Heroic race x4, Iconic x3','Heroic race x3, Iconic x4')]:
+  for old,new in [('90 past-life rewards','89 past-life rewards'),('45 lives played / 90 past-life rewards plan','45 lives played / 89 past-life rewards plan'),('45 lives played','44 lives played'),('37 class,','36 class,'),('life 25 (the seven one-off class lives complete)','trip 25 (Completionist)'),('lives 19–25 alone do not establish it','unlocked at trip 25'),('the seven one-off class lives sit','the seven one-off Completionist lives sit'),('Heroic race x4, Iconic x3','Heroic race x3, Iconic x4')]:
    with self.subTest(old=old),self.assertRaises(AssertionError):validate(s.replace(old,new))

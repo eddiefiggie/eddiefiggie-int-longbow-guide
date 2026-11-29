@@ -64,13 +64,14 @@ class SkillSync(unittest.TestCase):
    with self.subTest(kind=kind),self.assertRaises(AssertionError):validate(r,s['routes']['scourge'])
  def test_current_guide_generated_schedule_and_reader_claims(self):
   text=(ROOT/'index.html').read_text();self.assertEqual(build(text),text);self.assertIn(render(),text)
-  for claim in ['48 points on Rogue or 40 on Ranger','11.5 purchased ranks still give only +11','25 points short','15 short with Human','No new Fighter tradeoff','Heal and Balance use leftover points','build 11-29-26.9']:
+  for claim in ['48 points on Rogue or 40 on Ranger','11.5 purchased ranks still give only +11','25 points short','15 short with Human','No new Fighter tradeoff','Heal and Balance use leftover points','build 11-29-26.10']:
    self.assertIn(claim,text)
   for stale in ['52 at the build’s Intelligence 20','<tr><td>Open Lock</td><td>Whatever is left','Tumble to 10 trained ranks for the third charge (20 on Rogue lives)']:
    self.assertNotIn(stale,text)
  def test_historical_records_and_unrelated_selected_content_unchanged(self):
   protected=json.loads((ROOT/'tools/fixtures/skill-sync/protected.json').read_text())
-  for name,digest in protected.items():self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),digest,name)
+  from reader_preservation import predecessor
+  for name,digest in protected.items():self.assertEqual(hashlib.sha256(predecessor((ROOT/name).read_bytes(),name)).hexdigest(),digest,name)
   from skill_integration import predecessor
   current=predecessor((ROOT/'index.html').read_bytes(),target='skills').decode();d=json.loads((ROOT/'tools/fixtures/skill-sync/preservation.json').read_text());old=predecessor_html(current)
   self.assertEqual(hashlib.sha256(current.encode()).hexdigest(),d['after_sha256']);self.assertEqual(hashlib.sha256(old.encode()).hexdigest(),d['before_sha256'])

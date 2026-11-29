@@ -1,0 +1,43 @@
+"""Preparation only: derive PDF tree and gear facts from maintained Guide inputs."""
+from collections import Counter
+from hashlib import sha256
+from pathlib import Path
+import json,sys,re
+from html import unescape
+
+def collect(root):
+    def read(path):return json.loads((root/path).read_text())
+    paths=['tools/fixtures/wisdom-loadout/selection.json','tools/fixtures/dps-enhancements/selection.json','tools/fixtures/tree-source-review/reference.json','tools/fixtures/tree-source-review/destiny-purchases.json','tools/fixtures/skill-sync/selection.json']
+    gear,ap,ref,dp,skills=[read(p) for p in paths]
+    trees={}
+    counts=Counter(k for row in ap['paths']['ordinary'] for k in row)
+    for key,n in counts.items():
+        p=ap['catalog'][key]
+        trees.setdefault(p['tree'],[]).append({'id':key,'name':p['label'],'tier':p['tier'],'selected':n,'max_ranks':p['max_ranks'],'cost':sum(p.get('rank_costs',[p['cost']]*p['max_ranks'])[:n])})
+    counts=Counter()
+    for keys in dp['baseline'].values():
+        for key in keys:
+            counts[key.lstrip('-')]+= -1 if key.startswith('-') else 1
+    for key,n in counts.items():
+        if not n:continue
+        p=ref['nodes'][key];name=p['name']+(': '+p['selector'] if p.get('selector') else '')
+        trees.setdefault(p['tree'],[]).append({'id':key,'name':name,'tier':p['tier'],'selected':n,'max_ranks':p['max_ranks'],'cost':sum(p['rank_costs'][:n])})
+    catalog_path='evidence/hybrid-component-transfer-2026-11-28.json'
+    catalog=read(catalog_path)['catalog_rows']
+    filigrees=[{'host':'Bow' if row['host'].startswith('Bow') else 'Artifact','name':row['component'].split(']')[0][1:]} for row in catalog if row['category']=='Filigree']
+    paths.append(catalog_path)
+    html=(root/'index.html').read_text()
+    stamp=re.search(r'class="build-date">build ([^<]+)',html)[1]
+    def table_rows(anchor):
+        tail=html[html.index('id="'+anchor+'"'):]
+        table=re.search(r'<table\b.*?</table>',tail,re.S)[0]
+        rows=[]
+        for row in re.findall(r'<tr>.*?</tr>',table,re.S):
+            cols=[unescape(re.sub(r'<[^>]+>','',v)).strip() for v in re.findall(r'<td[^>]*>(.*?)</td>',row,re.S)]
+            if cols:rows.append(cols)
+        return rows
+    heroic=table_rows('heroic-feats')
+    epic=table_rows('epic-and-legendary-feats')
+    return {'filigrees':filigrees,'heroic_feats':[v[:3] for v in heroic], 'epic_feats':[v[:2] for v in epic], 'build':stamp,'sources':{p:sha256((root/p).read_bytes()).hexdigest() for p in paths},'items':gear['items'],'totals':gear['reported_totals'],'trees':trees,'skills':skills,'dp_extension':dp['extension']}
+if __name__=='__main__':
+    print(json.dumps(collect(Path(sys.argv[1])),indent=2))

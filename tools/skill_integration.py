@@ -8,6 +8,8 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 
 def predecessor(raw, target='published', path='index.html'):
+    from reader_preservation import predecessor as before_reader
+    raw = before_reader(raw, path)
     if b'class="build-date">build 11-29-26.9<' not in raw and not (path == 'heroic-crafting-print.html' and b'build 11-29-26.9' in raw):
         return raw
     d = json.loads((ROOT/'tools/fixtures/skill-sync/integration.json').read_text())['targets'][target][path]
