@@ -3,20 +3,20 @@
     "0": "Each core +5 Ranged Power and +15 HP; Vision: Ghost Touch, 5% dodge and fortification bypass; Fey Countenance: +2 damage with ranged weapons and +1 save vs spells per Favored Enemy feat",
     "1": "Prism is the mantle: ranged attacks have a 15% chance of 7d77 random-type damage at 200% Ranged Power; +3 luck to saves and skills; +6 Listen/Search/Spot",
     "2": "Reported 15% Sonic proc at 200% Ranged Power, with rank-3 bonus-imbue thresholds and a conditional silence effect; +6% Doubleshot; Favored Enemy: Fey; Greater Vigor (gate filler)",
-    "3": "7% chance of a random effect; +5% Doubleshot with Watchful Eye (<a href=\"#pierce-deception-source-note\">grant timing under review</a>); Hunt\u2019s End: +250% damage and +20 threat range, described as an automatic critical, 9-second cooldown; this wording does not establish a bypass of every hit or critical-negation check",
+    "3": "7% chance of a random effect; +5% Doubleshot with Watchful Eye (<a href=\"#watchful-eye-current\">activation caveat</a>); Hunt\u2019s End: +250% damage and +20 threat range, described as an automatic critical, 9-second cooldown; this wording does not establish a bypass of every hit or critical-negation check",
     "4": "+10% damage vs helpless; -1 saves/AC and -2% fortification per hit, 10 stacks; -30% threat; +3 bonus imbue dice",
     "5": "7% chance to paralyse living non-bosses (helpless); +1 multiplier on 19-20 with ranged weapons; BAB equal to character level and always in Point Blank range; +30 Ranged Power, no IPS penalty and Cold/Light procs for 30 seconds"
   },
   "Shadowdancer": {
     "0": "Each core +5 Ranged Power, +1 sneak die, +15 HP; Dimension Door SLA; Evasion upgraded to Improved Evasion; +3% dodge bypass and fortification bypass",
-    "1": "+1 Reflex; -30% threat and Nightshield. <strong>Trapper:</strong> Technician 1 in place of Stealthy 1 (note below)",
+    "1": "+2 Search, Spot, Disable Device and Open Lock; -30% threat and Nightshield. Stealthy 1 is the optional Reflex alternative (note below).",
     "2": "+3 sneak dice; +4 Reflex, AC and light-armor Max Dex Bonus; AoE ranged strike with +30% damage, +2 multiplier, +3 threat range; Shadow Loss curse only if the struck opponent fails its Fortitude save",
     "3": "15% fortification bypass; +5% Doubleshot and Doublestrike; 1d6 untyped per sneak die on hit for 10 seconds after the epic strike",
-    "4": "+3 to hit, immunity to Silence and Blindness; natural 20s apply Darkness (-3 PRR/MRR/SR per stack) and +1 sneak die"
+    "4": "+3 to hit, immunity to Silence, Quell and Blindness; natural 20s apply Darkness (-3 PRR/MRR/SR per stack) and +1 sneak die"
   },
   "Fatesinger": {
     "0": "Each core +5 Ranged Power and +15 HP; Magical Training; +1 all abilities and saves",
-    "1": "Single-target strike with +30% damage, +4 threat range, 2d10 Sonic per level at 200% Ranged Power, stun on critical; 20% chance per hit to stack +10% Sonic vulnerability and -5 AC (3 stacks). Music supplies +6 Universal Spell Power. Harmonic Resonance is one 2-point purchase (\u201cEDP Cost: 2, Ranks: 1\u201d)",
+    "1": "Single-target strike with +30% damage, +4 threat range, 2d10 Sonic per level at 200% Ranged Power, stun on critical; 20% chance per hit to stack +10% Sonic vulnerability and -5 AC (3 stacks). Jack supplies +2 all skills, including Spellcraft, Perform, trapping and UMD. Harmonic Resonance is one 2-point purchase (\u201cEDP Cost: 2, Ranks: 1\u201d)",
     "2": "-25% threat; +10 Positive Spell Power",
     "3": "Rank 3 doubles the Sonic damage of this tree\u2019s epic strikes"
   }

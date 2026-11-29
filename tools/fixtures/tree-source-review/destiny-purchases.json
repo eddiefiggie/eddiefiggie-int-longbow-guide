@@ -35,8 +35,8 @@
       "f-core2"
     ],
     "25": [
-      "f-music",
-      "f-music",
+      "f-jack",
+      "f-jack",
       "f-pianissimo",
       "f-pianissimo"
     ],
@@ -59,7 +59,7 @@
       "z-core1"
     ],
     "29": [
-      "z-stealth",
+      "z-technician",
       "z-cover",
       "z-cover",
       "z-cover"
@@ -121,10 +121,10 @@
       "f-jack"
     ],
     "82": [
-      "f-jack"
+      "f-music"
     ],
     "83": [
-      "f-jack"
+      "f-music"
     ],
     "84": [
       "f-core4"

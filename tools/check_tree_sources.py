@@ -99,11 +99,11 @@ def check_enhancements(data,ref):
    for key in row:require(key in data['catalog'] and key in ref['nodes'],key,'selected node missing in '+path)
  from build_enhancement_plan import validate
  for path in data['paths']:validate(data,path)
-def simulate_destinies(plan,ref,trapper=False):
+def simulate_destinies(plan,ref,reflex_alternative=False):
  counts=Counter();spent=Counter();bank=0;result=[]
  def buy(key,level):
   nonlocal bank
-  if trapper and key=='z-stealth':key='z-technician'
+  if reflex_alternative and key=='z-technician':key='z-stealth'
   remove=key.startswith('-');key=key.lstrip('-');p=ref['nodes'][key];tree=p['tree']
   if remove:
    require(counts[key]>0,key,'refund unowned');counts[key]-=1;cost=p['rank_costs'][counts[key]];spent[tree]-=cost;bank+=cost;return
@@ -143,9 +143,9 @@ EXPECTED_CAPTURES={
  'img/dws-rank-clarification.png':'#tree-dws',
  'img/harper-tier-clarification.png':'#tree-harper',
  'img/aa-current-tree.png':'#tree-aa',
- 'img/current-shiradi-tree.png':'#tree-shiradi',
- 'img/current-shadowdancer-tree.png':'#tree-shadowdancer',
- 'img/current-fatesinger-tree.png':'#tree-fatesinger',
+ 'img/11-29-26.4-shiradi-tree.png':'#tree-shiradi',
+ 'img/11-29-26.4-shadowdancer-tree.png':'#tree-shadowdancer',
+ 'img/11-29-26.4-fatesinger-tree.png':'#tree-fatesinger',
 }
 def check_capture_inventory(manifest):
  require(set(manifest)==set(EXPECTED_CAPTURES),'capture manifest','exact seven current images',sorted(manifest),sorted(EXPECTED_CAPTURES))

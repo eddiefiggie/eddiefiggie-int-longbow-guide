@@ -926,3 +926,15 @@ The owner additionally requested rank/name/prerequisite checks for both AP and D
 Protection from Evil and Good is selected1/3, with rank costs1/1/2; no Command immunity is credited to rank1. Favored Defense is1/3. Called Shot selects Sniper Shot. Cut to the Soul supplies dodge bypass, not defensive Dodge. Fatesinger’s fourth core requires32, and the first core is Fate’s Repertoire. The R10 default trades the conditional Displacement proc for fixed+4 trap saves; the lower-skull/leveling swap remains documented, with the conflicting Reaper bypass claims unresolved. The exact checks, candidate SHA, source limitations and hosted result belong in the PR; this record does not assert that CI has passed.
 
 The complete Fatesinger retained text is `tools/fixtures/endgame-evidence/retained/Fatesinger.saved.json`, revision726700. It supplies tier headings and explicit prerequisite rows missing from the initial relay. The source gate binds all seven trees to immutable retained captures and records the root’s current rechecks separately. See `evidence/tree-review-2026-11-29.json` for task-reported startup, authorization scope and limitations.
+
+## 2026-11-29 — Quarry damage note (.4 candidate)
+
+Root relayed a current direct internal-Chrome Horizon Walker Wiki observation: Corner’s +40% damage and Banish’s Ranged-Power-scaled Force damage do not depend on Listen. The new note separates those from save-dependent immobilization/banishment, the no-save vorpal stun and boss control immunity. No skill or purchase changes. Source and exact unchanged history/map/input hashes: `evidence/quarry-note-2026-11-29.json`. Existing .3 captures remain accurate and retain their original provenance. Validation results are recorded in the draft PR, not assumed here.
+
+The same .4 note revision highlights Stealthy’s rank-3 sneak die and distinguishes Increased Empathy’s Positive Spell Power, Diplomacy and Wild Empathy uses from spell points/elemental DPS, using root’s current direct Chrome DWS observation. Stealthy3 remains selected.
+
+## Consolidated .4 — destiny planning and CI duration
+
+The owner approved Technician1 at29 instead of Shadowdancer Stealthy1, preserving the Reflex alternative and all other purchases. Both complete76–91 sequences are source-checked. Concise Stay Loud, Vision, blindness-immunity, Watchful Eye and Darkest Luck notes use root’s direct Chrome receipts, with activation/bug limitations retained. Gear and feat selections remain unchanged. Current destiny images have new .4 filenames; old images and snapshots are preserved. See `evidence/destiny-planning-2026-11-29.json`. The only workflow change raises15 minutes to25 after two near-end timeouts; all checks remain required. Actual final durations belong to the PR validation record.
+
+The owner also approved Music2→Jack2 at25, Jack3 at81 and Music1/2 at82/83. All other Fatesinger purchases and the91-point final vector remain unchanged. The small matching-SP trade is illustrative raw arithmetic, not DPS certification.
