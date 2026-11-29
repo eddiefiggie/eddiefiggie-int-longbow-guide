@@ -11,11 +11,18 @@ def normal(text):
 def check_selected_rows(text,facts):
     for row in facts['heroic_feats']+facts['epic_feats']:
         assert normal(row[0]+' '+row[1]) in text,('PDF feat level/pick',row)
-    for tree,nodes in facts['trees'].items():
-        for n in nodes:
+    # Tree headings delimit each set of rows in PDF reading order.
+    ordered=[('HW','Horizon Walker','AP'),('DWS','Deepwood Stalker','AP'),('Harper','Harper Agent','AP'),('AA','Arcane Archer','AP'),('Shiradi','Shiradi','DP'),('Shadowdancer','Shadowdancer','DP'),('Fatesinger','Fatesinger','DP')]
+    headings=[name+' · '+str(sum(n['cost'] for n in facts['trees'][tree]))+' '+unit for tree,name,unit in ordered]
+    for idx,(tree,_,_) in enumerate(ordered):
+        assert headings[idx] in text,('PDF tree budget heading',headings[idx])
+        start=text.index(headings[idx])
+        end=text.index(headings[idx+1],start) if idx+1<len(headings) else text.index('Read the table',start)
+        block=text[start:end]
+        for n in facts['trees'][tree]:
             tier='C' if n['tier'] in ('Core',0) else str(n['tier'])
             label=' '.join([tier,n['name'],str(n['selected'])+'/'+str(n['max_ranks']),str(n['cost'])])
-            assert normal(label) in text,('PDF selected tier/name/rank/cost',tree,label)
+            assert normal(label) in block,('PDF selected tree/tier/name/rank/cost',tree,label)
     # Bind fills to their host row, not merely somewhere on the page.
     order=['Main Hand','Armor','Helmet','Goggles','Necklace','Trinket','Cloak','Belt','Bracers','Gloves','Boots','Ring']
     items=sorted(facts['items'],key=lambda i:order.index(i['slot']))

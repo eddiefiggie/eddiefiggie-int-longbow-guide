@@ -20,7 +20,7 @@ class ScourgeFieldGuide(unittest.TestCase):
   self.assertEqual({t:sum(n['cost'] for n in ns) for t,ns in self.f['trees'].items()},{'HW':41,'DWS':12,'Harper':15,'AA':12,'Shiradi':35,'Shadowdancer':27,'Fatesinger':14})
   self.assertTrue(check_selected_rows(self.text,self.f))
  def test_wrong_level_rank_cost_tier_and_host_rejected(self):
-  mutations=[('12 Weapon Finesse','12 Improved Precise Shot'),('2 Protection from Evil and Good 1/3 1','2 Protection from Evil and Good 1/1 1'),('3 Strategic Combat II 1/1 2','C Strategic Combat II 1/1 2'),('1 Stealthy 3/3 3','1 Stealthy 3/3 2'),('Orange: Ruby of Acid (10d6) [36]','Orange: Ruby of Shock (10d6) [36]')]
+  mutations=[('Horizon Walker · 41 AP','Horizon Walker · 40 AP'),('12 Weapon Finesse','12 Improved Precise Shot'),('2 Protection from Evil and Good 1/3 1','2 Protection from Evil and Good 1/1 1'),('3 Strategic Combat II 1/1 2','C Strategic Combat II 1/1 2'),('1 Stealthy 3/3 3','1 Stealthy 3/3 2'),('Orange: Ruby of Acid (10d6) [36]','Orange: Ruby of Shock (10d6) [36]')]
   for old,new in mutations:
    self.assertIn(old,self.text)
    with self.subTest(old=old),self.assertRaises(AssertionError):check_selected_rows(self.text.replace(old,new,1),self.f)
