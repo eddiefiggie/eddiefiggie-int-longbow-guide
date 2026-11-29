@@ -20,7 +20,7 @@ def validate(html):
     for anchor in ('survivability-gear','doubleshot-at-cap','synergy-audit','current-gear-reconciliation'):
         assert anchor in byid, anchor
     text = norm(byid['current-gear-reconciliation'].text())
-    for phrase in ('Fortification 244%', '35 gear Doubleshot', 'Armor-Piercing 38',
+    for phrase in ('Fortification 244%', 'Selected gear 35', 'Armor-Piercing 38',
                    'Unbreakable Divinity’s Green socket', 'Orange Acid 10d6 and Purple Shock 10d6',
                    'INT33', 'Gear dice:', 'Deception18', 'Monolith 15 Artifact',
                    'does not establish proc uptime', 'Nearly Complete choices are permanent'):
@@ -46,7 +46,7 @@ class HybridCurrentProseTests(unittest.TestCase):
         html = (ROOT/'index.html').read_text()
         for before, after in (
             ('Fortification 244%', 'Fortification 240%'),
-            ('35 gear Doubleshot', '36 gear Doubleshot'),
+            ('<td>Selected gear</td><td>35</td>', '<td>Selected gear</td><td>36</td>'),
             ('Armor-Piercing 38', 'Armor-Piercing 46'),
             ('Unbreakable Divinity’s Green socket', 'Reflection armor’s Green socket'),
             ('Orange Acid 10d6 and Purple Shock 10d6', 'Orange Treatise and Purple Combustion'),
