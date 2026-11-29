@@ -85,3 +85,18 @@ class SkillSync(unittest.TestCase):
    self.assertIn(phrase,note)
   self.assertIn('Orange: Ruby of Acid (10d6); Purple: Ruby of Shock (10d6)',text)
   self.assertEqual(sources()['additional_ruby_receipt']['revisions']['Arcane_Archer_enhancements'],730899)
+
+ def test_current_skill_explanations_reject_stale_priorities(self):
+  text=(ROOT/'index.html').read_text()
+  required=['Main/Scourge: max Search, Spot, Disable Device, UMD, Open Lock and Tumble','48 points on Rogue or 40 on Ranger','11.5 purchased ranks still give only +11','Scourge cannot train Disable Device or Open Lock at Ranger 1','Open Lock and Tumble are 2','reaching full ranks at 11','Neither has a fixed rank target or priority over the other','not banked points','No new Fighter tradeoff is selected here']
+  def check(s):
+   assert all(x in s for x in required),'selected skill guidance missing'
+   section=s[s.index('<h2 id="skills">'):s.index('<h2 id="enhancements-80-ap">')]
+   assert 'Bluff and Diplomacy not trained' not in section
+   assert 'nothing in the build uses them' not in section
+   assert build(s)==s,'generated rank schedules disagree'
+  check(text)
+  for phrase in required:
+   with self.subTest(phrase=phrase),self.assertRaises(AssertionError):check(text.replace(phrase,''))
+  for false in ['Bluff and Diplomacy not trained','nothing in the build uses them']:
+   with self.subTest(false=false),self.assertRaises(AssertionError):check(text.replace('<h2 id="skills">','<h2 id="skills">'+false))
