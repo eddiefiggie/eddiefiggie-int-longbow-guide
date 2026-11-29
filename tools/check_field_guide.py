@@ -49,8 +49,11 @@ def check(root=ROOT):
     assert 'CON 16*' in text and '32 points spent, 4 flexible' in text,'PDF CON point buy'
     assert 'R10 field experience' in text and 'Repeat first-time Reaper XP' in text,'PDF purpose'
     for page in pdf.pages[1:]:
+        assert 'View the full online guide ↗' in (page.extract_text() or ''),'Missing visible PDF return label'
         links=[a.get_object().get('/A',{}).get('/URI') for a in page.get('/Annots',[])]
         assert m['return_url'] in links,'Missing PDF return link'
+        targets=[a.get_object() for a in page.get('/Annots',[]) if a.get_object().get('/A',{}).get('/URI')==m['return_url']]
+        assert any(list(a['/Rect'])==[410,7,692,25] for a in targets),'PDF return button hit area'
     html=(root/'index.html').read_text()
     assert re.search(r'<a href="field-guide.pdf" download>Download Field Guide \(PDF\)</a>',html),'Download button'
     assert html.index('Download Field Guide')<html.index('id="the-build-in-one-page"'),'Button must follow title'

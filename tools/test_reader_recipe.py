@@ -4,7 +4,8 @@ from hashlib import sha256
 import json,re,unittest
 ROOT=Path(__file__).resolve().parents[1]
 def validate(s):
- assert s.index('id="the-build-in-one-page"')<s.index('<p class="cover">')<s.index('id="class-split"')
+ assert s.index('class="field-download"')<s.index('<p class="cover">')<s.index('id="the-build-in-one-page"')<s.index('id="class-split"')
+ assert re.search(r'<p class="cover">.*?</p>\s*<p class="caption">.*?</p>\s*<h2 id="the-build-in-one-page">',s,re.S)
  assert '<h2 id="the-build-in-one-page">How to Build INTiana</h2>' in s
  for phrase in ('INT 18, DEX 14 and aim for CON 16','16 + 6 + 10 = 32','leaving four flexible points','Racial adjustments come after point buy','every level-up into INT','Its R10 viability comes from player experience','PDF</a> is the endgame reference'):
   assert phrase in s,phrase
@@ -30,6 +31,10 @@ class ReaderRecipe(unittest.TestCase):
   s=(ROOT/'index.html').read_text();self.assertTrue(validate(s))
   for a,b in [('CON 16','CON 17'),('leaving four flexible points','leaving eight flexible points'),('<td>Undead</td><td>Lawful Outsider</td>','<td>Evil Outsider</td><td>Undead</td>'),('per acquired Favored Enemy feat when attacking a favored target','only from the feat naming that type'),('a flat +2 ranged weapon damage','+2 ranged weapon damage per Favored Enemy'),('another +1 per Favored Enemy feat','another +2 per Favored Enemy feat'),('reroll destroys upgrades','reroll preserves upgrades')]:
    with self.subTest(a=a),self.assertRaises(AssertionError):validate(s.replace(a,b))
+ def test_cover_before_recipe(self):
+  s=(ROOT/'index.html').read_text()
+  cover=re.search(r'<p class="cover">.*?</p>\n<p class="caption">.*?</p>\n',s,re.S)[0]
+  with self.assertRaises(AssertionError):validate(s.replace(cover,'')+cover)
  def test_free_grant_warning_must_be_at_picks(self):
   s=(ROOT/'index.html').read_text()
   note=re.search(r'<p class="note" id="favored-enemy-free-grants">.*?</p>',s,re.S)[0]

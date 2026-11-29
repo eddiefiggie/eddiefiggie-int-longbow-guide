@@ -1566,8 +1566,8 @@
       "z-lithe"
     ]
   },
-  "generator_sha256": "7634bc7cc5f1d81ec663745bc919c491569a2c706986199398145ef409a874af",
-  "pdf_sha256": "3dc5463b500e30b39e1fcfe833c48bd94ccc4788f8ef8c589c308656410328d1",
+  "generator_sha256": "1cb3b3f30484564a0db9b4f8bef8933b90b0bc57c7a1e1ecfbb8bee5225d3576",
+  "pdf_sha256": "a991ed7f576ad3e098f404f99817d1b540f7c05872ddf6f05b9bbe9e7ee00ec0",
   "pages": 3,
   "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/"
 }

@@ -35,9 +35,11 @@ def head(title,subtitle,page):
  rect(0,0,W,H,cream);rect(0,H-108,W,108,navy);rect(0,H-111,W,3,terr)
  c.setFillColor(gold);c.setFont('SansBold',11);c.drawString(28,H-24,'INTIANA  /  FIELD REFERENCE');c.drawRightString(W-28,H-24,BUILD_DATE.strftime('%d %b %Y').upper())
  c.setFillColor(white);c.setFont('Serif',30);c.drawString(28,H-62,title);c.setFont('Sans',11);c.drawString(29,H-84,subtitle)
- rect(28,28,W-56,0.7,line);c.setFillColor(ink);c.setFont('Sans',8);c.drawString(28,16,f'Guide {BUILD}  •  Endgame reference  •  Back to online guide')
- c.linkURL(GUIDE_URL,(28,10,W-60,27),relative=0)
- c.setFont('SansBold',8);c.drawRightString(W-28,16,f'{page}/3')
+ rect(28,28,W-56,0.7,line);c.setFillColor(ink);c.setFont('Sans',8);c.drawString(28,14,f'Guide {BUILD}  •  Endgame reference')
+ c.setFont('SansBold',8);c.drawRightString(390,14,f'{page}/3')
+ rect(410,7,W-438,18,navy);c.setFillColor(white);c.setFont('SansBold',10)
+ c.drawCentredString((410+W-28)/2,12,'View the full online guide ↗')
+ c.linkURL(GUIDE_URL,(410,7,W-28,25),relative=0)
 def band(label,x,y,w):
  rect(x,y-23,w,23,navy);return par(label,x+8,y-5,w-16,10.4,12.5,True,white)-8
 def section(title,rows,x,y,w,fs=10.2):
