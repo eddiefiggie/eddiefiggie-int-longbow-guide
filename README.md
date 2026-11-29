@@ -1,8 +1,12 @@
 # INT Longbow Guide
 
-Candidate **11-29-26.10** puts the actionable build recipe first, adds the approved three-page [Field Guide](field-guide.pdf), and links concrete Favored Enemy recommendations to the grant/stacking reference. CON 16 is the practical 36-point target; purchases and gear remain unchanged. Based on merged .9 main `7ab07122cd54b1e67d48d2923fa704a8d32a5931`; this candidate is not a deployment receipt. See [preservation and source ledger](docs/knowledge-base/READER-RECIPE-2026-11-29.md).
+Candidate **11-29-26.12** applies the [source-scoped Wiki audit](docs/knowledge-base/AUDIT-11-29-26.12.md), corrects non-full-BAB feat timing, qualifies the Seeker/INT conflicts, and synchronizes the three-page Field Guide. Gear and AP/DP choices are unchanged. The published level-36 Legendary Trick Shot choice is retained conditionally while slot evidence is clarified; no feat replacement is selected. Based on .11 main `ea94fbe7c3e9f49924f4a3ec0b6d488ea23f1b7a`; not a deployment receipt.
 
-Candidate **11-29-26.9** synchronizes main/Scourge trained skill targets, with legal catch-up, corrected creation/tome timing and a separate Fighter past-life exception. Run `python3 tools/build_skill_schedule.py` to regenerate the schedules. See [source receipts](evidence/skill-sync-sources-2026-11-29.json). No class split, feat, AP/DP or gear changes.
+## Prior dated work
+
+Historical candidate **11-29-26.10** puts the actionable build recipe first, adds the approved three-page [Field Guide](field-guide.pdf), and links concrete Favored Enemy recommendations to the grant/stacking reference. CON 16 is the practical 36-point target; purchases and gear remain unchanged. Based on merged .9 main `7ab07122cd54b1e67d48d2923fa704a8d32a5931`; this candidate is not a deployment receipt. See [preservation and source ledger](docs/knowledge-base/READER-RECIPE-2026-11-29.md).
+
+Historical candidate **11-29-26.9** synchronizes main/Scourge trained skill targets, with legal catch-up, corrected creation/tome timing and a separate Fighter past-life exception. Run `python3 tools/build_skill_schedule.py` to regenerate the schedules. See [source receipts](evidence/skill-sync-sources-2026-11-29.json). No class split, feat, AP/DP or gear changes.
 
 Published **11-29-26.8** clarified weapon damage versus Spell Power rubies; its snapshot is preserved. This candidate reconciles the separate skill work with that release.
 

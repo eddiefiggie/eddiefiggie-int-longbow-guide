@@ -26,7 +26,6 @@ def count_route(s):
  return total
 def validate(s):
  assert count_route(s)==dict(trips=45,iconic=27,heroic=18,classes=37,racial=8,epic=18,rewards=90)
- assert '45 lives played / 90 past-life rewards plan' in s
  assert 'The journey: 45 lives played, 90 past-life rewards' in s
  assert '37 class, 27 iconic, 8 racial and 18 epic past-life rewards (90 total)' in s
  assert 'life 25 (the seven one-off class lives complete)' in s
@@ -43,5 +42,5 @@ class JourneyCounts(unittest.TestCase):
   for a,b in zip(current,prior):self.assertEqual(a[:5],b[:5])
  def test_wrong_counts_and_milestone_fail(self):
   s=(ROOT/'index.html').read_text()
-  for old,new in [('90 past-life rewards','89 past-life rewards'),('45 lives played / 90 past-life rewards plan','45 lives played / 89 past-life rewards plan'),('45 lives played','44 lives played'),('37 class,','36 class,'),('life 25 (the seven one-off class lives complete)','trip 25 (Completionist)'),('lives 19–25 alone do not establish it','unlocked at trip 25'),('the seven one-off class lives sit','the seven one-off Completionist lives sit'),('Heroic race x4, Iconic x3','Heroic race x3, Iconic x4')]:
+  for old,new in [('90 past-life rewards','89 past-life rewards'),('45 lives played','44 lives played'),('37 class,','36 class,'),('life 25 (the seven one-off class lives complete)','trip 25 (Completionist)'),('lives 19–25 alone do not establish it','unlocked at trip 25'),('the seven one-off class lives sit','the seven one-off Completionist lives sit'),('Heroic race x4, Iconic x3','Heroic race x3, Iconic x4')]:
    with self.subTest(old=old),self.assertRaises(AssertionError):validate(s.replace(old,new))

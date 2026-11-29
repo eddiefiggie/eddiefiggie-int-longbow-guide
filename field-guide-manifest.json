@@ -122,7 +122,7 @@
     ],
     [
       "27",
-      "Patience (default); Epic Precision conditional alternative"
+      "Patience"
     ],
     [
       "28",
@@ -149,14 +149,15 @@
       "Legendary Trick Shot"
     ]
   ],
-  "build": "11-29-26.11",
+  "build": "11-29-26.12",
   "sources": {
     "tools/fixtures/wisdom-loadout/selection.json": "1b4635bf70117fc9aad4790bdeae772f03cac75ae9c66351e7a8f81781026413",
     "tools/fixtures/dps-enhancements/selection.json": "2a25eb959df7d79eb7acc66dca18f6bead44f60913101a53e1ad6b93f609a655",
     "tools/fixtures/tree-source-review/reference.json": "623d5a270ddff7a4af32a452731b4652dd7cfe9de1a2cdfb166997df25b00da8",
     "tools/fixtures/tree-source-review/destiny-purchases.json": "d5ad892c879d1183a542d9ee5c2c31f74a5cab53c82c21afdf3c1dcad553a7b0",
     "tools/fixtures/skill-sync/selection.json": "2062d0e85bf370ea18be079e1487ee1d9dfb328a435bdf6d2dc8a15f9f5a53ba",
-    "evidence/hybrid-component-transfer-2026-11-28.json": "f80adc343c4b7640e050e52cb8cf7be8e9c9356a68563605782ec53e5adf9623"
+    "evidence/hybrid-component-transfer-2026-11-28.json": "f80adc343c4b7640e050e52cb8cf7be8e9c9356a68563605782ec53e5adf9623",
+    "evidence/wiki-audit-2026-11-29.json": "3439d18ff7a2e5bdb012f626a98990db527b4d9f86651b457aa43aa45150ca30"
   },
   "items": [
     {
@@ -641,7 +642,7 @@
     "Imbue Dice": 4,
     "Deception": 18,
     "Deadly": 27,
-    "Seeker": 30,
+    "Seeker": 25,
     "Armor-Piercing": 38,
     "Intelligence": 33,
     "Accuracy": 33,
@@ -671,7 +672,7 @@
     "Disable Device": 7,
     "Search": 7,
     "Open Lock": 7,
-    "Sneak Attack Damage": 0,
+    "Sneak Attack Damage": 27,
     "Damage to helpless enemies": 0,
     "Conditioning": 0,
     "MRR Cap": 0,
@@ -1566,8 +1567,8 @@
       "z-lithe"
     ]
   },
-  "generator_sha256": "1cb3b3f30484564a0db9b4f8bef8933b90b0bc57c7a1e1ecfbb8bee5225d3576",
-  "pdf_sha256": "a991ed7f576ad3e098f404f99817d1b540f7c05872ddf6f05b9bbe9e7ee00ec0",
+  "generator_sha256": "1d429c3133015a5e98624cf4ad8495d35b4998d1830a1db8198f9ed308d68087",
+  "pdf_sha256": "36de3d7921f2ac3b00f4537f7f53e661e03553cac70b6ded37aad29196988c78",
   "pages": 3,
   "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/"
 }

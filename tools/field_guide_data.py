@@ -4,6 +4,7 @@ from hashlib import sha256
 from pathlib import Path
 import json,sys,re
 from html import unescape
+from audit12_accounting import current_totals, RECEIPT
 
 def collect(root):
     def read(path):return json.loads((root/path).read_text())
@@ -26,6 +27,7 @@ def collect(root):
     catalog=read(catalog_path)['catalog_rows']
     filigrees=[{'host':'Bow' if row['host'].startswith('Bow') else 'Artifact','name':row['component'].split(']')[0][1:]} for row in catalog if row['category']=='Filigree']
     paths.append(catalog_path)
+    paths.append(RECEIPT)
     html=(root/'index.html').read_text()
     stamp=re.search(r'class="build-date">build ([^<]+)',html)[1]
     def table_rows(anchor):
@@ -38,6 +40,6 @@ def collect(root):
         return rows
     heroic=table_rows('heroic-feats')
     epic=table_rows('epic-and-legendary-feats')
-    return {'filigrees':filigrees,'heroic_feats':[v[:3] for v in heroic], 'epic_feats':[v[:2] for v in epic], 'build':stamp,'sources':{p:sha256((root/p).read_bytes()).hexdigest() for p in paths},'items':gear['items'],'totals':gear['reported_totals'],'trees':trees,'skills':skills,'dp_extension':dp['extension']}
+    return {'filigrees':filigrees,'heroic_feats':[v[:3] for v in heroic], 'epic_feats':[v[:2] for v in epic], 'build':stamp,'sources':{p:sha256((root/p).read_bytes()).hexdigest() for p in paths},'items':gear['items'],'totals':current_totals(gear),'trees':trees,'skills':skills,'dp_extension':dp['extension']}
 if __name__=='__main__':
     print(json.dumps(collect(Path(sys.argv[1])),indent=2))

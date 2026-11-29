@@ -47,6 +47,11 @@ def check(root=ROOT):
             assert normal(name+': '+'; '.join(values)) in text,('PDF filigrees',host,name)
     assert '11 effective trained' in text and 'optional 11.5 purchased' in text,'PDF skill cap distinction'
     assert 'CON 16*' in text and '32 points spent, 4 flexible' in text,'PDF CON point buy'
+    assert 'Seeker25; 30 only if' in text,'PDF Seeker conflict'
+    assert 'INT33 uses Volley16; generic craft15 gives32' in text,'PDF INT conflict'
+    assert 'Ophael: +18 qualifying hit / +27 damage' in text,'PDF qualifying sneak damage'
+    assert 'Vest base MDB20' in text,'PDF base armor cap distinction'
+    assert 'Neutral 12/13, Chaotic 14/15 → finished 14/15, 16/17 with selected Long Shadow' in text,'PDF selected finished imbue dice'
     assert 'R10 field experience' in text and 'Repeat first-time Reaper XP' in text,'PDF purpose'
     for page in pdf.pages[1:]:
         assert 'View the full online guide ↗' in (page.extract_text() or ''),'Missing visible PDF return label'
