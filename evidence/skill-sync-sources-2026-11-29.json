@@ -1,0 +1,131 @@
+{
+  "observer": "Coordinating root; direct internal Chrome observations relayed 29 November 2026",
+  "observed_date": "2026-11-29",
+  "executor_direct_wiki_read": false,
+  "in_game_test": false,
+  "receipts": {
+    "Skill": 701579,
+    "Class_skill": 449534,
+    "Cross-class_skill": 578481,
+    "Intelligence": 731485,
+    "Item:Ability_tome": 723195,
+    "Human": 684656,
+    "Aasimar_Scourge": 690304,
+    "Fighter": 671324
+  },
+  "rules": {
+    "creation_multiplier": 4,
+    "levelup_int_interval": 4,
+    "creation_tome": 0,
+    "tome_applies": "next skill training; use previous character level conservatively",
+    "tome_tiers": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        19,
+        7
+      ],
+      [
+        22,
+        8
+      ]
+    ],
+    "class_rank_halves_per_point": 2,
+    "cross_rank_halves_per_point": 1,
+    "class_cap_offset": 3,
+    "half_rank_effective_bonus": 0,
+    "bank_points": false,
+    "human_creation_bonus": 4,
+    "human_later_bonus": 1
+  },
+  "class_points": {
+    "Rogue": 8,
+    "Ranger": 6,
+    "Fighter": 2
+  },
+  "class_skills": {
+    "Rogue": [
+      "Search",
+      "Spot",
+      "Disable Device",
+      "Use Magic Device",
+      "Open Lock",
+      "Tumble",
+      "Jump",
+      "Listen",
+      "Balance",
+      "Haggle",
+      "Repair"
+    ],
+    "Ranger": [
+      "Search",
+      "Spot",
+      "Jump",
+      "Listen",
+      "Heal"
+    ],
+    "Fighter": [
+      "Jump",
+      "Swim",
+      "Repair",
+      "Intimidate"
+    ]
+  },
+  "class_skill_scope": "Only skills relevant to this calculation plus illustrative utility capacity; not exhaustive Rogue/Ranger lists. Spellcraft is cross-class for all three. Heal is Ranger class, Rogue/Fighter cross-class.",
+  "training_restricted": [
+    "Disable Device",
+    "Open Lock"
+  ],
+  "restrictions": "DD/Open Lock require an already-taken class with that skill. Scourge Ranger1 cannot train either.",
+  "int_sources": [
+    "creation score",
+    "level-up increases",
+    "inherent tome"
+  ],
+  "excluded": [
+    "gear",
+    "enhancements",
+    "Scourge +2 Heal/Listen/Spot check bonuses"
+  ],
+  "limits": [
+    "Wiki tome example around levels7/8 is awkward; use explicit next-level rule conservatively.",
+    "Human additions are modeled separately, not silently included in Scourge.",
+    "No universal budget for all races, archetypes or past-life classes.",
+    "Heroic trained ranks only; epic skill bonuses are not additional purchased ranks."
+  ],
+  "additional_ruby_receipt": {
+    "observer": "Coordinating root; direct internal Chrome observations relayed 29 November 2026",
+    "revisions": {
+      "Item:Legendary_Demogorgon's_Sinew": 714159,
+      "Item:Ruby_of_Acid_(10d6)": 737802,
+      "Item:Ruby_of_Shock_(10d6)": 737947,
+      "Item:Ruby_of_Frost_(10d6)": 737860,
+      "Arcane_Archer_enhancements": 730899
+    },
+    "claims": [
+      "Selected bow base ML35; orange and purple sockets.",
+      "Acid/Shock/Frost rubies are ML36 red, fit red/orange/purple, add10d6 matching damage on hit; not Spell Power.",
+      "Current selected fills remain Acid orange and Shock purple. Frost is an alternative, not a silent substitution.",
+      "Corrosive/Frost/Shock Arrows scale matching Acid/Cold/Electric Spell Power; only one regular imbue active; Elemental Inferno matches the active element."
+    ],
+    "limit": "No exact ML36 Spell Power ruby name, value or procurement asserted."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "build": "11-29-26.8",
+  "errors": [],
+  "screens": [
+    {
+      "width": 1280,
+      "route": "main",
+      "rows": 20
+    },
+    {
+      "width": 1280,
+      "route": "scourge",
+      "rows": 20
+    },
+    {
+      "width": 390,
+      "route": "main",
+      "rows": 20
+    },
+    {
+      "width": 390,
+      "route": "scourge",
+      "rows": 20
+    }
+  ],
+  "navigation": [
+    {
+      "width": 1280,
+      "skillsLink": true,
+      "disclosure": true
+    },
+    {
+      "width": 390,
+      "skillsLink": true,
+      "disclosure": true
+    }
+  ],
+  "print": true,
+  "images": 7,
+  "scope": "Historical PR #64 skill candidate, not the separately published .8 ruby release. See skill-integration-browser-2026-11-29.json for the current candidate."
+}

@@ -32,7 +32,7 @@ def validate(s):
  assert 'trips 19–25 alone do not establish it' in s
  assert 'the seven one-off class lives sit between Tier A and Tier B' in s
  assert 'Completionist' not in plain(rows(s)[6][5]),'unsupported block-7 reward'
- for stale in ('89 past lives','36 class lives','Completionist at trip 25','trip 25 (Completionist)','one-off Completionist lives'):
+ for stale in ('89 past lives','89 lives','36 class lives','Completionist at 25','Completionist at trip 25','trip 25 (Completionist)','one-off Completionist lives'):
   assert stale not in s,stale
  return True
 class JourneyCounts(unittest.TestCase):
@@ -42,5 +42,5 @@ class JourneyCounts(unittest.TestCase):
   for a,b in zip(current,prior):self.assertEqual(a[:5],b[:5])
  def test_wrong_counts_and_milestone_fail(self):
   s=(ROOT/'index.html').read_text()
-  for old,new in [('90 past lives','89 past lives'),('37 class lives','36 class lives'),('trip 25 (the seven one-off class lives complete)','trip 25 (Completionist)'),('trips 19–25 alone do not establish it','unlocked at trip 25'),('the seven one-off class lives sit','the seven one-off Completionist lives sit'),('Heroic race x4, Iconic x3','Heroic race x3, Iconic x4')]:
+  for old,new in [('90 lives','89 lives'),('seven one-off class lives by 25','Completionist at 25'),('90 past lives','89 past lives'),('37 class lives','36 class lives'),('trip 25 (the seven one-off class lives complete)','trip 25 (Completionist)'),('trips 19–25 alone do not establish it','unlocked at trip 25'),('the seven one-off class lives sit','the seven one-off Completionist lives sit'),('Heroic race x4, Iconic x3','Heroic race x3, Iconic x4')]:
    with self.subTest(old=old),self.assertRaises(AssertionError):validate(s.replace(old,new))

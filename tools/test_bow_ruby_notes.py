@@ -21,7 +21,8 @@ def validate_note(source):
 
 class BowRubyNotes(unittest.TestCase):
     def test_note_and_exact_predecessor(self):
-        source = (ROOT / 'index.html').read_text()
+        from skill_integration import predecessor
+        source = predecessor((ROOT / 'index.html').read_bytes()).decode()
         validate_note(source)
         prior = json.loads((ROOT / 'tools/fixtures/player-trim/preservation.json').read_text())
         self.assertEqual(hashlib.sha256(predecessor_html(source).encode()).hexdigest(), prior['after_sha256'])

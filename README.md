@@ -1,8 +1,10 @@
 # INT Longbow Guide
 
-Candidate **11-29-26.8** distinguishes weapon-hit rubies from spell-power rubies; documents Cold/Electric redundancy with Volley’s Aria and the unscored Frost/Shock variant. The selected recipe and all gear totals remain unchanged. See [retained Wiki evidence and limits](evidence/bow-ruby-mechanics-2026-11-29.json).
+Candidate **11-29-26.9** synchronizes main/Scourge trained skill targets, with legal catch-up, corrected creation/tome timing and a separate Fighter past-life exception. Run `python3 tools/build_skill_schedule.py` to regenerate the schedules. See [source receipts](evidence/skill-sync-sources-2026-11-29.json). No class split, feat, AP/DP or gear changes.
 
-Prior selected build **11-29-26.7** trims repeated player instructions and links the complete endgame farming catalog as a separate generated reference. Build choices and recipes are unchanged. See [claim-preservation map and measurements](docs/knowledge-base/PLAYER-TRIM-2026-11-29.md).
+Published **11-29-26.8** clarified weapon damage versus Spell Power rubies; its snapshot is preserved. This candidate reconciles the separate skill work with that release.
+
+Prior selected **11-29-26.7** trims repeated player instructions and links the complete endgame farming catalog as a separate generated reference. Build choices and recipes are unchanged. See [claim-preservation map and measurements](docs/knowledge-base/PLAYER-TRIM-2026-11-29.md).
 
 Prior selected build **11-29-26.6** completes the narrow reader cleanup; selected builds and recipes are unchanged. See [preservation ledger](docs/knowledge-base/READER-FOLLOWTHROUGH-2026-11-29.md).
 
@@ -165,6 +167,8 @@ rule and family safeguards remain; this adds one exact Spot pair and bounded
 Fortification/Spot completeness guards, not a general stacking default.
 
 ## Project maintenance
+
+Build stamps follow **America/Los_Angeles**, including DST: start each new Pacific date at `MM-DD-YY.1`, then increment the suffix for later builds that day. Check the latest assigned build and the Pacific date again before publishing a new candidate. Never restamp live artifacts or historical archives. Regenerate the candidate’s current outputs and snapshot when its stamp changes.
 
 See the [knowledge base](docs/knowledge-base/README.md) for build principles, evidence limits, open decisions, maintenance checks and a dated release checkpoint.
 
