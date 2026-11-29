@@ -57,18 +57,21 @@ def validate(data,html):
     historical=[n for n in doc.nodes('section') if n.attrs.get('id')=='historical-calamitous-crafting']
     assert len(historical)==1 and block in historical[0].nodes('div')
 
+from current_cleanup_preservation import predecessor_html
+def archived_guide():return predecessor_html((ROOT/'index.html').read_text())
+
 class LegendaryBudgetTests(unittest.TestCase):
     def test_evidence_arithmetic_and_visible_scope(self):
         raw=SOURCE.read_bytes()
         assert len(raw)==612486 and hashlib.sha256(raw).hexdigest()=='e40935cdc1a352a7fa3dde5af1fd7a852e0a4e50f9d9ed3c44dfdb3cbbf5458e'
-        validate(json.loads(raw),(ROOT/'index.html').read_text())
+        validate(json.loads(raw),archived_guide())
     def test_budget_cannot_escape_its_historical_recipe(self):
-        html=(ROOT/'index.html').read_text()
+        html=archived_guide()
         budget=re.search(r'<div id="legendary-bow-subtotal">.*?</div>',html,re.S).group()
         moved=html.replace(budget,'',1).replace('</main>',budget+'</main>',1)
         with self.assertRaises(AssertionError):validate(json.loads(SOURCE.read_text()),moved)
     def test_negative_controls(self):
-        data=json.loads(SOURCE.read_text());html=(ROOT/'index.html').read_text()
+        data=json.loads(SOURCE.read_text());html=archived_guide()
         for old,new in [('175 each','150 each'),('100 Legendary Bleak Wires; 50','20 Legendary Bleak Wires; 50'),('75 Bleak Mementos instead','50 Bleak Mementos instead'),('25 (blank) + ','') ,('25 (blank) + ','25 (blank) + 25 (blank) + '),('selected Legendary Weapon fill','selected Heroic Weapon fill'),('selected Legendary Weapon fill','selected Legendary Accessory fill'),('not a complete-cost or current-availability promise','a complete-cost and current-availability promise'),('Woeful_(Weapons)_2','Woeful_(Weapons)'),('id="legendary-bow-subtotal"','id="hidden-budget"')]:
             assert old in html
             with self.subTest(guide=old),self.assertRaises(AssertionError):validate(data,html.replace(old,new))

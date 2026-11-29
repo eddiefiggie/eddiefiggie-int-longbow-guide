@@ -33,10 +33,10 @@ class SonataPlan(unittest.TestCase):
   play=s[s.index('id="playing-it"'):s.index('id="gear',s.index('id="playing-it"'))]
   self.assertNotIn('Pluck, Pluck, Pluck, then Discord',play)
   self.assertNotIn('after three Plucks',play)
-  self.assertIn('Arrow of Discord (optional swap only)',play)
+  self.assertNotIn('Arrow of Discord',play)
  def test_optional_chords_conditions(self):
   s=(ROOT/'index.html').read_text();block=re.search(r'<div id="chords-of-fate">.*?</div>',s,re.S).group()
-  for t in ('not selected','optional swap','30 seconds','cap at three','consumes all Chords','Both stuns require a stunnable target','no-save does not bypass stun immunity','does not establish an independent timer','unselected tier-4 investment'):
+  for t in ('30 seconds','up to three','no Chord spender','only against a stunnable target','immune to stunning','5-second cooldown','doubles Pluck’s Sonic damage','Epic Strike timer'):
    self.assertIn(t,block)
  def test_unchanged_other_trees_gear_feats_ap_and_history(self):
   s=(ROOT/'index.html').read_text();old=predecessor_html(s)

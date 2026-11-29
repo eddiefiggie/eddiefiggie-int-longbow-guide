@@ -1,16 +1,21 @@
-Candidate **11-29-26.3** clarifies Harper tiers and enhancement rank caps, adds the ranger favored-enemy warning, and selects Skilled Navigator 2 as the approved R10 swap for Two Places at Once. All seven current tree images are rendered Guide planner captures with accessible text maps. A required independent source and purchase-sequence gate covers enhancements and destinies; this candidate is not a release or in-game certification. See [reviewed source records](tools/fixtures/tree-source-review/reference.json).
-
-Candidate **11-29-26.4** explains why Corner/Banish remain damage picks without investing in Listen and why Stealthy’s third rank matters. The consolidated release also selects Technician 1 at29 and Jack 2 at25, with Jack3/Music1–2 at81–83, retains Stealthy as the Reflex alternative, and adds source-backed destiny planning notes. Current destiny captures use new .4 paths; historical images remain unchanged; see [source receipt](evidence/quarry-note-2026-11-29.json).
-
-Candidate **11-29-26.2** replaces Arrow of Discord with Music of the Spider Queen 2 (+6 USP) at 76 DP; Sonata ranks 1–3 follow at 77–79. The conservative Master gate preserves the selected three cores and Master3. Run `python3 tools/build_fatesinger_plan.py` for the accessible map. See [source conflict and builder evidence](evidence/sonata-gate-investigation-2026-11-29.json). This is not a deployment receipt.
-
-Candidate **11-29-26.1** adopts 41 HW / 12 DWS / 15 Harper / 12 AA, with an explicit Scourge keep-INT variant. Run `python3 tools/build_enhancement_plan.py` before the existing builders. The new maintained purchase record is `tools/fixtures/dps-enhancements/selection.json`; `hybrid-build/selection.json` preserves the preceding allocation. Current screenshots show the Guide planner, not the game.
-
 # INT Longbow Guide
 
-Candidate **11-28-26.5** clarifies the Chords explanation: Pluck shares the Epic Strike cooldown, Arrow lists 15 seconds without an independence claim, and both stuns require a stunnable target. See the [relayed Chrome recheck](evidence/chords-precision-2026-11-28.json). No allocations or gear changed; publication is separate.
+Selected candidate **11-29-26.5** removes superseded advice and comparisons from the current reader path. It preserves the .4 build, gear and legal purchase sequences, and corrects the level-35 summary to **dodge bypass**. No allocation changes; publication follows review.
 
-Candidate **11-28-26.4** adds a brief [Chords of Fate explanation](index.html#chords-of-fate) beside the Fatesinger allocation, using [relayed direct Chrome evidence](evidence/chords-of-fate-2026-11-28.json). Allocations and gear are unchanged. This is not a deployment receipt.
+## Dated implementation history
+
+Historical candidate **11-29-26.3** clarifies Harper tiers and enhancement rank caps, adds the ranger favored-enemy warning, and selects Skilled Navigator 2 as the approved R10 swap for Two Places at Once. All seven current tree images are rendered Guide planner captures with accessible text maps. A required independent source and purchase-sequence gate covers enhancements and destinies; this candidate is not a release or in-game certification. See [reviewed source records](tools/fixtures/tree-source-review/reference.json).
+
+Historical candidate **11-29-26.4** explains why Corner/Banish remain damage picks without investing in Listen and why Stealthy’s third rank matters. The consolidated release also selects Technician 1 at29 and Jack 2 at25, with Jack3/Music1–2 at81–83, retains Stealthy as the Reflex alternative, and adds source-backed destiny planning notes. Current destiny captures use new .4 paths; historical images remain unchanged; see [source receipt](evidence/quarry-note-2026-11-29.json).
+
+Historical candidate **11-29-26.2** replaces Arrow of Discord with Music of the Spider Queen 2 (+6 USP) at 76 DP; Sonata ranks 1–3 follow at 77–79. The conservative Master gate preserves the selected three cores and Master3. Run `python3 tools/build_fatesinger_plan.py` for the accessible map. See [source conflict and builder evidence](evidence/sonata-gate-investigation-2026-11-29.json). This is not a deployment receipt.
+
+Historical candidate **11-29-26.1** adopts 41 HW / 12 DWS / 15 Harper / 12 AA, with an explicit Scourge keep-INT variant. Run `python3 tools/build_enhancement_plan.py` before the existing builders. The new maintained purchase record is `tools/fixtures/dps-enhancements/selection.json`; `hybrid-build/selection.json` preserves the preceding allocation. Current screenshots show the Guide planner, not the game.
+
+
+Historical candidate **11-28-26.5** clarifies the Chords explanation: Pluck shares the Epic Strike cooldown, Arrow lists 15 seconds without an independence claim, and both stuns require a stunnable target. See the [relayed Chrome recheck](evidence/chords-precision-2026-11-28.json). No allocations or gear changed; publication is separate.
+
+Historical candidate **11-28-26.4** adds a brief [Chords of Fate explanation](index.html#chords-of-fate) beside the Fatesinger allocation, using [relayed direct Chrome evidence](evidence/chords-of-fate-2026-11-28.json). Allocations and gear are unchanged. This is not a deployment receipt.
 
 Build **11-28-26.3** reorganizes the selected guide around first steps, leveling and play, with advanced references kept accessible. Gear, AP/DP, feat choices and published snapshots are unchanged. See the [claim-preservation map and measurement method](docs/knowledge-base/EDITORIAL-2026-11-28.md). This candidate is not a deployment receipt.
 
