@@ -1,0 +1,173 @@
+{
+  "build": "11-29-26.4",
+  "observer": "Coordinating root: current rendered DDO Wiki in internal Chrome, relayed 2026-11-29. Implementation uses the relayed receipts and previously bound source rows; no in-game test.",
+  "sources": {
+    "Shiradi": "https://ddowiki.com/page/Shiradi_Champion",
+    "Fatesinger": "https://ddowiki.com/page/Fatesinger",
+    "Shadowdancer": "https://ddowiki.com/page/Shadowdancer",
+    "Watchful Eye": "https://ddowiki.com/page/Watchful_Eye"
+  },
+  "revision": null,
+  "approved_swap": "At29 replace Shadowdancer Stealthy1 with Technician1; reverse optional Reflex path; unchanged76/91 budgets and other purchases. +2 four trap skills, -1 Reflex, -2 Hide/Move Silently; no damage change. DWS Stealthy3 unchanged.",
+  "planning_claims": [
+    "Stay variants same15% ranged,rank3 7d77+1d77 per7bonusdice,200%RP. Harmonic20% onattacks,10%Sonic vulnerability/-5AC perstack,max3,20s. Loud silence25%10s,Strong slow; resistances matter.",
+    "Vision23 attacksGhostTouch,+5%dodge/fortbypass doubledwithHolyStrikeifselected; maintainpre23gear.",
+    "FeySight3 Wiki explicitly bugs blindnessimmunity. PierceGloom3 at36 Silence/Quell/Blindness immunity; Topaz conditionalfutureoptimizationonly, no gearchange.",
+    "PierceDeception purchased24 auto-grantsWatchfulEye; bothpossessed listed+5%Doubleshot. Separatefeat30retained pendingactualactivation; no claimauto-grantalone does/doesnotactivate. Spot/Search/Trapfinding remainrequired.",
+    "DarkestLuck35 upgrade permanentEvasion(Ranger9orRogue2)toImproved; noEvasion grantsEvasion; alreadypermanentImproved removesnatural1Reflexfailure; temporaryversionsdonotqualify; armor rulesapply."
+  ],
+  "ci_remedy": "Explicitly approved25minute limit after two15minute cancellations near end. No test removal, skipping or broad CI refactor. Prior local685 passed1023.476s. New exact results recorded in PR.",
+  "prior_destiny_purchases": {
+    "baseline": {
+      "20": [
+        "s-core1",
+        "s-prism",
+        "s-luck",
+        "s-luck",
+        "s-luck",
+        "s-stay",
+        "s-stay",
+        "s-stay",
+        "s-phase",
+        "s-phase",
+        "s-phase",
+        "s-enemy"
+      ],
+      "21": [
+        "s-spring",
+        "s-sight",
+        "s-sight",
+        "s-sight"
+      ],
+      "22": [
+        "f-core1",
+        "f-pluck"
+      ],
+      "23": [
+        "s-core2",
+        "s-rainbow",
+        "s-hunt"
+      ],
+      "24": [
+        "s-pierce",
+        "f-harmonic",
+        "f-core2"
+      ],
+      "25": [
+        "f-music",
+        "f-music",
+        "f-pianissimo",
+        "f-pianissimo"
+      ],
+      "26": [
+        "s-core3",
+        "s-cruelty",
+        "s-track",
+        "s-diplomacy"
+      ],
+      "27": [
+        "s-crooked",
+        "s-crooked",
+        "s-crooked",
+        "f-core3"
+      ],
+      "28": [
+        "f-master",
+        "f-master",
+        "f-master",
+        "z-core1"
+      ],
+      "29": [
+        "z-stealth",
+        "z-cover",
+        "z-cover",
+        "z-cover"
+      ],
+      "30": [
+        "s-wild",
+        "s-venom",
+        "s-lore"
+      ],
+      "31": [
+        "s-fey",
+        "s-moment",
+        "z-dance",
+        "z-dance"
+      ],
+      "32": [
+        "-s-wild",
+        "s-core4",
+        "z-dance",
+        "z-strike",
+        "z-lithe"
+      ],
+      "33": [
+        "z-core2",
+        "z-striker",
+        "z-lithe"
+      ],
+      "34": [
+        "z-imbue",
+        "z-grim",
+        "z-grim"
+      ],
+      "35": [
+        "z-grim",
+        "z-core3",
+        "z-gloom",
+        "z-core4"
+      ],
+      "36": [
+        "z-gloom",
+        "z-gloom",
+        "z-darkness"
+      ]
+    },
+    "extension": {
+      "77": [
+        "f-sonata"
+      ],
+      "78": [
+        "f-sonata"
+      ],
+      "79": [
+        "f-sonata"
+      ],
+      "80": [
+        "f-pianissimo"
+      ],
+      "81": [
+        "f-jack"
+      ],
+      "82": [
+        "f-jack"
+      ],
+      "83": [
+        "f-jack"
+      ],
+      "84": [
+        "f-core4"
+      ],
+      "85": [
+        "f-ballads"
+      ],
+      "86": [
+        "f-ballads"
+      ],
+      "87": [
+        "f-ballads"
+      ],
+      "88": [],
+      "89": [
+        "f-resonance"
+      ],
+      "90": [
+        "f-rhythm"
+      ],
+      "91": [
+        "z-lithe"
+      ]
+    }
+  },
+  "prior_workflow": "name: Guide checks\n\non: pull_request\n\npermissions:\n  contents: read\n\njobs:\n  test:\n    name: Internal guide checks\n    runs-on: ubuntu-latest\n    timeout-minutes: 15\n    steps:\n      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6\n        with:\n          persist-credentials: false\n      - name: Check independently reviewed tree sources and purchase legality\n        run: PYTHONDONTWRITEBYTECODE=1 python3 tools/check_tree_sources.py\n      - name: Run the full internal test suite\n        run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tools -p 'test_*.py' -v\n"
+}

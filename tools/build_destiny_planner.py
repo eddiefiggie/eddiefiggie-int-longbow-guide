@@ -22,7 +22,7 @@ def planner(ref):
  s='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>INTiana epic destiny purchase maps</title>'+style+'</head><body><main><h1>INTiana epic destiny purchase maps</h1><p>76-point baseline: 35 Shiradi / 27 Shadowdancer / 14 Fatesinger. Guide planner visualization, not an in-game capture. <a href="index.html#epic-destinies-76-points">Back to Guide</a>. <a href="fatesinger-planner.html">77–91 point extension</a>.</p>'
  for tree,slug in SLUGS.items():
   total=sum(sum(p['rank_costs'][:counts[k]]) for k,p in ref['nodes'].items() if p['tree']==tree)
-  s+=f'<section class="tree-map" id="tree-{slug}"><h2>{tree} · {total} DP</h2><p class="caption">INTiana · 11-29-26.3 · selected purchase map<br>Planner visualization, not an in-game capture</p>'
+  s+=f'<section class="tree-map" id="tree-{slug}"><h2>{tree} · {total} DP</h2><p class="caption">INTiana · 11-29-26.4 · selected purchase map<br>Planner visualization, not an in-game capture</p>'
   for tier in (5,4,3,2,1,0):
    rows=[(k,p) for k,p in ref['nodes'].items() if p['tree']==tree and p['tier']==tier and counts[k]]
    if not rows:continue
@@ -31,7 +31,7 @@ def planner(ref):
     s+=f'<div class="pick" data-node="{k}"><strong>{escape(display(p))}</strong><span class="tag">{counts[k]}/{p["max_ranks"]} ranks · {sum(p["rank_costs"][:counts[k]])} DP</span><small>Buy at level '+', '.join(dict.fromkeys(levels[k]))+f'</small><small>{p["gate"]} DP already spent; character {p["level"]}+</small></div>'
    s+='</div>'
   if tree=='Shiradi':s+='<p>Wild Magics 1 is temporary at 30–31; reset it into Fey Countenance at 32. Flickering Fingers uses the stricter tier-4 gate (20 spent), despite its row listing 10.</p>'
-  if tree=='Shadowdancer':s+='<p>Cut to the Soul grants dodge bypass, not Dodge. Trapper option: Technician 1 instead of Stealthy 1; same point cost and tier gate. Lithe 3 arrives at 91 total DP.</p>'
+  if tree=='Shadowdancer':s+='<p>Cut to the Soul grants dodge bypass, not Dodge. Default: Technician 1 at 29 for +2 Search, Spot, Disable Device and Open Lock. Reflex alternative: Stealthy 1 (+1 Reflex, +2 Hide/Move Silently); same cost and gates. Lithe 3 arrives at 91 total DP.</p>'
   if tree=='Fatesinger':s+='<p>Music 2 at baseline; Sonata 1–3 at 77–79 total DP. Master uses the stricter tier-3 gate (10 spent), despite its row listing 5. Fourth core requires level 32.</p>'
   s+=f'<p class="caption">Source: <a href="{ref["sources"][tree]["url"]}">DDO Wiki — {tree}</a>. <a href="tools/fixtures/tree-source-review/reference.json">Reviewed rows and limitations</a>.</p></section>'
  return s+'</main></body></html>\n'
@@ -82,7 +82,7 @@ def render(s):
   pos=s.index('id="'+anchor+'"');mt=re.search(r'<table>.*?</table>',s[pos:],re.S);assert mt
   a=pos+mt.start();b=pos+mt.end();s=s[:a]+guide_table(tree,ref)+s[b:]
   total={'Shiradi':35,'Shadowdancer':27,'Fatesinger':14}[tree]
-  image=f'img/current-{slug}-tree.png';alt=f'{tree}, {total} DP: current 76-point baseline, selected ranks and purchase levels. Guide planner visualization, not an in-game capture.'
+  image=f'img/11-29-26.4-{slug}-tree.png';alt=f'{tree}, {total} DP: current 76-point baseline, selected ranks and purchase levels. Guide planner visualization, not an in-game capture.'
   fig=f'<figure class="tree tree-current"><a href="{image}" aria-label="Enlarge {tree} purchase map"><img src="{image}" alt="{alt}" loading="lazy" style="width:min(100%,900px);height:auto"></a><figcaption>{alt} <a href="destiny-planner.html#tree-{slug}">Accessible text map</a>; click image to zoom.</figcaption></figure>'
   marker='CURRENT-DESTINY-'+slug
   pat=r'<!-- '+marker+r':start -->.*?<!-- '+marker+r':end -->'

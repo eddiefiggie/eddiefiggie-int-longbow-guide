@@ -12,7 +12,7 @@
     "Corner": "Tier4,2AP; +40% damage;20s cooldown. Listen applies to marked-target Reflex immobilization save (d20+Listen),12s. Vorpal stun no save. Bosses immune to control.",
     "Banish": "Tier5,1AP,requires Corner;1d6 Force per character level on Corner against Marked Target, scales with Ranged Power. Listen applies to Will banishment save for extraplanar targets, not damage; bosses cannot be banished."
   },
-  "map_provenance": "Unchanged .3 maps remain accurate for .4; no allocation or source-row change. Original source/image hashes retained and checked by required gate.",
+  "map_provenance": "AP maps remain unchanged. All three current destiny maps are regenerated as .4 captures at new version-specific paths; prior .3 images remain byte-identical. Current seven-entry manifest/source hashes checked by required gate.",
   "startup_task_reported": "Clean prior branch b90ff8e; origin identity eddiefiggie/eddiefiggie-int-longbow-guide; ls-remote main matched approved1d0ae5e; isolated docs/quarry-damage-20261129 worktree began at exact approved main. Not independently verified.",
   "unchanged_sha256": {
     "versions/11-15-26.8.html": "b49d8337ca6ab2901f7827418af2a103316778412fa9c026bc1b94e6be51f696",
@@ -108,11 +108,8 @@
     "tools/fixtures/dps-enhancements/selection.json": "2a25eb959df7d79eb7acc66dca18f6bead44f60913101a53e1ad6b93f609a655",
     "tools/fixtures/fatesinger-sonata/selection.json": "787e9878aab933e2ff01d45445fa34cce814d20a3f4f599b3c2458457e0776bf",
     "tools/fixtures/tree-source-review/reference.json": "623d5a270ddff7a4af32a452731b4652dd7cfe9de1a2cdfb166997df25b00da8",
-    "tools/fixtures/tree-source-review/destiny-purchases.json": "bc06e480272da3e8d78182a5eb7a901b619491d56e32ae54064959b36b08a118",
     "tools/fixtures/wisdom-loadout/selection.json": "1b4635bf70117fc9aad4790bdeae772f03cac75ae9c66351e7a8f81781026413",
-    "evidence/tree-image-sources.json": "8b39c6d647143f67c886504e2c671d330b37857bf4190919c4b23201c32f50fa",
     "enhancement-planner.html": "b354451c1d9a4a9338ac7ab4a3258a093d86f722d930294dba1357cd0225ecd0",
-    "destiny-planner.html": "d0e77a49518a607a12b4a4bfd0c3accb254f67a908c2103603598093fd82d90c",
     "fatesinger-planner.html": "44b6f687c82813578f962ecea81f35e3786ecbf9ac8fc0edc659b7e8d1b713e0",
     "img/hw-rank-clarification.png": "a9c42f76311b939ea730b1ab4570ab44b8378dede59e288c76737f463e65c29d",
     "img/dws-rank-clarification.png": "d181e90d086903636457efc6c1b9ac1d6192da0d9a19001bffd78185edb46102",

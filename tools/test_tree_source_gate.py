@@ -22,7 +22,7 @@ class ReviewedTreeGate(unittest.TestCase):
    with self.subTest(missing=path),self.assertRaisesRegex(AssertionError,'exact seven current images'):
     gate.check_capture_inventory(q)
   with self.assertRaisesRegex(AssertionError,'exact seven current images'):gate.check_capture_inventory({})
-  q=copy.deepcopy(m);q['img/current-fatesinger-tree.png']['selector']='#tree-shiradi'
+  q=copy.deepcopy(m);q['img/11-29-26.4-fatesinger-tree.png']['selector']='#tree-shiradi'
   with self.assertRaisesRegex(AssertionError,'expected capture selector'):gate.check_capture_inventory(q)
  def test_old_rank_caps_and_harper_core_label_rejected(self):
   for key,field,value in [('w-protect','max_ranks',1),('d-defense','max_ranks',1),('h-damage','tier','Core'),('h-damage','label','Core 3 Strategic Combat'),('w-protect','rank_costs',[1,1,1])]:
@@ -41,7 +41,7 @@ class ReviewedTreeGate(unittest.TestCase):
  def test_gate_is_required_before_full_suite(self):
   s=(ROOT/'.github/workflows/guide-checks.yml').read_text()
   self.assertLess(s.index('python3 tools/check_tree_sources.py'),s.index('python3 -m unittest'))
-  self.assertIn('timeout-minutes: 15',s)
+  self.assertIn('timeout-minutes: 25',s)
 
  def test_only_approved_purchase_swap_and_budget(self):
   prior=json.loads((ROOT/'tools/fixtures/tree-source-review/prior-purchases.json').read_text());d=load()
