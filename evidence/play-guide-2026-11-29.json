@@ -679,7 +679,7 @@
     {
       "topic": "Reference",
       "destination": "reaper-10",
-      "change": "Detailed R10 rule table and Reaper-point values moved into disclosure; numerical table unchanged. Glossary also expandable. Deep links still auto-open disclosures."
+      "change": "Critical-profile arithmetic, Doubleshot accounting, gear-overlap detail and the R10 rule table are expandable; numerical tables are unchanged. Glossary is also expandable. Deep links auto-open disclosures."
     },
     {
       "topic": "PDF",
@@ -701,8 +701,8 @@
       "play": 5013
     },
     "after": {
-      "all": 32845,
-      "main": 24335,
+      "all": 32864,
+      "main": 23025,
       "play": 4705
     }
   },
@@ -725,5 +725,11 @@
       "broken": []
     }
   ],
-  "navigation_fix": "Reserve all eight existing image aspect ratios from actual asset dimensions; fresh click tests land on How to Play before images finish lazy-loading."
+  "navigation_fix": "Reserve all eight existing image aspect ratios from actual asset dimensions; fresh click tests land on How to Play before images finish lazy-loading.",
+  "reference_navigation_checked": [
+    "critical-profile",
+    "doubleshot-at-cap",
+    "synergy-audit",
+    "buttons-and-timers-wiki"
+  ]
 }

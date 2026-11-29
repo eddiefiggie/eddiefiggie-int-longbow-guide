@@ -11,6 +11,8 @@ def validate(s,d):
  assert set(d['source_links'])<=set(re.findall(r'href="(https:[^"]+)"',s)),'source links'
  tables=Counter(sha256(x.encode()).hexdigest() for x in re.findall(r'<table\b.*?</table>',s,re.S))
  for key,count in Counter(d['protected_tables']).items():assert tables[key]>=count,'canonical table changed'
+ for anchor in ('critical-profile','doubleshot-at-cap','synergy-audit'):
+  assert re.search(r'<details class="reference-detail"><summary>[^<]+</summary>\s*(?:<!--[^>]*-->\s*)?<h[23] id="'+anchor+r'"',s),anchor
  play=s[s.index('<h2 id="playing-it"'):s.index('<h2 id="gear"')]
  for text in ('How to Play','tactical recommendations','share the Epic Strike cooldown','does not remove sneak immunity','Only one elemental imbue is active','separate on-hit damage, not Spell Power','once its three pieces are equipped','ordinary Neutral to Stay Loud’s second','in-combat self-healing retains 4%','retain 64%','Pierce Deception is bought at 24, not 23','slot conflict unresolved','not every hazard','starts at ML4, not 1'):
   assert text in play,text
