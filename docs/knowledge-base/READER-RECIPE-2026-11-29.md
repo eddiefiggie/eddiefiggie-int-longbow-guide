@@ -30,8 +30,16 @@ Approved PDF assets were transferred through the authorized GitHub connector: ge
 
 ## Verification and measurement
 
-The HTML text-node word count (scripts/styles excluded, expanded reference tables included) is 34,668 before and 34,955 after: +287 words. This is an actionable-entry/PDF integration, not another reduction pass. Existing long explanations are linked, not copied into a second full build section.
+The HTML text-node word count (scripts/styles excluded, expanded reference tables included) is 34,668 before and 35,060 after: +392 words. This is an actionable-entry/PDF integration, not another reduction pass. Existing long explanations are linked, not copied into a second full build section.
 
 Local Chromium entry-point checks at 1280px and 390px verified keyboard download, exact downloaded PDF hash, seven loaded tree images, same-page anchors, the Favored Enemy reference link and no horizontal body overflow. Desktop/mobile top sections and PDF pages2/3 were visually inspected; three-page PDF content, versions and return links are checked automatically. Browser print output was generated; not every printed guide page was visually inspected. No live deployment or in-game mechanics test is claimed.
 
 The required source/sequence gate remains intact. New checks bind PDF content and generator/source hashes, reject stale manifests and bytes, and enforce America/Los_Angeles date/suffix sequencing against the prior main. Exact final full-suite and hosted-CI results are recorded in the candidate PR; preparation checks are not represented as a deployment.
+
+## Deployment review follow-up
+
+Root review identified that PR-only date/PDF checks could be bypassed by a direct main push or a Pacific midnight rollover. Pages now checks both before upload and immediately before deploy. It compares with the published build; same-build administrative reruns require identical index bytes and a matching manifest of current root pages, display assets and PDF. Missing live evidence, changed same-stamp content or a stale manifest blocks deployment. Unique per-run/per-attempt artifact names and publishing permissions remain unchanged. The reference was the Optimizer deployment gate (workflow blob `117f28f677430c2128422618a82ddbb670f604b2`, gate blob `dd472fecff54d8dfa65273eb9d65098c4ed2695d`), read only; no cross-project dependency or edits. The Guide additionally compares same-build content instead of trusting equal stamps alone.
+
+The FE explanation now explicitly applies +2 per acquired FE feat to attacks against favored targets, rather than tying each +2 solely to its individual named type. This follows the same coordinator-provided current Wiki semantics; no selections changed.
+
+Root directly observed heroic Sinew revision699166 and Petrifying War Bow revision633944 in internal Chrome on this date. Added the missing ML11 Sinew ladder entry (DC45 Will, base20/x3, conditional Elasticity, Lawful negative level, quest chest), reconciled the 10–14 band pointer, and added a clearly optional ML12 Petrifying control row with confirmed-natural20/DC27 Fortitude and its exact three crafting ingredients. This supplies earlier carry guidance, not a gear-selection or PDF change.
