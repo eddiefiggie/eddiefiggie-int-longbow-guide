@@ -19,3 +19,12 @@ class DoubleshotAccounting(unittest.TestCase):
   for k,v in {'Base_attack_bonus':728076,'Manyshot':721096,'Sentient_Weapon/Filigrees':719306,'Shadowdancer':720964,'Reaper_enhancements':719523}.items():self.assertEqual(d['receipts'][k],v)
   self.assertIn('Coordinating root',d['observer'])
   self.assertIn('Reapers</a> and', (ROOT/'index.html').read_text())
+
+ def test_exact_predecessor_and_mutations(self):
+  from doubleshot_preservation import predecessor
+  from hashlib import sha256
+  d=json.loads((ROOT/'tools/fixtures/doubleshot-accounting/preservation.json').read_text())
+  for path,row in d['files'].items():
+   raw=(ROOT/path).read_bytes()
+   self.assertEqual(sha256(predecessor(raw,path)).hexdigest(),row['before_sha256'])
+   with self.assertRaises(AssertionError):predecessor(raw+b'\n',path)

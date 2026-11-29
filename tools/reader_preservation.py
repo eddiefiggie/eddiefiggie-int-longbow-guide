@@ -5,6 +5,8 @@ import json
 from functools import lru_cache
 ROOT=Path(__file__).resolve().parents[1]
 def predecessor(raw, path='index.html'):
+    from doubleshot_preservation import predecessor as before_doubleshot
+    raw = before_doubleshot(raw, path)
     return _restore(raw, path, (ROOT/'tools/fixtures/field-guide/preservation.json').read_bytes())
 
 @lru_cache(maxsize=32)
