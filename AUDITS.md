@@ -904,3 +904,11 @@ historical fact is separate from this later authorized implementation.
 
 ## 29 November 2026 — DPS enhancement candidate
 Source-checked ordinary and Scourge purchase plans, conditional INT breakpoint trade, current planner screenshots; gear, feats and DP unchanged. See `evidence/dps-enhancements-2026-11-29.json`. Software/CI results belong in the candidate PR; no in-game validation or deployment implied.
+
+## 2026-11-29 — Music baseline / Sonata extension candidate
+
+Task-reported startup: read-only local git identity/status/ref inspection found original checkout `eddiefiggie/eddiefiggie-int-longbow-guide`, HEAD `916f23212434723045ff2ab5f8976045a67795b2` on `docs/chords-precision-20261128`; clean. Live main matched authorized `0e520f59c9ed076b981157c170c0b3d67abf699b`. Isolated worktree `feat/sonata-baseline-20261129` began at that exact base.
+
+Source evidence: coordinating root directly observed current Fatesinger through internal Chrome; Master row says progression5 but tier-three heading says10/level23. Own Chrome showed a blank page, not a verified denial reason. Pinned Maetrim DDOBuilderV2 `dfd96c44a44167655e46c278db1b7d3ed76b281b` (2.0.0.87) uses10/23 and enforces MinSpent. This is supporting implementation evidence, not authoritative game behavior. Owner approved Music2 baseline and Sonata1–3 at77–79 after the discrepancy was reported. The maintained selection and checks use the conservative gate.
+
+Current Fatesinger visual is a screenshot of the accessible Guide planner, not the game. Historical image and snapshots are preserved. Scope checks cover unchanged AP, other destiny trees, feats, gear and prior snapshots. Test results and exact candidate CI are reported in the PR; this entry does not assert an unobserved future run passed.

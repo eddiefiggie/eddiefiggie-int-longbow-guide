@@ -2,8 +2,10 @@
 import json,re,unittest
 from pathlib import Path
 from hashlib import sha256
+from sonata_preservation import predecessor_html
 ROOT=Path(__file__).resolve().parents[1]
 def validate(html,data):
+ html=predecessor_html(html)
  block=re.search(r'<div id="chords-of-fate">.*?</div>',html,re.S)
  assert block and block.group()+'\n'==data['paragraph_html']
  assert html.index('id="fatesinger-14"')<block.start()<html.index('id="third-tree-fatesinger-or-legendary-dreadnought-build-decision"')
@@ -30,7 +32,7 @@ class ChordsPrecision(unittest.TestCase):
  def test_current_reconciliation_and_immunity(self):
   d=json.loads((ROOT/'evidence/chords-precision-2026-11-28.json').read_text());s=(ROOT/'index.html').read_text()
   self.assertEqual(d['observed_at'],'2026-11-28T19:30:00Z')
-  for change in d['edits']:self.assertEqual(s.count(change['after']),1)
+  for change in d['edits']:self.assertEqual(predecessor_html(s).count(change['after']),1)
   for phrase in ('Both stuns require a stunnable target','no-save does not bypass stun immunity','https://ddowiki.com/page/Stunned'):
    self.assertIn(phrase,s)
   self.assertEqual(sha256((ROOT/'versions/11-28-26.4.html').read_bytes()).hexdigest(),d['published_snapshot_sha256'])

@@ -279,3 +279,7 @@ For a change, identify the problem, exact source/variant, prerequisites, tradeof
 
 ## DPS enhancements — 29 November 2026
 Owner-approved ordinary 41/12/15/12. Scourge retains Harper INT when a modifier/trance breakpoint matters (41/12/17/10); otherwise uses DPS path. All paths retain survival purchases, gear, feats and destinies. Source record and generated planner: `tools/fixtures/dps-enhancements/selection.json`. No unrestricted DPS claim.
+
+## 2026-11-29 — Arrow-free Fatesinger baseline
+
+Owner approved the prerequisite-adjusted route: Music of the Spider Queen2 replaces Arrow2 at 76; Sonata1–3 at77–79. Keep35 Shiradi/27 Shadowdancer/14 Fatesinger and all AP/gear/feats. The Wiki tier-three heading and Master own-row progression conflict; pinned DDOBuilderV2 uses10 spent. The route meets that stricter gate. No in-game verification is claimed. Extra points finish35/28/28 at91; point88 is banked for Arcane Resonance at89. Arrow remains only an optional two-point swap.

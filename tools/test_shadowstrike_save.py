@@ -102,6 +102,18 @@ def validate(html, raw, record):
             require(norm(visible_text(Document(change['before']).root)) == reviewed_text,
                     'retained curse context predecessor')
             reviewed_text = norm(visible_text(Document(change['after']).root))
+            # The approved Arrow-free successor changes the surrounding rotation,
+            # not Shadowstrike's save/DC. Keep these semantic guards on current HTML.
+            successor = json.loads((ROOT / 'tools/fixtures/fatesinger-sonata/preservation.json').read_text())
+            pattern = r'<li><strong>Abilities designated Epic Strikes</strong>.*?</li>'
+            contexts = [(re.search(pattern, h['before'], re.S), re.search(pattern, h['after'], re.S))
+                        for h in successor['hunks']]
+            contexts = [(a.group(), b.group()) for a, b in contexts if a and b]
+            require(len(contexts) == 1, 'one reviewed Music context successor')
+            before, after = contexts[0]
+            require(norm(visible_text(Document(before).root)) == reviewed_text,
+                    'retained precision context predecessor')
+            reviewed_text = norm(visible_text(Document(after).root))
         require(text == reviewed_text, 'reviewed curse context changed')
         if tag == 'li':
             require(text.count(DC) == 1, 'literal source DC formula')

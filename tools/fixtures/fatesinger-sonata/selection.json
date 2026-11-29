@@ -1,0 +1,208 @@
+{
+  "base": "0e520f59c9ed076b981157c170c0b3d67abf699b",
+  "build": "11-29-26.2",
+  "source": "evidence/sonata-gate-investigation-2026-11-29.json",
+  "catalog": {
+    "core1": {
+      "name": "Fate Singer's Repertoire",
+      "cost": 1,
+      "ranks": 1,
+      "gate": 0,
+      "tier": 0,
+      "level": 20,
+      "requires": []
+    },
+    "pluck": {
+      "name": "Pluck of a String",
+      "cost": 2,
+      "ranks": 1,
+      "gate": 1,
+      "tier": 1,
+      "level": 20,
+      "requires": []
+    },
+    "harmonic": {
+      "name": "Harmonic Resonance",
+      "cost": 2,
+      "ranks": 1,
+      "gate": 1,
+      "tier": 1,
+      "level": 20,
+      "requires": []
+    },
+    "core2": {
+      "name": "Intoxicating Presence",
+      "cost": 1,
+      "ranks": 1,
+      "gate": 5,
+      "tier": 0,
+      "level": 23,
+      "requires": [
+        "core1"
+      ]
+    },
+    "core3": {
+      "name": "Glitter of Fame",
+      "cost": 1,
+      "ranks": 1,
+      "gate": 10,
+      "tier": 0,
+      "level": 26,
+      "requires": [
+        "core2"
+      ]
+    },
+    "pianissimo": {
+      "name": "Pianissimo",
+      "cost": 1,
+      "ranks": 3,
+      "gate": 5,
+      "tier": 2,
+      "level": 20,
+      "requires": []
+    },
+    "master": {
+      "name": "Master the Acoustics",
+      "cost": 1,
+      "ranks": 3,
+      "gate": 10,
+      "tier": 3,
+      "level": 23,
+      "requires": []
+    },
+    "sonata": {
+      "name": "The Sonata to Serve",
+      "cost": 1,
+      "ranks": 3,
+      "gate": 10,
+      "tier": 3,
+      "level": 23,
+      "requires": []
+    },
+    "music": {
+      "name": "Music of the Spider Queen",
+      "cost": 1,
+      "ranks": 3,
+      "gate": 1,
+      "tier": 1,
+      "level": 20,
+      "requires": []
+    },
+    "jack": {
+      "name": "Jack of all trades",
+      "cost": 1,
+      "ranks": 3,
+      "gate": 1,
+      "tier": 1,
+      "level": 20,
+      "requires": []
+    },
+    "core4": {
+      "name": "Hear my Voice Friend",
+      "cost": 1,
+      "ranks": 1,
+      "gate": 20,
+      "tier": 0,
+      "level": 26,
+      "requires": [
+        "core3"
+      ]
+    },
+    "ballads": {
+      "name": "Great Ballads of War",
+      "cost": 1,
+      "ranks": 3,
+      "gate": 20,
+      "tier": 4,
+      "level": 26,
+      "requires": []
+    },
+    "resonance": {
+      "name": "Resonance of Fate: Arcane",
+      "cost": 2,
+      "ranks": 1,
+      "gate": 20,
+      "tier": 4,
+      "level": 26,
+      "requires": []
+    },
+    "rhythm": {
+      "name": "The Rhythm to Reign",
+      "cost": 1,
+      "ranks": 3,
+      "gate": 10,
+      "tier": 3,
+      "level": 23,
+      "requires": []
+    }
+  },
+  "purchases": {
+    "22": [
+      "core1",
+      "pluck"
+    ],
+    "24": [
+      "harmonic",
+      "core2"
+    ],
+    "25": [
+      "music",
+      "music",
+      "pianissimo",
+      "pianissimo"
+    ],
+    "27": [
+      "core3"
+    ],
+    "28": [
+      "master",
+      "master",
+      "master"
+    ]
+  },
+  "extension": {
+    "77": [
+      "sonata"
+    ],
+    "78": [
+      "sonata"
+    ],
+    "79": [
+      "sonata"
+    ],
+    "80": [
+      "pianissimo"
+    ],
+    "81": [
+      "jack"
+    ],
+    "82": [
+      "jack"
+    ],
+    "83": [
+      "jack"
+    ],
+    "84": [
+      "core4"
+    ],
+    "85": [
+      "ballads"
+    ],
+    "86": [
+      "ballads"
+    ],
+    "87": [
+      "ballads"
+    ],
+    "88": [],
+    "89": [
+      "resonance"
+    ],
+    "90": [
+      "rhythm"
+    ],
+    "91": [
+      "lithe3"
+    ]
+  }
+}

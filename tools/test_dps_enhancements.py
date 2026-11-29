@@ -33,9 +33,11 @@ class DPSPlan(unittest.TestCase):
    self.assertIn(f'href="enhancement-planner.html#tree-{tree}"',s)
  def test_exact_predecessor_and_unchanged_allocations(self):
   d=json.loads((ROOT/'tools/fixtures/dps-enhancements/preservation.json').read_text());s=(ROOT/'index.html').read_text();r=d['files']['index.html']
+  from sonata_preservation import predecessor_html as before_sonata
+  current=s;s=before_sonata(s)
   self.assertEqual(hashlib.sha256(s.encode()).hexdigest(),r['after_sha256'])
-  self.assertEqual(hashlib.sha256(predecessor_html(s).encode()).hexdigest(),r['before_sha256'])
-  old=predecessor_html(s)
+  self.assertEqual(hashlib.sha256(predecessor_html(current).encode()).hexdigest(),r['before_sha256'])
+  old=predecessor_html(current)
   # DP table, feats and gear blocks remain literal; revised AP-dependent ruby arithmetic is separately source-owned.
   for start,end in [('id="heroic-feats"','id="skills"'),('id="destiny-points-by-level"','id="playing-it"')]:
    self.assertEqual(s[s.index(start):s.index(end)],old[old.index(start):old.index(end)])
