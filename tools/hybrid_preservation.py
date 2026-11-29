@@ -50,6 +50,9 @@ def _restore_exact(path, raw, scope_raw):
 
 def restore_file(path, raw, *, scope=None):
     raw = raw if isinstance(raw, bytes) else raw.encode()
+    # Reverse only the exact authorized .8 files before the fixed hybrid scope.
+    from bow_ruby_preservation import predecessor_file_bytes
+    raw = predecessor_file_bytes(path, raw)
     if scope is None:
         return _restore_exact(path, raw, FIXTURE.read_bytes())
     row = scope['files'][path]

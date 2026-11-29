@@ -4,7 +4,7 @@ import json
 import re
 import unittest
 from pathlib import Path
-from bow_ruby_preservation import predecessor_html
+from bow_ruby_preservation import FILES, predecessor_file_bytes, predecessor_html
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -28,6 +28,11 @@ class BowRubyNotes(unittest.TestCase):
         for phrase in ('+166 Equipment Spell Power', '+169 Equipment Cold and Electric', 'unscored variant'):
             with self.subTest(phrase=phrase), self.assertRaises(AssertionError):
                 validate_note(source.replace(phrase, '[removed]'))
+        for path, (_, prior_sha) in FILES.items():
+            raw = (ROOT / path).read_bytes()
+            self.assertEqual(hashlib.sha256(predecessor_file_bytes(path, raw)).hexdigest(), prior_sha)
+            with self.assertRaises(AssertionError):
+                predecessor_file_bytes(path, raw + b"\n")
         selection = json.loads((ROOT / 'tools/fixtures/wisdom-loadout/selection.json').read_text())
         bow = next(item for item in selection['items'] if item['slot'] == 'Main Hand')
         self.assertEqual([(s['color'], s['fill'], s['ml']) for s in bow['sockets']],

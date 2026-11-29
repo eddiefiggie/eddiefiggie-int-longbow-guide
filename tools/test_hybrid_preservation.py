@@ -22,7 +22,8 @@ class HybridPreservationTests(unittest.TestCase):
             for change in scope['files'][path]['reviewed_replacements']:
                 self.assertEqual(roundtrip.count(change['before']), 1)
                 roundtrip = roundtrip.replace(change['before'], change['after'], 1)
-            self.assertEqual(roundtrip.encode(), raw)
+            from bow_ruby_preservation import predecessor_file_bytes
+            self.assertEqual(roundtrip.encode(), predecessor_file_bytes(path, raw))
 
     def test_stale_extra_and_rehashed_mutations_cannot_change_fixed_predecessor(self):
         for path in p.BASE_FILES:
