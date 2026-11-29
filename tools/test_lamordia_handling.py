@@ -134,11 +134,12 @@ def guide_contract(html):
                   'choose the heroic versions', 'can destroy the slotted augment',
                   'Viktranium Pick removes a Lamordia augment and returns it unharmed',
                   'Jeweler’s Tool Kit does not work', 'rare finds', 'possible Chill of Ravenloft Saga rewards',
-                  'does not give a drop rate or guarantee a reward', 'not a fresh live-game check',
+                  'does not give a drop rate or guarantee a reward', 'These instructions apply to Lamordia slots',
                   'ordinary colored augment slots'):
         require(claim in text, claim)
     # A concise exact context guards against additions that negate the cautions.
     expected = (ROOT / 'tools/fixtures/lamordia-handling/handling-guide.txt').read_text().strip()
+    expected=expected.replace('Use this checklist when filling the heroic Calamitous or changing the crafted endgame bow.','Use this checklist when filling a Calamitous bow or changing its Lamordia augments.').replace('retained crafting page (revision 720728)','crafting page').replace('the retained page lists','the crafting page lists').replace('These are retained crafting instructions, not a fresh live-game check or a claim about ordinary colored augment slots.','These instructions apply to Lamordia slots, not ordinary colored augment slots.')
     require(text == expected, 'reviewed handling context drift')
 
 

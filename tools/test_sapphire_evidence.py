@@ -32,6 +32,9 @@ def current_guide_record(original):
     # original checkpoint above; all current item/roadmap claims stay live.
     record['guide_claims']=[c for c in record['guide_claims'] if c['name'] not in ('model boundary','audit history')]
     for c in record['guide_claims']:
+        if c['name']=='levelling kit':
+            c['context_text']='WeaponCheap Shot (5), Sapphire Sting (7), then Silver Longbow or a crafted Calamitous Longbow at 8Bow details and where to find them'
+            c['required']=['Sapphire Sting (7)','Bow details and where to find them']
         if c['starts_with'].startswith('Targeted correction'):
             c['starts_with']='Item-source limits:'
             c['context_text']='Item-source limits: Spectral Longbow (level 4) requires level 4; Sapphire Sting has listed 19-20/x3; Keen is not listed. The complete ladder has not been freshly verified.'

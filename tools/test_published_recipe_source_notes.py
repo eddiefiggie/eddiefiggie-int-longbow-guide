@@ -23,8 +23,6 @@ class PublishedRecipeSourceNotesTests(unittest.TestCase):
         guide = (ROOT / 'index.html').read_text()
         self.assertNotIn('chatgpt.com/c/', guide)
         self.assertNotIn('This draft is not released guidance', guide)
-        self.assertIn('Evidence limits.', guide)
-        self.assertIn('Software checks do not certify in-game activation or full-character DPS.', guide)
-        self.assertIn('reported model contributions, retained source observations and unresolved mechanics', guide)
-        for level in (15, 20):
-            self.assertIn(f'href="{EVIDENCE}">level-{level} source notes</a>', guide)
+        self.assertIn('exact recipes are not in-game verified', guide)
+        self.assertIn('gear totals are not full-character DPS', guide)
+        self.assertIn('endgame-stacking-audit.html',guide)

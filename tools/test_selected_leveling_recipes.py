@@ -38,8 +38,8 @@ class SelectedLevelingRecipes(unittest.TestCase):
             for name in names:
                 with self.subTest(level=level, name=name):
                     self.assertIn(name, section)
-            self.assertIn('href="evidence/gear-recipes-2026-11-18.json"', section)
-            self.assertIn(f'level-{level} source notes', section)
+            self.assertIn(f'Level-{level} outfit:', section)
+            self.assertTrue((ROOT/'evidence/gear-recipes-2026-11-18.json').is_file())
             self.assertNotIn('https://chatgpt.com/c/', section)
             self.assertIn('https://ddowiki.com/', section)
 

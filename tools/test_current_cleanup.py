@@ -14,13 +14,13 @@ class Text(HTMLParser):
  def handle_data(self,s):
   if not self.skip:self.parts.append(s)
 def reader_text(s):return ' '.join(' '.join(Text(s).parts).split())
-BANNED=('Quicken','Arrow of Discord','Increased Empathy','Favored Hunter is no longer','Vistani splash','What the audit changed','earlier passive Doubleshot 128','39-point challenger','former level-20 kit')
+BANNED=('Quicken','Arrow of Discord','Increased Empathy','Favored Hunter is no longer','Vistani splash','What the audit changed','earlier passive Doubleshot 128','39-point challenger','former level-20 kit','dataset','solver','transferred model','source packet was unavailable','report was not replayed','independent reviewer','implementation received','supplied report','repeating crossbows','direct recheck unavailable','rechecks remain unavailable','structural checks','source receipts')
 def validate(s):
  t=reader_text(s)
- for phrase in BANNED:assert phrase not in t,phrase
+ for phrase in BANNED:assert phrase.casefold() not in t.casefold(),phrase
  row=re.search(r'<tr><td>35</td>.*?</tr>',s,re.S).group()
  assert '+3% dodge bypass' in row and '+3% dodge</td>' not in row
- for phrase in ('only rank 3 adds +1 Sneak Attack Die','Neither damage bonus needs a Listen save','only against a stunnable target','shared Epic Strike cooldown','41 HW / 12 DWS / 17 Harper / 10 AA','Technician 1 is the default at level 29','Jack 2 gives +2 all skills','HA63','one negative level on a Lawful wearer'):
+ for phrase in ('only rank 3 adds +1 Sneak Attack Die','Neither damage bonus needs a Listen save','only against a stunnable target','shared Epic Strike cooldown','41 HW / 12 DWS / 17 Harper / 10 AA','Technician 1 is the default at level 29','Jack 2 gives +2 all skills','Healing Amplification +63','one negative level on a Lawful wearer'):
   assert phrase in s,phrase
  return True
 class CurrentCleanup(unittest.TestCase):

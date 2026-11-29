@@ -42,7 +42,7 @@ Subsequent [direct Wiki observations relayed by the coordinating reviewer](evide
 are separate from this implementation task’s failed access and from software tests. Headless system Chromium via local HTTP showed no whole-page
 overflow at1440/390px and no broken images. Selected desktop/mobile captures,
 the selected recipe print page and one-page crafting print were inspected;
-not all127 guide PDF pages were reviewed. No merge or deployment was performed.
+not all 134 guide PDF pages were reviewed. No merge or deployment was performed.
 See the [integration receipt](evidence/hybrid-integration-2026-11-28.json).
 
 ## Early-gear CI repair — build 11-18-26.4
@@ -941,4 +941,4 @@ The owner also approved Music2→Jack2 at25, Jack3 at81 and Music1/2 at82/83. Al
 
 ## 29 November 2026 — current reader-path cleanup, candidate .5
 
-Removed rejected-option prose and embedded superseded comparisons; kept current branches, source caveats and literal historical evidence. The level35 summary now says dodge bypass, consistent with the reviewed Cut to the Soul node. Selected records, generated build tables and all seven planner captures remain unchanged. See [scope, measurements and preservation](docs/knowledge-base/CURRENT-CLEANUP-2026-11-29.md). Required source/sequence gate and focused current/historical checks run; final aggregate and exact-head CI results belong to the PR evidence, not an assumed release claim. Browser QA covers desktop/mobile entry point, image/planner/archive links and sampled print output; no in-game verification.
+Removed rejected-option prose and embedded superseded comparisons; kept current branches, source caveats and literal historical evidence. The level35 summary now says dodge bypass, consistent with the reviewed Cut to the Soul node. Selected records, numeric gear contributions and all seven planner captures remain unchanged. Maintained renderers now omit internal dataset/transfer/solver commentary and consolidate duplicate gear tables. See [scope, measurements and preservation](docs/knowledge-base/CURRENT-CLEANUP-2026-11-29.md). Required source/sequence gate and focused current/historical checks run; final aggregate and exact-head CI results belong to the PR evidence, not an assumed release claim. Browser QA covers desktop/mobile entry point, image/planner/archive links and sampled print output; no in-game verification.

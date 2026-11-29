@@ -1,6 +1,6 @@
 # INT Longbow Guide
 
-Selected candidate **11-29-26.5** removes superseded advice and comparisons from the current reader path. It preserves the .4 build, gear and legal purchase sequences, and corrects the level-35 summary to **dodge bypass**. No allocation changes; publication follows review.
+Selected candidate **11-29-26.5** removes superseded advice and comparisons from the current reader path. It also removes internal dataset/solver commentary and duplicate gear tables. It preserves the .4 build, gear and legal purchase sequences, and corrects the level-35 summary to **dodge bypass**. No allocation changes; publication follows review.
 
 ## Dated implementation history
 

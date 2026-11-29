@@ -13,7 +13,7 @@ The current page describes the selected .4 build without rejected-option discuss
 | Dated audit/change log and old item-source list | Linked .4 source/audit history; current acquisition links and evidence limitations remain |
 | Hypothetical former-kit alacrity and Doubleshot comparisons | Current same-type overlap and full-character timing caveats remain |
 
-Current alternatives retained include Stealthy for Reflex, Two Places at Once for lower-skull concealment, Scourge variants, later DP spending, conditional feat/element/gear choices and the Dreadnought survivability dial. No selection record, generated build table, source-reference fixture or planner image changed. Level 35's summary now says **dodge bypass**, matching the already-reviewed Cut to the Soul record; it does not grant defensive Dodge.
+Current alternatives retained include Stealthy for Reflex, Two Places at Once for lower-skull concealment, Scourge variants, later DP spending, conditional feat/element/gear choices and the Dreadnought survivability dial. No selection record, source-reference fixture or planner image changed. Generated gear headings and prose now use player language; duplicate tables were consolidated without changing their numeric inputs or contributions. Level 35's summary now says **dodge bypass**, matching the already-reviewed Cut to the Soul record; it does not grant defensive Dodge.
 
 ## Preservation and checks
 
@@ -23,6 +23,8 @@ The new regression rejects Quicken, Arrow, rejected Vistani splash, Increased Em
 
 ## Reader measurements and browser checks
 
-Same Chromium procedure on .4 and .5: main text with all expandable references open falls **52,054 → 41,019 words (21.2%)**. Main-reading text excluding expandable references falls **27,481 → 26,349 (4.1%)**. These include table text and exclude sidebar navigation; the receipt records the measurement method.
+Same Chromium procedure on .4 and .5: main text with all expandable references open falls **52,054 → 38,767 words (25.5%)**. Main-reading text excluding expandable references falls **27,481 → 25,362 (7.7%)**. These include table text and exclude sidebar navigation; the receipt records the measurement method.
 
-Desktop 1280×900 and mobile 390×844: navigation, seven image loads, image zoom, accessible planner and archived deep link checked; no page overflow or JavaScript errors. A4 PDF generated (141 pages); sampled output inspected. Full print pagination was not exhaustively reviewed. No fresh Wiki research or in-game testing was needed for this editorial pass. The source-backed dodge-bypass correction uses existing independently reviewed records.
+Desktop 1280×900 and mobile 390×844: navigation, seven image loads, image zoom, accessible planner and archived deep link checked; no page overflow or JavaScript errors. A4 PDF generated (134 pages); sampled output inspected. Full print pagination was not exhaustively reviewed. No fresh Wiki research or in-game testing was needed for this editorial pass. The source-backed dodge-bypass correction uses existing independently reviewed records.
+
+The additional owner-requested pass removes the repeating-crossbow dataset note from all three early gear bands, replaces empty dataset entries with “No specific recommendation,” and removes solver, transfer and source-access commentary. `hybrid_loadout.py` and the maintained leveling sections generate the revised wording. Technical limitations remain in the external gear reference and original evidence. Current tests check real item rows, numeric inputs and source links, while older wording contracts remain tested on exact historical predecessors.

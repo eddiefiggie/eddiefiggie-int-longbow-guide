@@ -128,7 +128,7 @@
     "evidence/tree-image-sources.json": "7d78fe12647f44704e3e0ccc261b2c92d231d75fcae6900ea0891f3248590073"
   },
   "generated_blocks": {
-    "wisdom-onepage-summary": "2af7dfa548c85c87b7f6d117384c65b6b86cb6a6768fdd8b4b721557d06df90f",
+    "wisdom-onepage-summary": "daf165ab2d178139b482faa8fa8a9e4a639d99dc792cf2e7b7b467cc887ace8e",
     "DPS-TREE-hw": "8e139b2bba21cc1683d01b83370e9b46ff39bbe00a3f4eaf2457e97b1f1045c3",
     "DPS-TREE-dws": "7754903c189bd92091d45cb23ebab9b3e859f72d8f847d3fa6670c36455244ca",
     "DPS-TREE-harper": "2a618b00383eafdd7484ce32d44d635cb3c850be1f3207f56770e0563cb4ead2",
@@ -137,14 +137,14 @@
     "CURRENT-DESTINY-shadowdancer": "600d9237cc14740160922b62537241e49826b316a496a078e3a06ac292d263c7",
     "CURRENT-DESTINY-fatesinger": "23641e3f8c78908acbcbb17d240a1ee7b77bce307b29b3428aa1f53cf136e77e",
     "DPS-PROGRESSION": "8987c54f36e34d27735ee7348264bc091e838ee4254a27e23b7b7d548f1d3781",
-    "wisdom-loadout-recipe": "3d373b3b0ad46376f9e66970cd65cc87ae37261129457e0e0c9de60206a00121",
-    "hybrid-acquisition": "f246292846b94121216545ab7af414984ff3ea34d68d8c3c81fc2af02429305c",
-    "selected-stacking-summary": "454d03c0f6a471ff2a23988dcd5a49470b2d96afc7e458b565c2b7ea3bd0f619",
-    "wisdom-affix-priority": "aa89c4f752658f6e25dc6ff6a73f82fbb885d7f400c626d4d27215c1c718ed76"
+    "wisdom-loadout-recipe": "70b347f088b863b8f0c3ddb0a949f1a9f16707a081c4efc58f28a162a3cee236",
+    "hybrid-acquisition": "5108271a8131c6fb82630a04433a845a2f8be120563676d0ff71e4209322b3ba",
+    "selected-stacking-summary": "536e09bc33499b81edea8808c75f46fa1b73478d35d4c37f404a63ac942cd03c",
+    "wisdom-affix-priority": "8695c33f993ec4a97b2d91e1499bd27b2378cfe7acdcb27d5cf80ec82462d69a"
   },
   "all_reader_words": {
     "before": 52580,
-    "after": 41456
+    "after": 39187
   },
   "removed": [
     "Quicken rejected-feat discussion",
@@ -152,10 +152,13 @@
     "Vistani rejected splash/tome allocation",
     "Increased Empathy comparison",
     "superseded kit scenarios, bow scores, optimizer experiments and audit log from homepage",
-    "former allocation change commentary"
+    "former allocation change commentary",
+    "Repeating-crossbow dataset note in all three early gear bands",
+    "Internal solver/transfer/source-access commentary",
+    "Duplicate rendered gear-bonus tables"
   ],
   "retained": [
-    "All selected purchases and gear",
+    "All selected purchases, gear and numeric contributions",
     "Scourge variants",
     "Reflex Stealthy alternative",
     "Two Places at Once lower-skull swap",
@@ -170,8 +173,8 @@
       "allMainWords": 52054
     },
     "after": {
-      "mainReadingWords": 26349,
-      "allMainWords": 41019
+      "mainReadingWords": 25362,
+      "allMainWords": 38767
     },
     "images": 7,
     "zoom": true,
@@ -189,5 +192,21 @@
     "method": "git remote -v; rev-parse HEAD; ls-remote origin refs/heads/main; fetch main; isolated worktree at exact approved main",
     "gate": "passed: correct identity and live main; clean previous-task worktree; new branch exact approved base",
     "evidence_class": "task-reported"
-  }
+  },
+  "generated_blocks_before": {
+    "wisdom-onepage-summary": "2af7dfa548c85c87b7f6d117384c65b6b86cb6a6768fdd8b4b721557d06df90f",
+    "DPS-TREE-hw": "8e139b2bba21cc1683d01b83370e9b46ff39bbe00a3f4eaf2457e97b1f1045c3",
+    "DPS-TREE-dws": "7754903c189bd92091d45cb23ebab9b3e859f72d8f847d3fa6670c36455244ca",
+    "DPS-TREE-harper": "2a618b00383eafdd7484ce32d44d635cb3c850be1f3207f56770e0563cb4ead2",
+    "DPS-TREE-aa": "168dd6254b51a4f6d04217a84e8ad4c20a89d0e2bf4ebd1b38644a61507cfa11",
+    "CURRENT-DESTINY-shiradi": "fb65a60b98614f33295cd7ba0023ef59a5dec2f6f781b62e6337bc81d59847e5",
+    "CURRENT-DESTINY-shadowdancer": "600d9237cc14740160922b62537241e49826b316a496a078e3a06ac292d263c7",
+    "CURRENT-DESTINY-fatesinger": "23641e3f8c78908acbcbb17d240a1ee7b77bce307b29b3428aa1f53cf136e77e",
+    "DPS-PROGRESSION": "8987c54f36e34d27735ee7348264bc091e838ee4254a27e23b7b7d548f1d3781",
+    "wisdom-loadout-recipe": "3d373b3b0ad46376f9e66970cd65cc87ae37261129457e0e0c9de60206a00121",
+    "hybrid-acquisition": "f246292846b94121216545ab7af414984ff3ea34d68d8c3c81fc2af02429305c",
+    "selected-stacking-summary": "454d03c0f6a471ff2a23988dcd5a49470b2d96afc7e458b565c2b7ea3bd0f619",
+    "wisdom-affix-priority": "aa89c4f752658f6e25dc6ff6a73f82fbb885d7f400c626d4d27215c1c718ed76"
+  },
+  "additional_scope": "Owner requested removal of internal dataset, solver, transfer, source-access and revision-process commentary from the player path. Updated maintained renderers; selected input records and numeric gear contributions unchanged."
 }

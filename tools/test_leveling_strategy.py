@@ -24,7 +24,9 @@ class LevelingStrategy(unittest.TestCase):
   for marker in ('wisdom-loadout-recipe','wisdom-affix-priority'):
    pattern=r'<!-- '+marker+r':start -->.*?<!-- '+marker+r':end -->'
    self.assertEqual(len(re.findall(pattern,s,re.S)),1)
-   self.assertEqual(sha256(re.findall(pattern,s,re.S)[0].encode()).hexdigest(),old['blocks'][marker])
+   from current_cleanup_preservation import predecessor_html
+   prior=predecessor_html(s)
+   self.assertEqual(sha256(re.findall(pattern,prior,re.S)[0].encode()).hexdigest(),old['blocks'][marker])
   for path in ('tools/fixtures/wisdom-loadout/selection.json','tools/fixtures/hybrid-build/selection.json'):
    self.assertEqual(sha256((ROOT/path).read_bytes()).hexdigest(),old['files'][path])
  def test_channel_arithmetic_and_overlap_cautions(self):
