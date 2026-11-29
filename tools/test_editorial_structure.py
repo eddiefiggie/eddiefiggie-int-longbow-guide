@@ -7,6 +7,8 @@ ROOT=Path(__file__).resolve().parents[1]
 LEDGER=ROOT/'evidence/editorial-2026-11-28.json'
 def digest(text):return sha256(text.encode()).hexdigest()
 def validate(html,ledger):
+ from dps_enhancement_preservation import predecessor_html
+ html=predecessor_html(html)
  # Apply only the source-reviewed Chords corrections before comparing the
  # immutable editorial baseline. Current Chords tests check the new wording.
  precision=json.loads((ROOT/'evidence/chords-precision-2026-11-28.json').read_text())

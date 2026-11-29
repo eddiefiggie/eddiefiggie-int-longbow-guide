@@ -1,0 +1,31 @@
+{
+  "method": "Actual browser element screenshots of generated enhancement-planner.html, headless Chromium (user-scoped @sparticuz/chromium); not in-game or third-party planner captures.",
+  "planner_sha256": "ad6a3fd058e5248b6c61fed9cce256b80aaa45e840f74dfac7e95bf9e6a7b1d2",
+  "images": {
+    "img/dps-hw.png": "63ed953d9611414128cf887829d6ad17283f838e1f6ce3ef511398caa0fb7fed",
+    "img/dps-dws.png": "670182c7f9e335b8bae9bedd8764d2706bbc3a4ae8cc46e8014bfb7c72dd8d3a",
+    "img/dps-harper.png": "f36be6b0135bfb723ea034aac7f3da07971093c63b0eeb6e6893526e9157df22",
+    "img/dps-aa.png": "ebc99d273cd398005ba843de74f0b07201175fd51267968c58b29ae44dd8b6df"
+  },
+  "local_entry_checks": [
+    {
+      "width": 1440,
+      "contents_navigation": true,
+      "all_images_loaded": true,
+      "accessible_map_link": true,
+      "scourge_disclosure": true,
+      "page_overflow": false,
+      "expanded_print_table_visible": true
+    },
+    {
+      "width": 390,
+      "contents_navigation": true,
+      "all_images_loaded": true,
+      "accessible_map_link": true,
+      "scourge_disclosure": true,
+      "page_overflow": false,
+      "expanded_print_table_visible": true
+    }
+  ],
+  "limits": "Not physical devices, live deployment or in-game training."
+}

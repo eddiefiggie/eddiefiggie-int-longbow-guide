@@ -11,7 +11,7 @@ def validate(html):
     rows = re.findall(r'<tr>.*?</tr>', html, re.S)
     purchases = [r for r in rows if 'Walker’s Guidance' in r and
                  ('Horizon:' in r or 'Horizon Walker:' in r)]
-    assert len(purchases) == 2, 'both selected purchase rows'
+    assert len(purchases) == 3, 'roadmap, ordinary and Scourge purchase rows'
     assert all(r.startswith('<tr><td>14</td>') for r in purchases), 'selected character level 14'
     tier = next(r for r in rows if 'Walker Training II' in r and '<td>4</td>' in r)
     assert '(purchased at character level 14 in this Guide’s plan)' in tier
@@ -29,6 +29,16 @@ def validate(html):
 class WalkersGuidanceTimingTests(unittest.TestCase):
     def test_selected_plan_and_repeated_advice(self):
         validate((ROOT / 'index.html').read_text())
+
+    def test_each_purchase_row_rejects_early_guidance(self):
+        html = (ROOT / 'index.html').read_text()
+        rows = [r for r in re.findall(r'<tr>.*?</tr>', html, re.S)
+                if 'Walker’s Guidance' in r and ('Horizon:' in r or 'Horizon Walker:' in r)]
+        self.assertEqual(len(rows), 3)
+        for row in rows:
+            with self.subTest(row=row):
+                with self.assertRaises(AssertionError):
+                    validate(html.replace(row, row.replace('<td>14</td>', '<td>9</td>', 1), 1))
 
     def test_negative_controls(self):
         html = (ROOT / 'index.html').read_text()

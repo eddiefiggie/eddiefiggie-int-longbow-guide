@@ -1,3 +1,5 @@
+Candidate **11-29-26.1** adopts 41 HW / 12 DWS / 15 Harper / 12 AA, with an explicit Scourge keep-INT variant. Run `python3 tools/build_enhancement_plan.py` before the existing builders. The new maintained purchase record is `tools/fixtures/dps-enhancements/selection.json`; `hybrid-build/selection.json` preserves the preceding allocation. Current screenshots show the Guide planner, not the game.
+
 # INT Longbow Guide
 
 Candidate **11-28-26.5** clarifies the Chords explanation: Pluck shares the Epic Strike cooldown, Arrow lists 15 seconds without an independence claim, and both stuns require a stunnable target. See the [relayed Chrome recheck](evidence/chords-precision-2026-11-28.json). No allocations or gear changed; publication is separate.
