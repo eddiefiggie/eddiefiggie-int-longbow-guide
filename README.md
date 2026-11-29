@@ -1,6 +1,8 @@
 # INT Longbow Guide
 
-Candidate **11-29-26.12** applies the [source-scoped Wiki audit](docs/knowledge-base/AUDIT-11-29-26.12.md), corrects non-full-BAB feat timing, qualifies the Seeker/INT conflicts, and synchronizes the three-page Field Guide. Gear and AP/DP choices are unchanged. The published level-36 Legendary Trick Shot choice is retained conditionally while slot evidence is clarified; no feat replacement is selected. Based on .11 main `ea94fbe7c3e9f49924f4a3ec0b6d488ea23f1b7a`; not a deployment receipt.
+Candidate **11-29-26.13** refreshes How to Play around the selected build’s situational opportunities and trims repeated instructions. All selections, source qualifications and the approved three-page PDF design remain unchanged. See the [play-guide preservation and QA report](docs/knowledge-base/PLAY-GUIDE-11-29-26.13.md). Based on published .12 main `1737240766c171172002e54707384a4224f8f39d`; not a deployment receipt.
+
+Historical candidate **11-29-26.12** applies the [source-scoped Wiki audit](docs/knowledge-base/AUDIT-11-29-26.12.md), corrects non-full-BAB feat timing, qualifies the Seeker/INT conflicts, and synchronizes the three-page Field Guide. Gear and AP/DP choices are unchanged. The published level-36 Legendary Trick Shot choice is retained conditionally while slot evidence is clarified; no feat replacement is selected. Based on .11 main `ea94fbe7c3e9f49924f4a3ec0b6d488ea23f1b7a`; not a deployment receipt.
 
 ## Prior dated work
 

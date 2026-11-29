@@ -15,13 +15,14 @@ def validate(html):
     assert all(r.startswith('<tr><td>14</td>') for r in purchases), 'selected character level 14'
     tier = next(r for r in rows if 'Walker Training II' in r and '<td>4</td>' in r)
     assert '(purchased at character level 14 in this Guide’s plan)' in tier
-    explanations = [x for x in re.findall(r'<p>.*?</p>', html, re.S)
-                       if x.startswith('<p><strong>Walker’s Guidance, purchased')]
-    assert len(explanations)==1, 'one selected timing explanation'
-    explanation=explanations[0]
-    assert '<strong>Walker’s Guidance, purchased at 14:</strong>' in explanation
-    assert '<strong>From character level 14 in this Guide’s plan, use Walker’s Guidance</strong>' in html
-    assert 'do not count on this button before its planned purchase.' in html
+    # The current situational guide replaces the old repeated instruction.
+    # Keep timing, eligible effects and the actual-route warning explicit.
+    explanations = [x for x in re.findall(r'<li>.*?</li>', html, re.S)
+                    if x.startswith('<li><strong>When pressured:</strong>')]
+    assert len(explanations) == 1, 'one selected pressure response'
+    assert 'Walker’s Guidance for eligible Reflex hazards after 14' in explanations[0]
+    assert 'Follow the actual route before using any of these benefits.' in html
+    assert 'Use only what your <a href="#levelling-roadmap">current level has unlocked</a>.' in html
     assert 'Walker’s Guidance at 14' in html
     for obsolete in ['covers lives before Ranger 9', 'it is your Evasion outright',
                      'Use Walker’s Guidance as your Evasion']:
@@ -48,9 +49,9 @@ class WalkersGuidanceTimingTests(unittest.TestCase):
             ('<tr><td>14</td><td></td><td>Horizon:', '<tr><td>9</td><td></td><td>Horizon:'),
             ('<tr><td>14</td><td>56</td>', '<tr><td>10</td><td>56</td>'),
             ('(purchased at character level 14 in this Guide’s plan)', '(covers lives before Ranger 9)'),
-            ('Walker’s Guidance, purchased at 14:', 'Walker’s Guidance, purchased at 9:'),
-            ('From character level 14 in this Guide’s plan, use Walker’s Guidance', 'Use Walker’s Guidance as your Evasion'),
-            ('do not count on this button before its planned purchase.', 'use it before Ranger 9.'),
+            ('Walker’s Guidance for eligible Reflex hazards after 14', 'Walker’s Guidance for eligible Reflex hazards after 9'),
+            ('Follow the actual route before using any of these benefits.', 'Use Walker’s Guidance as your Evasion'),
+            ('current level has unlocked', 'use it before Ranger 9.'),
             ('Walker’s Guidance at 14', 'Walker’s Guidance at 9'),
         ]:
             with self.subTest(old=old):

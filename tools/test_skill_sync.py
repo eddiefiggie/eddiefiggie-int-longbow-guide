@@ -64,7 +64,7 @@ class SkillSync(unittest.TestCase):
    with self.subTest(kind=kind),self.assertRaises(AssertionError):validate(r,s['routes']['scourge'])
  def test_current_guide_generated_schedule_and_reader_claims(self):
   text=(ROOT/'index.html').read_text();self.assertEqual(build(text),text);self.assertIn(render(),text)
-  for claim in ['48 points on Rogue or 40 on Ranger','11.5 purchased ranks still give only +11','25 points short','15 short with Human','No new Fighter tradeoff','Heal and Balance use leftover points','build 11-29-26.12']:
+  for claim in ['48 points on Rogue or 40 on Ranger','11.5 purchased ranks still give only +11','25 points short','15 short with Human','No new Fighter tradeoff','Heal and Balance use leftover points','build '+__import__('build_snapshot').current_build(text)]:
    self.assertIn(claim,text)
   for stale in ['52 at the build’s Intelligence 20','<tr><td>Open Lock</td><td>Whatever is left','Tumble to 10 trained ranks for the third charge (20 on Rogue lives)']:
    self.assertNotIn(stale,text)

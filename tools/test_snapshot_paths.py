@@ -32,7 +32,7 @@ class SnapshotPathTests(unittest.TestCase):
         self.assertEqual(len(images), 8)
         self.assertTrue(all(url.startswith('../img/') for url in images))
         self.assertIn('href="../heroic-crafting-print.html"', self.snapshot)
-        self.assertEqual(self.snapshot.count('href="#watchful-eye-current"'), 3)
+        self.assertEqual(self.snapshot.count('href="#watchful-eye-current"'), 4)
 
     def test_generator_changes_only_relative_files(self):
         before = '''<img src="img/a.jpg" data-src="fake.jpg"><a href="print.html#cost">P</a><a href="#local">L</a><a href="https://example.org/x">E</a><a href="//example.org/x">N</a><!-- <img src="fake.jpg"> --><script>const x = '<img src="fake.jpg">';</script>'''

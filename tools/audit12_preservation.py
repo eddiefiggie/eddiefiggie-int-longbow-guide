@@ -10,6 +10,8 @@ def _decode(raw):
     return json.loads(raw)
 
 def predecessor(raw,path):
+    from play13_preservation import predecessor as before_play
+    raw=before_play(raw,path)
     markers={'index.html':b'build 11-29-26.12','heroic-crafting-print.html':b'build 11-29-26.12','endgame-stacking-audit.html':b'Current corrections:','tools/hybrid_loadout.py':b'from audit12_accounting import'}
     # Older checkpoints need no .12 reconstruction or fixture parsing.
     if path not in markers or markers[path] not in raw:return raw

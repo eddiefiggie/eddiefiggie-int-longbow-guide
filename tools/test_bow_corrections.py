@@ -71,7 +71,7 @@ class BowCorrectionTests(unittest.TestCase):
         self.assertIn('No full-ladder recertification', ARCHIVED)
 
     def test_spectral_not_level_one_reaper_swap(self):
-        self.assertIn('The level-4 version is not a level-1 option', HTML)
+        self.assertIn('optional event Spectral Longbow starts at ML4, not 1', HTML)
         self.assertNotIn('it is the swap bow for every Reaper you meet before 23', HTML)
 
     def test_model_label_and_pre_ic_values(self):
