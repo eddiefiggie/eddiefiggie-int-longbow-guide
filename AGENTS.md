@@ -27,6 +27,8 @@ Use the owner's current task and global collaboration preferences as the authori
 
 ## Verification and release
 
+- Build IDs use the current date in `America/Los_Angeles` (Pacific time, including DST), never the executor’s UTC date. The first new build on each Pacific calendar day is `MM-DD-YY.1`; subsequent builds that day increment the suffix by one. Check the latest assigned build before choosing the next suffix. Never restamp already-live artifacts or historical archives. Recheck the Pacific date before publishing a new candidate; a date rollover requires a new candidate stamp and regenerated current outputs, not edits to published history.
+
 - Apply focused checks appropriate to the change and run the documented suite as applicable:
   `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tools -p 'test_*.py' -v`.
 - Check rendering, accessibility, print layout, source evidence and mechanical interactions where relevant; distinguish successful, failed, unrun and unavailable tests. Compare complete affected outputs when preserving model behavior.

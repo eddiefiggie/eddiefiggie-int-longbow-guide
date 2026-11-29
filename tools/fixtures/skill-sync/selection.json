@@ -1,0 +1,73 @@
+{
+  "base_int": 18,
+  "human_bonus": false,
+  "routes": {
+    "main": [
+      "Rogue",
+      "Rogue",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Rogue",
+      "Rogue",
+      "Rogue",
+      "Rogue",
+      "Rogue",
+      "Rogue",
+      "Rogue",
+      "Rogue",
+      "Rogue"
+    ],
+    "scourge": [
+      "Ranger",
+      "Rogue",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger",
+      "Ranger"
+    ]
+  },
+  "critical": [
+    "Search",
+    "Spot",
+    "Disable Device",
+    "Use Magic Device"
+  ],
+  "additional": [
+    "Spellcraft",
+    "Open Lock",
+    "Tumble"
+  ],
+  "spellcraft_final_purchased": 11,
+  "spellcraft_literal_max_option": 11.5,
+  "secondary_targets": {
+    "Jump": 10,
+    "Listen": 13
+  },
+  "residual_choices": [
+    "Heal",
+    "Balance"
+  ],
+  "catchup": "After critical skills and Spellcraft, bring the lower of Open Lock/Tumble up first, Open Lock first on ties.",
+  "fighter_exception": "Keep previous past-life priorities; no new compromise selected."
+}

@@ -19,6 +19,8 @@ FILES = {
 }
 
 def predecessor_file_bytes(path, raw):
+    from skill_integration import predecessor
+    raw = predecessor(raw, path=path)
     if path not in FILES or b'11-29-26.8' not in raw:
         return raw
     current_sha, prior_sha = FILES[path]

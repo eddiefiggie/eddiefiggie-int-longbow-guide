@@ -1,8 +1,9 @@
-"""Internal consistency only: existing allocations are not verified game rules."""
+"""Historical .7 prose contract; current .8 allocation checks are in test_skill_sync."""
 from pathlib import Path
 import re
 import unittest
 from test_editorial_consistency import GuideText
+from skill_sync_preservation import predecessor_html
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -36,10 +37,10 @@ def check_skill_description(html):
 
 class SkillDescriptionTests(unittest.TestCase):
     def test_description_matches_existing_examples(self):
-        check_skill_description((ROOT / 'index.html').read_text())
+        check_skill_description(predecessor_html((ROOT / 'index.html').read_text()))
 
     def test_contradictions_and_missing_context_are_rejected(self):
-        html = (ROOT / 'index.html').read_text()
+        html = predecessor_html((ROOT / 'index.html').read_text())
         mutations = [
             ('Bluff and Diplomacy are outside the general priority list; see Skills for life-specific allocations.', 'Bluff and Diplomacy not trained.'),
             ('Other skills and life-specific exceptions.', 'Not trained, and why.'),
