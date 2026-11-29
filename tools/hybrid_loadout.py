@@ -103,14 +103,21 @@ def render_acquisition(data):
     rows=[cells([h(r['category']),markdown_links(r['component']),h(r['host']),h(r['minimum_level']),markdown_links(r['acquisition'])]) for r in source['catalog_rows']]
     return '<section id="endgame-selected-acquisition" aria-labelledby="endgame-selected-acquisition-title"><h4 id="endgame-selected-acquisition-title">Hybrid farming, construction and acquisition</h4><p>Use the checklist for items, augments, crafts and sentience prerequisites. Healing Amplification +63 and some ML36 augment vendors remain unconfirmed. Item equip level differs from quest level. Festive diamonds require seasonal availability or trade.</p>'+table('Equipment and crafting checklist',['Category','Component','Host / slot','Component ML','Where to get it'],rows)+'</section>'
 
+def acquisition_link(data):
+    validate(data)
+    return '<section id="endgame-selected-acquisition" aria-labelledby="endgame-selected-acquisition-title"><h4 id="endgame-selected-acquisition-title">Endgame farming checklist</h4><p><a href="endgame-acquisition.html">Open the complete farming and crafting reference</a>: all 83 items, augments, crafts, filigrees and prerequisites, with locations and source links. Healing Amplification +63 and some ML36 augment vendors remain unconfirmed; Festive diamonds need seasonal availability or trade.</p></section>'
+
+def acquisition_page(data):
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>INTiana endgame farming checklist</title><style>'+AUDIT_STYLE+'body{max-width:1100px;margin:auto;padding:1rem}table{width:100%}td{overflow-wrap:anywhere}@media(max-width:600px){table{font-size:.82rem}}@media print{body{padding:0;background:white;color:black}table{font-size:9pt}th,td{background:white;color:black}.tw{overflow:visible}tr{break-inside:avoid}}</style></head><body><nav><a href="index.html#endgame-selected-acquisition">Back to the Guide</a> · <a href="index.html#wisdom-loadout-selection">Exact equipped recipe</a></nav><h1>Endgame farming checklist</h1><p>On a narrow screen, scroll the table sideways to see acquisition locations.</p>'+render_acquisition(data)+'</body></html>'
+
 def replace_acquisition(html,data):
     if ACQUISITION_START not in html:
         start=html.index('<section id="endgame-selected-acquisition"')
         end=html.index('</section>',start)+len('</section>')
-        return html[:start]+ACQUISITION_START+'\n'+render_acquisition(data)+'\n'+ACQUISITION_END+html[end:]
+        return html[:start]+ACQUISITION_START+'\n'+acquisition_link(data)+'\n'+ACQUISITION_END+html[end:]
     start=html.index(ACQUISITION_START)+len(ACQUISITION_START)
     end=html.index(ACQUISITION_END,start)
-    return html[:start]+'\n'+render_acquisition(data)+'\n'+html[end:]
+    return html[:start]+'\n'+acquisition_link(data)+'\n'+html[end:]
 
 def total_rows(data):
     return [cells([h(k),str(v),h('; '.join(str(r['value'])+' '+r['type']+' — '+r['source'] for r in data['reported_contributors'][k]) or 'No contribution from this gear; character bonuses are separate')]) for k,v in data['reported_totals'].items()]
@@ -133,5 +140,6 @@ def audit_detail(data):
 def build_audit(data):
     validate(data)
     (ROOT/'endgame-stacking-audit.html').write_text(audit_detail(data))
+    (ROOT/'endgame-acquisition.html').write_text(acquisition_page(data))
     path=ROOT/'index.html';text=path.read_text();start=text.index('<!-- selected-stacking-summary:start -->');end=text.index('<!-- selected-stacking-summary:end -->',start)+len('<!-- selected-stacking-summary:end -->')
     path.write_text(text[:start]+audit_summary(data)+text[end:])

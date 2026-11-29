@@ -1,6 +1,8 @@
 # INT Longbow Guide
 
-Candidate **11-29-26.6** completes the narrow reader cleanup; selected builds and recipes are unchanged. See [preservation ledger](docs/knowledge-base/READER-FOLLOWTHROUGH-2026-11-29.md).
+Candidate **11-29-26.7** trims repeated player instructions and links the complete endgame farming catalog as a separate generated reference. Build choices and recipes are unchanged. See [claim-preservation map and measurements](docs/knowledge-base/PLAYER-TRIM-2026-11-29.md).
+
+Prior selected build **11-29-26.6** completes the narrow reader cleanup; selected builds and recipes are unchanged. See [preservation ledger](docs/knowledge-base/READER-FOLLOWTHROUGH-2026-11-29.md).
 
 Prior selected build **11-29-26.5** removes superseded advice and comparisons from the current reader path. It also removes internal dataset/solver commentary and duplicate gear tables. It preserves the .4 build, gear and legal purchase sequences, and corrects the level-35 summary to **dodge bypass**. No allocation changes.
 

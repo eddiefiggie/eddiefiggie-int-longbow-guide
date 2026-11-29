@@ -27,7 +27,7 @@ def validate(html):
     for target in LINKS.values(): assert html.count('id="'+target+'"')==1, target
     for band in ['1-4','5-9','10-14','15-19','20-29']:
         assert '<h4 id="gear-band-'+band+'">Levels '+band+'</h4>' in html
-    for text in ['do not calculate or replace your build',
+    for text in ['Choose your life, level and gear below.',
                  'not a separate schedule for every life',
                  'retain their timing exceptions',
                  'Follow each item’s minimum level, not the band’s first level']:

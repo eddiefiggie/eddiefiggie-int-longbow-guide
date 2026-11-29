@@ -1,0 +1,38 @@
+"""Current editorial contracts plus immutable purchases and complete moved catalog."""
+import hashlib,json,re,unittest
+from pathlib import Path
+from hybrid_loadout import acquisition_page,render_acquisition
+from wisdom_loadout import load
+from player_trim_preservation import predecessor_html
+ROOT=Path(__file__).resolve().parents[1]
+sha=lambda s:hashlib.sha256(s).hexdigest()
+def validate_current(s,reference):
+ for phrase in ('endgame-acquisition.html','Ability reference: effects, cooldowns and use','Troubleshooting: champions, Reapers and other dangers','Dimension Door is the emergency reset','heavy-armored allies effectively receive only the trap-save bonus','Precision supplies 25% fortification bypass'):
+  assert phrase in s,phrase
+ assert s.count('Ability reference:')==1
+ assert 'I already have Evasion, so what is this for?' not in s
+ assert render_acquisition(load()) in reference,'Incomplete relocated acquisition catalog'
+ assert 'index.html#wisdom-loadout-selection' in reference
+ return True
+class PlayerTrim(unittest.TestCase):
+ def test_live_copy_and_reference_mutations(self):
+  s=(ROOT/'index.html').read_text();ref=(ROOT/'endgame-acquisition.html').read_text()
+  self.assertTrue(validate_current(s,ref));self.assertEqual(ref,acquisition_page(load()))
+  for before in ('endgame-acquisition.html','heavy-armored allies effectively receive only the trap-save bonus','Precision supplies 25% fortification bypass'):
+   with self.subTest(before=before),self.assertRaises(AssertionError):validate_current(s.replace(before,''),ref)
+  with self.assertRaises(AssertionError):validate_current(s,ref.replace('Healing Amplification +63',''))
+ def test_all_selected_tables_images_history_and_evidence_unchanged(self):
+  d=json.loads((ROOT/'evidence/player-trim-2026-11-29.json').read_text());s=(ROOT/'index.html').read_text()
+  for path,digest in d['protected_files'].items():self.assertEqual(sha((ROOT/path).read_bytes()),digest,path)
+  for block,digest in d['generated_blocks'].items():
+   m=re.search(r'<!-- '+re.escape(block)+r':start -->.*?<!-- '+re.escape(block)+r':end -->',s,re.S)
+   self.assertIsNotNone(m,block);self.assertEqual(sha(m[0].encode()),digest,block)
+  old=predecessor_html(s)
+  # Every previous table is retained byte for byte, in guide or farming reference.
+  combined=s+(ROOT/'endgame-acquisition.html').read_text()
+  for row in re.findall(r'<table\b.*?</table>',old,re.S):self.assertIn(row,combined)
+  self.assertTrue(set(d['old_ids'])<=set(re.findall(r'\bid="([^"]+)"',s)))
+  self.assertTrue(set(d['old_links'])<=set(re.findall(r'href="([^"]+)"',combined)))
+ def test_exact_editorial_reversal(self):
+  s=(ROOT/'index.html').read_text();d=json.loads((ROOT/'tools/fixtures/player-trim/preservation.json').read_text())
+  self.assertEqual(sha(s.encode()),d['after_sha256']);self.assertEqual(sha(predecessor_html(s).encode()),d['before_sha256'])
