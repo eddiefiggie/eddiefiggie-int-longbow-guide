@@ -42,7 +42,7 @@ Subsequent [direct Wiki observations relayed by the coordinating reviewer](evide
 are separate from this implementation task’s failed access and from software tests. Headless system Chromium via local HTTP showed no whole-page
 overflow at1440/390px and no broken images. Selected desktop/mobile captures,
 the selected recipe print page and one-page crafting print were inspected;
-not all 134 guide PDF pages were reviewed. No merge or deployment was performed.
+not all127 guide PDF pages were reviewed. No merge or deployment was performed.
 See the [integration receipt](evidence/hybrid-integration-2026-11-28.json).
 
 ## Early-gear CI repair — build 11-18-26.4
