@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 COMPARISON = 'third-tree-fatesinger-or-legendary-dreadnought-build-decision'
 MILESTONES = {'Fate’s Repertoire': 22, 'Pluck of a String': 22,
               'Harmonic Resonance': 24, 'Intoxicating Presence': 24,
-              'Music of the Spider Queen 2': 25, 'Pianissimo 2': 25,
+              'Jack of all trades 2': 25, 'Pianissimo 2': 25,
               'Glitter of Fame': 27, 'Master the Acoustics 3': 28}
 CUMULATIVE = {20: 0, 21: 0, 22: 3, 23: 3, 24: 6, 25: 10,
               26: 10, 27: 11, **{level: 14 for level in range(28, 37)}}
@@ -137,7 +137,7 @@ class FatesingerTimingTests(unittest.TestCase):
 
     def test_roadmap_and_dp_purchase_mutations_fail(self):
         for heading in ('levelling-roadmap', 'destiny-points-by-level'):
-            for ability in ('Pluck of a String', 'Harmonic Resonance', 'Pianissimo 2', 'Master the Acoustics 3'):
+            for ability in ('Pluck of a String', 'Harmonic Resonance', 'Jack of all trades 2', 'Pianissimo 2', 'Master the Acoustics 3'):
                 start = self.html.index('id="' + heading + '"')
                 at = self.html.index(ability, start)
                 mutated = self.html[:at] + self.html[at:].replace(ability, 'Omitted purchase', 1)
