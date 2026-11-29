@@ -35,10 +35,18 @@ Local Chromium, same entry point and whitespace word-count method before/after:
 | Measure | .6 | .7 | Reduction |
 |---|---:|---:|---:|
 | Main reading text (main cloned without details/script/style) | 25,105 | 23,378 | 1,727 (6.9%) |
-| Entire guide, all details expanded (`main.innerText`) | 38,499 | 34,024 | 4,475 (11.6%) |
+| Entire guide, all details expanded (`main.innerText`) | 38,499 | 34,026 | 4,473 (11.6%) |
 
 The relocated reference is 2,238 words including its new navigation/instructions (HTML text count). Thus the 11.6% figure includes relocation, not just deletion; roughly 2,200 words were removed through consolidation. This is not a claim that the same percentage of total reference material disappeared.
 
 Checked at 1280×900 and 390×900: no document overflow; Contents links open/scroll to ability, danger and farming anchors; farming link and return navigation work; all 83 catalog rows exist; all seven current tree images decode; no JavaScript errors. The wide farming table scrolls horizontally on mobile and has an explicit hint. Full expanded A4 print PDF generated (118 pages, down from the previous 134-page check); complete print content is retained. The separate farming reference prints in nine A4 pages; its print links use black ink. Reduced-motion navigation was used; the previously observed smooth-scroll timing issue is not fixed by this editorial change. No game mechanics were newly verified or changed.
 
 Full-suite and exact hosted CI outcomes are recorded on the draft PR after completion, not asserted here in advance.
+
+## Independent-review follow-up
+
+The previous “first stacks” summary conflicted with the unchanged journey: trips 1–18 complete all six Tier A triples; 19–25 contain seven one-off class lives; 26–37 complete Tier B triples. The revised introductory sentence now names exactly those blocks and links to the table. No life was reordered.
+
+**Pre-existing issue for coordinator review:** the table labels trip 25 “Completionist,” but its listed sequence has no Barbarian, Paladin, Warlock or Bard life before trips 26–37. Under the table’s own “one life of every class or archetype” rule, that trip-25 milestone is not established by the listed fresh-start sequence. No prior ownership is assumed. The editorial task has not changed the table, its milestones or its recommendations; this inconsistency needs a separate explicit resolution before treating that milestone as reliable.
+
+The condensed ability reference was compared with the removed prose and the retained table. Preserved: Precision 25% bypass; Prism/Stay Loud proc accounting via its linked note; Archer’s Focus timing, stacks and +125 RP; IPS stance/passive distinction; Haste and trance duration/typed overlaps; Mark debuffs, single-target scope and full-health Opening Shot order; all shot damage/cooldowns; shared Epic Strike timer, Pluck stun eligibility, Shadowstrike Fortitude/DC and Dark Imbuement window; boost/epic-moment effects; Misty Step/Tumble bonuses; Guidance’s selected level 14, duration, ally and armor rules; Dimension Door’s destination, once-per-rest limit and ten-minute cooldown. All selected ability/purchase tables remain literal. This confirms editorial retention, not a new mechanics certification.
