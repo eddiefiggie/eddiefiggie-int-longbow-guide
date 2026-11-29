@@ -119,8 +119,8 @@ def validate(html, raw, record):
             paragraphs = [m.group() for h in trim['hunks'] for m in re.finditer(r'<p><strong>Pluck for one target, Shadowstrike for packs.</strong>.*?</p>', h['after'], re.S)]
             require(len(paragraphs) == 1, 'one reviewed concise curse context')
             reviewed_text = norm(visible_text(Document(paragraphs[0]).root))
-        if tag == 'p' and 'build 11-29-26.13' in html:
-            # Current .13 removes repeated rotation prose; operative rule and
+        if tag == 'p':
+            # Current concise wording is independent of the release stamp; the
             # literal DC/citation remain guarded against the same retained source.
             reviewed_text = ('Shadowstrike applies Shadow Loss '+CONDITION+
                 ', listed as “'+DC+'”. Shadowdancer page.')
@@ -165,6 +165,13 @@ class ShadowstrikeSaveTests(unittest.TestCase):
 
     def test_actual_guide_and_retained_source(self):
         self.assertTrue(validate(self.html, self.raw, self.record))
+
+    def test_release_stamp_does_not_choose_the_mechanics_contract(self):
+        changed = re.sub(r'build \d{2}-\d{2}-\d{2}\.\d+', 'build 12-01-26.1', self.html)
+        self.assertNotEqual(changed,self.html)
+        self.assertTrue(validate(changed,self.raw,self.record))
+        with self.assertRaisesRegex(ValueError,'failed Fortitude save condition'):
+            validate(changed.replace(CONDITION,'on every hit',1),self.raw,self.record)
 
     def test_harmless_inline_markup_and_inert_old_copy(self):
         changed = self.html.replace('fails its Fortitude save', 'fails its <em>Fortitude save</em>')
