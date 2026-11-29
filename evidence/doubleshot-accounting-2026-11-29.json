@@ -1,0 +1,63 @@
+{
+  "observed_date": "2026-11-29",
+  "observer": "Coordinating root, direct internal Chrome; relayed to implementation agent",
+  "method": "Transferred source observations, not independent implementation-agent browsing or in-game tests",
+  "receipts": {
+    "Base_attack_bonus": 728076,
+    "Manyshot": 721096,
+    "Horizon_Walker_enhancements": 721857,
+    "Shiradi_Champion": 720961,
+    "Watchful_Eye": 703660,
+    "Shadowdancer": 720964,
+    "Sentient_Weapon/Filigrees": 719306,
+    "Item:Solar_Gem_of_Doubleshot_(Legendary)": 738209,
+    "Item:The_Volley%27s_Aria": 715899,
+    "Viktranium_Experiment_crafting": 720728,
+    "Item:Legendary_Coldlight_Runners": 685297,
+    "Item:Legendary_Ring_of_Unnatural_Accuracy": 632763,
+    "Doubleshot_(epic_destiny_feat)": 613155,
+    "Harbinger_of_Chaos": 679073,
+    "Past_Life:_Doubleshot": 661873,
+    "Doubleshot": 719351,
+    "Reaper_enhancements": 719523,
+    "Aasimar_Scourge": 690304
+  },
+  "bab_cap": 25,
+  "manyshot_factor": 1.5,
+  "gear": [
+    9,
+    5,
+    3,
+    15,
+    3
+  ],
+  "fixed_feat_and_tree": [
+    10,
+    2,
+    10,
+    6,
+    5,
+    5
+  ],
+  "filigree_sets": [
+    5,
+    5
+  ],
+  "past_life_max": 9,
+  "optional_guild": 2,
+  "random_tea": 5,
+  "reaper_memento": {
+    "bonus": 30,
+    "duration_seconds": 30,
+    "cooldown_seconds": 40,
+    "charges": 1,
+    "reaper_only": true
+  },
+  "uncredited_dark_imbuement": 2,
+  "limits": [
+    "BAB cap25 explicitly stated since U56; no exception for Feywild Attunement found. Fractional display/rounding and undocumented override not established.",
+    "Dark Imbuement hidden +2 appears within its active10s row; passive versus active duration unresolved.",
+    "Reaper own-tree current30s description takes precedence over generic Doubleshot index20s and older ranks.",
+    "Projected contributions, not measured character sheet or DPS."
+  ]
+}
