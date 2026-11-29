@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "scope": "Notes only; selected Acid/Shock sockets and gear totals unchanged.",
+  "source_status": "Current DDO Wiki access blocked by robots.txt. Retained Wiki tooltip observations support the ruby names, types, amounts and ML; selected kit transfer reports glove values. This is not live Wiki or in-game certification.",
+  "retained_wiki_evidence": "https://github.com/eddiefiggie/ddo-loadout-optimizer/blob/main/docs/wiki-evidence/ml36-augment-tier-harvest.json",
+  "rubies": [
+    {"name": "Ruby of Frost (10d6)", "ml": 36, "effect": "10d6 Cold on hit", "observed": "2026-08-18", "wiki": "https://ddowiki.com/page/Item:Ruby_of_Frost_(10d6)"},
+    {"name": "Ruby of Shock (10d6)", "ml": 36, "effect": "10d6 Electric on hit", "observed": "2026-08-18", "wiki": "https://ddowiki.com/page/Item:Ruby_of_Shock_(10d6)"},
+    {"name": "Ruby of Glaciation 166", "ml": 36, "effect": "166 Equipment Cold Spell Power", "observed": "2026-08-12", "wiki": "https://ddowiki.com/page/Item:Ruby_of_Glaciation_166"},
+    {"name": "Ruby of Magnetism 166", "ml": 36, "effect": "166 Equipment Electric Spell Power", "observed": "2026-08-12", "wiki": "https://ddowiki.com/page/Item:Ruby_of_Magnetism_166"}
+  ],
+  "gloves": {"name": "The Volley's Aria", "reported_equipment_spell_power": {"Glaciation": 169, "Magnetism": 169}, "source": "evidence/hybrid-component-transfer-2026-11-28.json", "wiki": "https://ddowiki.com/page/Item:The_Volley%27s_Aria"},
+  "stacking": {"wiki": "https://ddowiki.com/page/Stack", "official": "https://www.ddo.com/update-notes/ddo-update-14-release-notes", "derived": "Same applicable Equipment bonus: max(169, 166) = 169; marginal gain 0, conditional on reported glove values."},
+  "variant": "Frost (Orange) + Shock (Purple), same ML36 and socket compatibility; no comparative DPS measurement. This is not substituted into the selected manifest."
+}

@@ -1,6 +1,8 @@
 # INT Longbow Guide
 
-Candidate **11-29-26.7** trims repeated player instructions and links the complete endgame farming catalog as a separate generated reference. Build choices and recipes are unchanged. See [claim-preservation map and measurements](docs/knowledge-base/PLAYER-TRIM-2026-11-29.md).
+Candidate **11-29-26.8** distinguishes weapon-hit rubies from spell-power rubies; documents Cold/Electric redundancy with Volley’s Aria and the unscored Frost/Shock variant. The selected recipe and all gear totals remain unchanged. See [retained Wiki evidence and limits](evidence/bow-ruby-mechanics-2026-11-29.json).
+
+Prior selected build **11-29-26.7** trims repeated player instructions and links the complete endgame farming catalog as a separate generated reference. Build choices and recipes are unchanged. See [claim-preservation map and measurements](docs/knowledge-base/PLAYER-TRIM-2026-11-29.md).
 
 Prior selected build **11-29-26.6** completes the narrow reader cleanup; selected builds and recipes are unchanged. See [preservation ledger](docs/knowledge-base/READER-FOLLOWTHROUGH-2026-11-29.md).
 
