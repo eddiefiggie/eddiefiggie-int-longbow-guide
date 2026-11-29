@@ -20,7 +20,9 @@
     "Past_Life:_Doubleshot": 661873,
     "Doubleshot": 719351,
     "Reaper_enhancements": 719523,
-    "Aasimar_Scourge": 690304
+    "Aasimar_Scourge": 690304,
+    "Reaper": 717084,
+    "Devil": 674543
   },
   "bab_cap": 25,
   "manyshot_factor": 1.5,
@@ -59,5 +61,6 @@
     "Dark Imbuement hidden +2 appears within its active10s row; passive versus active duration unresolved.",
     "Reaper own-tree current30s description takes precedence over generic Doubleshot index20s and older ranks.",
     "Projected contributions, not measured character sheet or DPS."
-  ]
+  ],
+  "favored_enemy_note": "Coordinating root direct Chrome: Reapers and devils are Lawful Evil outsiders; both different matching FE types apply. No selected choices changed."
 }
