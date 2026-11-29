@@ -25,7 +25,9 @@ class ReaderFollowthrough(unittest.TestCase):
  def test_history_sources_and_selections_unchanged(self):
   d=json.loads((ROOT/'evidence/reader-followthrough-2026-11-29.json').read_text())
   for f,h in d['protected_files'].items():self.assertEqual(hashlib.sha256((ROOT/f).read_bytes()).hexdigest(),h,f)
-  s=(ROOT/'index.html').read_text();before=predecessor_html(s)
+  current=(ROOT/'index.html').read_text();before=predecessor_html(current)
+  from player_trim_preservation import predecessor_html as before_trim
+  s=before_trim(current)
   d=json.loads((ROOT/'tools/fixtures/reader-followthrough/preservation.json').read_text())
   self.assertEqual(hashlib.sha256(before.encode()).hexdigest(),d['before_sha256'])
   self.assertEqual(hashlib.sha256(s.encode()).hexdigest(),d['after_sha256'])

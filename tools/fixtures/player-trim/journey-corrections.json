@@ -1,0 +1,29 @@
+{
+  "scope": "Authorized count/milestone wording corrections only; route and choices unchanged",
+  "edits": [
+    {
+      "before": "45 trips, 89 past lives",
+      "after": "45 trips, 90 past lives"
+    },
+    {
+      "before": "Completionist at trip 25 is the single biggest step; Racial Completionist is 51 lives and is not in the plan; epic points feed the Past 76 destiny table",
+      "after": "Check Completionist eligibility against all required class lives; trips 19\u201325 alone do not establish it. Racial Completionist is 51 lives and is not in the plan; epic points feed the Past 76 destiny table"
+    },
+    {
+      "before": "the seven one-off Completionist lives sit between Tier A and Tier B",
+      "after": "the seven one-off class lives sit between Tier A and Tier B"
+    },
+    {
+      "before": "<strong>Completionist: +2 all abilities, +2 all skills</strong>; +3 all saves (stance), +12 PRR; +1 Intelligence skills and UMD; +3 MRR",
+      "after": "+3 all saves (stance), +12 PRR; +1 Intelligence skills and UMD; +3 MRR"
+    },
+    {
+      "before": "36 class lives, 27 iconic lives, 8 racial lives, 18 epic lives",
+      "after": "37 class lives, 27 iconic lives, 8 racial lives, 18 epic lives (90 total)"
+    },
+    {
+      "before": "trip 25 (Completionist)",
+      "after": "trip 25 (the seven one-off class lives complete)"
+    }
+  ]
+}

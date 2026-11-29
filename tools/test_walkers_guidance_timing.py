@@ -15,12 +15,14 @@ def validate(html):
     assert all(r.startswith('<tr><td>14</td>') for r in purchases), 'selected character level 14'
     tier = next(r for r in rows if 'Walker Training II' in r and '<td>4</td>' in r)
     assert '(purchased at character level 14 in this Guide’s plan)' in tier
-    explanation = next(x for x in re.findall(r'<li>.*?</li>', html, re.S)
-                       if x.startswith('<li><strong>Walker’s Guidance</strong>'))
-    assert 'This Guide buys Walker’s Guidance at character level 14; it is not available earlier in the selected purchase order.' in explanation
+    explanations = [x for x in re.findall(r'<p>.*?</p>', html, re.S)
+                       if x.startswith('<p><strong>Walker’s Guidance, purchased')]
+    assert len(explanations)==1, 'one selected timing explanation'
+    explanation=explanations[0]
+    assert '<strong>Walker’s Guidance, purchased at 14:</strong>' in explanation
     assert '<strong>From character level 14 in this Guide’s plan, use Walker’s Guidance</strong>' in html
     assert 'do not count on this button before its planned purchase.' in html
-    assert 'Walker’s Guidance is purchased at character level 14 in this plan, not a claim about its earliest possible unlock.' in html
+    assert 'Walker’s Guidance at 14' in html
     for obsolete in ['covers lives before Ranger 9', 'it is your Evasion outright',
                      'Use Walker’s Guidance as your Evasion']:
         assert obsolete not in html, 'obsolete early-use instruction'
@@ -46,10 +48,10 @@ class WalkersGuidanceTimingTests(unittest.TestCase):
             ('<tr><td>14</td><td></td><td>Horizon:', '<tr><td>9</td><td></td><td>Horizon:'),
             ('<tr><td>14</td><td>56</td>', '<tr><td>10</td><td>56</td>'),
             ('(purchased at character level 14 in this Guide’s plan)', '(covers lives before Ranger 9)'),
-            ('This Guide buys Walker’s Guidance at character level 14;', 'This Guide buys Walker’s Guidance at character level 9;'),
+            ('Walker’s Guidance, purchased at 14:', 'Walker’s Guidance, purchased at 9:'),
             ('From character level 14 in this Guide’s plan, use Walker’s Guidance', 'Use Walker’s Guidance as your Evasion'),
             ('do not count on this button before its planned purchase.', 'use it before Ranger 9.'),
-            ('not a claim about its earliest possible unlock.', 'its earliest possible unlock.'),
+            ('Walker’s Guidance at 14', 'Walker’s Guidance at 9'),
         ]:
             with self.subTest(old=old):
                 self.assertIn(old, html)

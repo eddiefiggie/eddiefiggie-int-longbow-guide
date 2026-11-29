@@ -1,0 +1,47 @@
+{
+  "errors": [],
+  "counts": {
+    "before": {
+      "mainReading": 25105,
+      "expanded": 38499
+    },
+    "after": {
+      "mainReading": 23378,
+      "expanded": 34032
+    }
+  },
+  "navigation": [
+    {
+      "width": 1280,
+      "id": "abilities-explained",
+      "visible": true
+    },
+    {
+      "width": 1280,
+      "id": "endgame-selected-acquisition",
+      "visible": true
+    },
+    {
+      "width": 1280,
+      "id": "what-kills-you",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "id": "abilities-explained",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "id": "endgame-selected-acquisition",
+      "visible": true
+    },
+    {
+      "width": 390,
+      "id": "what-kills-you",
+      "visible": true
+    }
+  ],
+  "images": 7,
+  "print": true
+}

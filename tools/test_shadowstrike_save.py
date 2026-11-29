@@ -81,18 +81,18 @@ def validate(html, raw, record):
     source_contract(raw, record)
     occurrences = curse_occurrences(html)
     expected_locations = [('shadowdancer-27', 'tr', 652),
-                          ('abilities-explained', 'li', 1229),
+                          ('buttons-and-timers-wiki', 'p', 1229),
                           ('buttons-and-timers-wiki', 'tr', 1268)]
     require(len(occurrences) == len(record['guide_occurrences']) == 3,
             'three actual Shadowstrike curse occurrences; review additions/omissions')
     for actual, expected, location in zip(occurrences, record['guide_occurrences'], expected_locations):
         section, tag, text, node = actual
         require((section, tag) == location[:2], 'curse subject/location')
-        require(expected['section'] == section and expected['tag'] == tag and
+        require(expected['section'] == ('abilities-explained' if tag == 'p' else section) and expected['tag'] == ('li' if tag == 'p' else tag) and
                 expected['baseline_line'] == location[2], 'occurrence provenance')
         require(text.count(CONDITION) == 1, 'failed Fortitude save condition')
         reviewed_text = expected['reviewed_text']
-        if tag == 'li':
+        if tag == 'p':
             # The .5 Fatesinger precision edit shares this paragraph; preserve
             # A-019's retained receipt while checking the exact current context.
             precision = json.loads((ROOT / 'evidence/chords-precision-2026-11-28.json').read_text())
@@ -114,6 +114,11 @@ def validate(html, raw, record):
             require(norm(visible_text(Document(before).root)) == reviewed_text,
                     'retained precision context predecessor')
             reviewed_text = norm(visible_text(Document(after).root))
+        if tag == 'p':
+            trim = json.loads((ROOT / 'tools/fixtures/player-trim/preservation.json').read_text())
+            paragraphs = [m.group() for h in trim['hunks'] for m in re.finditer(r'<p><strong>Pluck for one target, Shadowstrike for packs.</strong>.*?</p>', h['after'], re.S)]
+            require(len(paragraphs) == 1, 'one reviewed concise curse context')
+            reviewed_text = norm(visible_text(Document(paragraphs[0]).root))
         if section == 'shadowdancer-27' and tag == 'tr':
             # Reviewed .3 successor: expose selected/max ranks and the literal
             # selector. Save/DC checks still run against each current occurrence.
@@ -122,7 +127,7 @@ def validate(html, raw, record):
                 'with +30% damage, +2 multiplier, +3 threat range; Shadow Loss curse '
                 'only if the struck opponent fails its Fortitude save')
         require(text == reviewed_text, 'reviewed curse context changed')
-        if tag == 'li':
+        if tag == 'p':
             require(text.count(DC) == 1, 'literal source DC formula')
             links = [n for n in visible_nodes(node) if n.tag == 'a' and
                      norm(visible_text(n)) == 'Shadowdancer page']
