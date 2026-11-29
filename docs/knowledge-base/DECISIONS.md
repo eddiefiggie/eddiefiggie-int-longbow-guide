@@ -276,3 +276,6 @@ The following repository issues were open at the [dated checkpoint](STATUS.md). 
 | [#5](https://github.com/eddiefiggie/eddiefiggie-int-longbow-guide/issues/5) | Early equipment fillers and optional utility without assumed item availability. |
 
 For a change, identify the problem, exact source/variant, prerequisites, tradeoffs and affected repeated instructions. A verified component does not validate an entire alternative build. Keep player-specific inventory out of this general reference and do not treat old local-candidate selections as released choices.
+
+## DPS enhancements — 29 November 2026
+Owner-approved ordinary 41/12/15/12. Scourge retains Harper INT when a modifier/trance breakpoint matters (41/12/17/10); otherwise uses DPS path. All paths retain survival purchases, gear, feats and destinies. Source record and generated planner: `tools/fixtures/dps-enhancements/selection.json`. No unrestricted DPS claim.

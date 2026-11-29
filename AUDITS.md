@@ -901,3 +901,6 @@ records actual precommit preservation, builder, suite and independent-review
 outcomes. Draft PR #47 records the delivered head and its CI outcome. The
 read-only audit ran no tests, builders or solver; that
 historical fact is separate from this later authorized implementation.
+
+## 29 November 2026 — DPS enhancement candidate
+Source-checked ordinary and Scourge purchase plans, conditional INT breakpoint trade, current planner screenshots; gear, feats and DP unchanged. See `evidence/dps-enhancements-2026-11-29.json`. Software/CI results belong in the candidate PR; no in-game validation or deployment implied.

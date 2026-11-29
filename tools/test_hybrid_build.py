@@ -13,7 +13,8 @@ class HybridBuildTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.recipe = json.loads((ROOT/'tools/fixtures/hybrid-build/selection.json').read_text())
-        cls.guide = (ROOT/'index.html').read_text()
+        from dps_enhancement_preservation import predecessor_html
+        cls.guide = predecessor_html((ROOT/'index.html').read_text())
 
     def test_ap_budget_and_changed_purchase_gates(self):
         r = self.recipe
