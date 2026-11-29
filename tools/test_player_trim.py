@@ -7,7 +7,7 @@ from player_trim_preservation import predecessor_html
 ROOT=Path(__file__).resolve().parents[1]
 sha=lambda s:hashlib.sha256(s).hexdigest()
 def validate_current(s,reference):
- for phrase in ('endgame-acquisition.html','Ability reference: effects, cooldowns and use','Troubleshooting: champions, Reapers and other dangers','Dimension Door is the emergency reset','heavy-armored allies effectively receive only the trap-save bonus','Precision supplies 25% fortification bypass','Tier A triples at lives 1–18, seven one-off class lives at 19–25, then Tier B triples at 26–37.'):
+ for phrase in ('endgame-acquisition.html','Ability reference: effects, cooldowns and use','Troubleshooting: champions, Reapers and other dangers','Dimension Door returns to the quest entrance, once per rest with a ten-minute cooldown','heavy-armored ally effectively receives only its trap-save bonus','Precision supplies 25% fortification bypass','Tier A triples at lives 1–18, seven one-off class lives at 19–25, then Tier B triples at 26–37.'):
   assert phrase in s,phrase
  assert s.count('Ability reference:')==1
  assert 'I already have Evasion, so what is this for?' not in s
@@ -18,7 +18,7 @@ class PlayerTrim(unittest.TestCase):
  def test_live_copy_and_reference_mutations(self):
   s=(ROOT/'index.html').read_text();ref=(ROOT/'endgame-acquisition.html').read_text()
   self.assertTrue(validate_current(s,ref));self.assertEqual(ref,acquisition_page(load()))
-  for before in ('endgame-acquisition.html','heavy-armored allies effectively receive only the trap-save bonus','Precision supplies 25% fortification bypass','Tier A triples at lives 1–18, seven one-off class lives at 19–25, then Tier B triples at 26–37.'):
+  for before in ('endgame-acquisition.html','heavy-armored ally effectively receives only its trap-save bonus','Precision supplies 25% fortification bypass','Tier A triples at lives 1–18, seven one-off class lives at 19–25, then Tier B triples at 26–37.'):
    with self.subTest(before=before),self.assertRaises(AssertionError):validate_current(s.replace(before,''),ref)
   with self.assertRaises(AssertionError):validate_current(s,ref.replace('Healing Amplification +63',''))
  def test_all_selected_tables_images_history_and_evidence_unchanged(self):

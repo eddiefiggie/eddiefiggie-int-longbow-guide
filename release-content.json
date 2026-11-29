@@ -1,14 +1,14 @@
 {
-  "build": "11-29-26.12",
+  "build": "11-29-26.13",
   "files": {
     "destiny-planner.html": "65a5c89dd4660f6fdf6efe57173a308e30fee6c9a417d044a5500d8b35e675cc",
     "endgame-acquisition.html": "d37b621d74f5a3116a1cd0843c837b8287d65c597acdb6c7ff709697fc558ae3",
     "endgame-stacking-audit.html": "e02af3161079efe654a07d00457ed1ed080fa47e8dbb6c9346147fcc689b1774",
     "enhancement-planner.html": "b354451c1d9a4a9338ac7ab4a3258a093d86f722d930294dba1357cd0225ecd0",
     "fatesinger-planner.html": "397463aa56ef96534b751aa0b4054b606fbaedb2e202279c24cd3646e467a7fd",
-    "field-guide-manifest.json": "eb8aa774977c6dc810d2ada9bc2d7dc0a76571f398501378938f6a5e704f6dd5",
-    "field-guide.pdf": "a63a806843c8c77b1aaa492a0495952d18905929990d9ed44e5260355b4991b0",
-    "heroic-crafting-print.html": "a7c8f9302e8a3143bc80afc11176f3a016933d7bed49efdaa3acc6cd0ea13597",
+    "field-guide-manifest.json": "f92c5b3dc811e00ab3c7a565d9632930f067f1f7de89768c82fb3326f15bff61",
+    "field-guide.pdf": "3f6f3537edc5143447178334a60638600d1e76787c14cac37ae382d4e904ffbd",
+    "heroic-crafting-print.html": "47697c03063073d0ac6996e3c2c18cb0678390d1adc4aa26d0942c6d118cd3a7",
     "img/11-29-26.4-fatesinger-tree.png": "752f1a24a5a0ab1aeedcf145e5c57a9a8f643cfcb74d7f04916b89982ff65971",
     "img/11-29-26.4-shadowdancer-tree.png": "865c87e36c43ac9d7f69a7c649e34a3c9ae6aa1b8e34626d3b1f7b1bbd0eda5b",
     "img/11-29-26.4-shiradi-tree.png": "169ab57c6d62bb80d4cd10f571a7407230cada4adeb36f434e18265f88ea2873",
@@ -17,7 +17,7 @@
     "img/dws-rank-clarification.png": "d181e90d086903636457efc6c1b9ac1d6192da0d9a19001bffd78185edb46102",
     "img/harper-tier-clarification.png": "5eb6750c609d71dc3325f6dbd5eab536f55c7ff1223097541b064568caa2fed9",
     "img/hw-rank-clarification.png": "a9c42f76311b939ea730b1ab4570ab44b8378dede59e288c76737f463e65c29d",
-    "index.html": "9542261207683981002dec98b4b3e31509ec3901b73662b8d46cc8863d3e76ee",
+    "index.html": "672fbda46a3eb600e58cbceb7f326076fe0387d3bcb271a62f3bf1f5137d2f2f",
     "leveling-gear-print.html": "2a69af5c8d05d2782c9201bd09a069a37de13a06fbe76b4124a7dc7ef384c67d"
   }
 }

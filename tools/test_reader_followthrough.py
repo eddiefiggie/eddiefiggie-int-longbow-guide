@@ -5,7 +5,7 @@ from test_current_cleanup import reader_text
 from reader_followthrough_preservation import predecessor_html
 ROOT=Path(__file__).resolve().parents[1]
 BANNED=('Empower Healing Spell','Shot on the Run','Feats not taken','Feat pages read 29 October','no feat swap is required','Legendary Demon’s Arc is not selected','Tempest is not active','No Quickblade','Epic Strike Upgrade II','Just a Taste')
-REQUIRED=('Ranger spell access','Wisdom gear alone does not establish usable healing','+2 to confirm and +2 critical damage before multipliers','Shooting while moving incurs a -4 attack-roll penalty','Distant Diversion 22%','no quiver credited','Same-type bonuses can overlap','Healing Amplification +63','Dreadnought remains an optional comparison')
+REQUIRED=('Ranger spell access','Wisdom gear alone does not establish usable healing','+2 to confirm and +2 critical damage before multipliers','Shooting while moving carries this build’s −4 attack-roll penalty','Distant Diversion 22%','no quiver credited','Same-type bonuses can overlap','Healing Amplification +63','Dreadnought remains an optional comparison')
 def validate(s):
  t=reader_text(s)
  for x in BANNED:assert x.casefold() not in t.casefold(),x

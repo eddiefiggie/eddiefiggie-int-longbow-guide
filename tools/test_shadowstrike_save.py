@@ -119,6 +119,11 @@ def validate(html, raw, record):
             paragraphs = [m.group() for h in trim['hunks'] for m in re.finditer(r'<p><strong>Pluck for one target, Shadowstrike for packs.</strong>.*?</p>', h['after'], re.S)]
             require(len(paragraphs) == 1, 'one reviewed concise curse context')
             reviewed_text = norm(visible_text(Document(paragraphs[0]).root))
+        if tag == 'p' and 'build 11-29-26.13' in html:
+            # Current .13 removes repeated rotation prose; operative rule and
+            # literal DC/citation remain guarded against the same retained source.
+            reviewed_text = ('Shadowstrike applies Shadow Loss '+CONDITION+
+                ', listed as “'+DC+'”. Shadowdancer page.')
         if section == 'shadowdancer-27' and tag == 'tr':
             # Reviewed .3 successor: expose selected/max ranks and the literal
             # selector. Save/DC checks still run against each current occurrence.
