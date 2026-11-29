@@ -43,7 +43,7 @@ Use the owner's current task and global collaboration preferences as the authori
 
 ## Field guide and reader release contract
 
-- Keep `field-guide.pdf` at its stable URL and link it below the title. Preserve the approved three-page layout and its clickable online return link. Run `tools/build_field_guide.py` after relevant edits, then `tools/check_field_guide.py`. The gate compares selected classes/feats/skills, all seven tree picks, gear/augments and source hashes with the PDF manifest and extracted content; a matching version alone is insufficient. Refresh and review the frozen craft/filigree shorthand when the gear selection changes.
+- Keep `field-guide.pdf` at its stable URL and link it below the title. Preserve the approved four-page Scourge layout (cover, setup/feats/skills, exact trees, gear) and its clickable online return link. Run `tools/build_field_guide.py` after relevant edits, then `tools/check_field_guide.py`. The gate compares selected classes/feats/skills, all seven tree picks, gear/augments and source hashes with the PDF manifest and extracted content; a matching version alone is insufficient. Refresh and review the frozen craft/filigree shorthand when the gear selection changes.
 - Before publication, run `tools/check_release_stamp.py --base-ref <previous-main-sha>` using the actual previous main. The check uses America/Los_Angeles including DST and requires same-day increments or `.1` on a new day. Unchanged-guide administrative reruns and historical files are exempt. Recheck the candidate date at release; never restamp published history.
 - Put concrete recommended choices first, with links to one detailed explanation. Use life/lives for characters played and past-life rewards for bonuses earned.
 

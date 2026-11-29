@@ -1,4 +1,7 @@
 {
+  "audience": "Aasimar Scourge",
+  "ap_path": "scourge_dps",
+  "ap_conditional_path": "scourge_keep_int",
   "filigrees": [
     {
       "host": "Bow",
@@ -65,42 +68,37 @@
     [
       "1",
       "Point Blank Shot",
-      "Point Blank Shot"
+      "Chosen at creation"
     ],
     [
       "3",
       "Precision",
-      "Precision"
+      "Chosen at creation"
     ],
     [
       "6",
       "Insightful Reflexes",
-      "Insightful Reflexes"
-    ],
-    [
-      "7",
-      "Manyshot (Ranger 6; level 8 on racial and iconic lives)",
-      "same"
+      "Chosen at creation; Ranger 5 at this level has already granted Precise Shot (Ranger 4) and Rapid Shot (Ranger 2)"
     ],
     [
       "9",
       "Improved Critical: Ranged",
-      "Improved Critical: Ranged"
+      "Chosen at creation; Manyshot came free at Ranger 6 (level 7), Evasion comes at Ranger 9 (level 10)"
     ],
     [
       "12",
-      "Improved Precise Shot",
-      "Weapon Finesse"
+      "Weapon Finesse",
+      "Improved Precise Shot is granted by Ranger 11 at this level; Weapon Finesse uses the level-12 selection during iconic creation"
     ],
     [
       "15",
-      "Weapon Finesse",
-      "Improved Precise Shot"
+      "Weapon Focus: Ranged",
+      "The last creation-time pick; Power Critical\u2019s prerequisite"
     ],
     [
       "18",
-      "Weapon Focus: Ranged",
-      "Weapon Focus: Ranged"
+      "Power Critical",
+      "Chosen after Weapon Focus: Ranged at 15"
     ]
   ],
   "epic_feats": [
@@ -149,7 +147,7 @@
       "Legendary Trick Shot"
     ]
   ],
-  "build": "11-29-26.13",
+  "build": "11-29-26.14",
   "sources": {
     "tools/fixtures/wisdom-loadout/selection.json": "1b4635bf70117fc9aad4790bdeae772f03cac75ae9c66351e7a8f81781026413",
     "tools/fixtures/dps-enhancements/selection.json": "2a25eb959df7d79eb7acc66dca18f6bead44f60913101a53e1ad6b93f609a655",
@@ -1567,8 +1565,8 @@
       "z-lithe"
     ]
   },
-  "generator_sha256": "d07665f21aee8e2087be51b4b24974ccfb840be341f42ce01356c8d8a1d5a2d9",
-  "pdf_sha256": "3f6f3537edc5143447178334a60638600d1e76787c14cac37ae382d4e904ffbd",
-  "pages": 3,
+  "generator_sha256": "1c0460721c96c746b40fb7a16c3de066ceb6f721fefebf30edc74c30af959cdb",
+  "pdf_sha256": "80ed33d1892397a48ea971fe50d8c44c1f1986e912fa3425f876ca30fd41f234",
+  "pages": 4,
   "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/"
 }

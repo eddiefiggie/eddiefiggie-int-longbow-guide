@@ -35,8 +35,8 @@ def head(title,subtitle,page):
  rect(0,0,W,H,cream);rect(0,H-108,W,108,navy);rect(0,H-111,W,3,terr)
  c.setFillColor(gold);c.setFont('SansBold',11);c.drawString(28,H-24,'INTIANA  /  FIELD REFERENCE');c.drawRightString(W-28,H-24,BUILD_DATE.strftime('%d %b %Y').upper())
  c.setFillColor(white);c.setFont('Serif',30);c.drawString(28,H-62,title);c.setFont('Sans',11);c.drawString(29,H-84,subtitle)
- rect(28,28,W-56,0.7,line);c.setFillColor(ink);c.setFont('Sans',8);c.drawString(28,14,f'Guide {BUILD}  •  Endgame reference')
- c.setFont('SansBold',8);c.drawRightString(390,14,f'{page}/3')
+ rect(28,28,W-56,0.7,line);c.setFillColor(ink);c.setFont('Sans',8);c.drawString(28,14,f'Guide {BUILD}  •  Aasimar Scourge')
+ c.setFont('SansBold',8);c.drawRightString(390,14,f'{page}/4')
  rect(410,7,W-438,18,navy);c.setFillColor(white);c.setFont('SansBold',10)
  c.drawCentredString((410+W-28)/2,12,'View the full online guide ↗')
  c.linkURL(GUIDE_URL,(410,7,W-28,25),relative=0)
@@ -71,60 +71,81 @@ def tree_rows(tree):
   rows.append((label,names))
  return rows
 
-head('Character build','Longbow trapper  •  R10 field experience  •  Repeat first-time Reaper XP',2)
-# Top quick facts, visually prominent and readable.
-rect(28,907,W-56,49,soft)
-for x,title,detail in [(38,'BASE ABILITIES','INT 18 / DEX 14 / CON 16*'),(266,'MAIN CAP BUILD','Rogue 11  /  Ranger 9'),(491,'CORE ALLOCATION','80 AP  /  76 DP')]:
- par(title,x,948,205,9,11,True,terr);par(detail,x,933,205,11,13,True)
-cols=[28,253,478];cw=214; top=894
-for x in [247,472]:rect(x,42,0.75,852,line)
-x=cols[0];y=band('01  LEVELING & FEATS',x,top,cw)
-y=section('Class progression (character levels)',[
- '<b>Racial / main:</b> L1–2 Rogue; L3–11 Ranger; L12–20 Rogue.',
- '<b>Scourge:</b> L1 Ranger; L2 Rogue; L3–20 Ranger (<b>Ranger 19 / Rogue 1</b>).',
- '<b>*36-point neutral example:</b> 32 points spent, 4 flexible. Adjust for race. +8 tomes. <b>All level-ups:</b> INT. Harper: INT to hit/damage; Insightful Reflexes: INT to Reflex.',
-],x,y,cw)
-y=section('Heroic feats &amp; class grant',[
- feat_lines(FACTS['heroic_feats']),
- '<b>FE:</b> Ordinary Elf / Undead; Scourge Elf / Lawful Outsider / Construct / Chaotic Outsider (Ranger 1/5/10/15). Avoid free HW Evil Outsider, Shiradi Fey and Scourge Undead.',
- '<b>Shadar-kai:</b> normal order. <b>¾/½ BAB class life:</b> swap L12/15. <b>Other non-full-BAB iconic:</b> L9 Finesse, L12 Improved Critical, L15 IPS, L18 Weapon Focus. <b>Scourge:</b> L12 Finesse, L15 Weapon Focus, L18 Power Critical; IPS granted L12.'
-],x,y,cw)
-y=section('Epic / legendary picks',[
- feat_lines(FACTS['epic_feats'])+'<br/>L36 Legendary Trick Shot retained: Wiki slot conflict unresolved; confirm actual training.'
-],x,y,cw)
-y=section('Skill targets at heroic cap',[
- '<b>23:</b> Spot, Disable Device, Search, UMD, Tumble, Open Lock. <b>Spellcraft:</b> 11 effective trained; optional 11.5 purchased gives the same bonus. <b>Leftover:</b> Heal / Balance. Scourge OL/Tumble catch up by L11. Fighter past-life exception: fewer points.',
- '<b>UMD:</b> Raise Dead 35 / Heal 39. <b>Tumble:</b> 10/20 ranks: extra charges in light/no armor. Jump 10 and Listen 13 after main skills.',
- '<b>Feats:</b> Precision +5% hit / 25% fort bypass; Patience +1 crit multiplier / −10% attack speed; Combat Archery +1[W], +1 range/multiplier, +2% Dodge. Check bypass before Pierce feats.'
-],x,y,cw,9.8)
-assert y>36, ('Page 2 column 1 overflow', y)
-print('p2 first bottom',y)
-x=cols[1];y=band('02  ENHANCEMENTS  /  80 AP',x,top,cw)
-y=tier('Horizon Walker  •  41 AP',tree_rows('HW'),x,y,cw)
-y=tier('Deepwood Stalker  •  12 AP',tree_rows('DWS'),x,y,cw)
-y=tier('Harper Agent  •  15 AP',tree_rows('Harper'),x,y,cw)
-y=tier('Arcane Archer  •  12 AP',tree_rows('AA'),x,y,cw)
-y=section('Purchase checkpoints',[
- '<b>L3</b> Harper 12; <b>L7</b> DWS 12 (Sniper Shot Ranger 6; racial/iconic L8); <b>L15</b> HW 33; <b>L18</b> Harper 15; <b>L19</b> AA T2; <b>L20</b> HW capstone, AA T3.',
- '<b>Scourge INT breakpoint:</b> Harper Training I (2 AP) instead of AA T3 if +1 INT changes modifier/trance: HW41 / DWS12 / Harper17 / AA10.',
- '<b>Keep in mind:</b> Know the Angles is the sole trance; Insightful Deadly overlaps. Skilled Navigator 2 gives +4 trap saves; Stealthy 3 gives +1 SA die. Quarry damage does not require Listen; control DC does.'
-],x,y,cw,9.9)
-assert y>36, ('Page 2 column 2 overflow', y)
-print('p2 second bottom',y)
-x=cols[2];y=band('03  EPIC DESTINIES  /  76 DP',x,top,cw)
-y=tier('Shiradi Champion  •  35 DP',tree_rows('Shiradi'),x,y,cw)
-y=tier('Shadowdancer  •  27 DP',tree_rows('Shadowdancer'),x,y,cw)
-y=tier('Fatesinger  •  14 DP',tree_rows('Fatesinger'),x,y,cw)
-y=section('Extra DP: 77–91',[
- '<b>77–79</b> Sonata 1–3; <b>80</b> Pianissimo 3; <b>81</b> Jack 3; <b>82–83</b> Music of the Spider Queen 1–2; <b>84</b> Hear My Voice Friend; <b>85–87</b> Great Ballads of War 3; <b>88</b> bank; <b>89</b> Resonance of Fate: Arcane; <b>90</b> Rhythm to Reign; <b>91</b> Lithe 3. Final 35/28/28.',
- '<b>Prism</b> only mantle; strikes share cooldown. Pierce Deception grants Watchful Eye; selected feat plus enhancement contributes +5% Doubleshot once. Vision grants Ghost Touch; Fey Sight blindness immunity: Wiki bug. Darkest Luck upgrades Evasion.',
- '<b>AA dice:</b> Bonus/active: Neutral 12/13, Chaotic 14/15 → finished 14/15, 16/17 with selected Long Shadow. Keep-INT Scourge −2. Dark Imbuement: RP/MP, not SP.',
- '<b>Conditional effects:</b> Stay Loud +1d77 per 7 bonus dice (separate RP-scaled Sonic proc). Shadow Loss requires failed Fortitude save; Pluck’s crit stun requires a stunnable target. Doubleshot above 200% scales at half.'
-],x,y,cw,9.75)
-print('p2 third bottom',y)
-assert y>36, ("Page 2 column 3 overflow", y)
+def grid(headers, rows, x, y, widths, fs=10.2):
+ styles=ParagraphStyle('grid',fontName='Sans',fontSize=fs,leading=fs*1.22,textColor=ink)
+ hdr=ParagraphStyle('gridhead',fontName='SansBold',fontSize=fs,leading=fs*1.2,textColor=white)
+ cells=[[Paragraph(escape(v),hdr) for v in headers]]
+ cells += [[Paragraph(str(v),styles) for v in row] for row in rows]
+ t=Table(cells,colWidths=widths)
+ ts=[('BACKGROUND',(0,0),(-1,0),navy),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('RIGHTPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('TOPPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('BOTTOMPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('LINEBELOW',(0,1),(-1,-1),.4,line)]
+ for row in range(2,len(cells),2):ts.append(('BACKGROUND',(0,row),(-1,row),soft))
+ t.setStyle(TableStyle(ts));_,h=t.wrap(sum(widths),2000);t.drawOn(c,x,y-h)
+ return y-h-10
+
+head('Aasimar Scourge','Ranger 19 / Rogue 1  •  Longbow and traps  •  80 AP / 76 DP',2)
+y=section('Start here',[
+ '<b>Class levels:</b> 1 Ranger; 2 Rogue; 3–20 Ranger. An iconic starts at 15: train these levels in order during creation.',
+ '<b>36-point buy:</b> INT 18, DEX 14, CON 16. These cost 32 points; leave the other four flexible. Scourge adds +2 WIS after point buy (8 → 10 before any flexible points). No fixed STR/WIS/CHA allocation is selected.',
+ '<b>Tomes:</b> +8 assumed, applied in level-gated stages. Put every ability increase into INT. Use the online training schedule; gear and enhancement INT do not buy skill points.',
+],28,956,664,11)
+top=y;cw=323;x=28
+y=grid(['Level','Selected heroic feat'],[[escape(v[0]),escape(v[1])] for v in FACTS['heroic_feats']],x,top,[40,283],10.7)
+y=section('Recommended Favored Enemies',[
+ '<b>Character 1:</b> Elf · <b>6:</b> Lawful Outsider · <b>11:</b> Construct · <b>16:</b> Chaotic Outsider.',
+ 'These are Ranger 1/5/10/15 selections. Do not spend one on racial Undead. HW grants Evil Outsider at 11; Shiradi grants Fey at 20. Avoid repeating a type already granted.'
+],x,y,cw,10.5)
+y=grid(['Level','Automatically granted — do not spend a feat'],[
+ ['1','Favored Enemy: Undead (Scourge)'],['2','Trapfinding (Rogue 1)'],['3','Rapid Shot (Ranger 2)'],['5','Precise Shot (Ranger 4)'],['7','Manyshot (Ranger 6)'],['10','Evasion (Ranger 9)'],['12','Improved Precise Shot (Ranger 11)']
+],x,y,[40,283],10.2)
+y=par('Listed grants are the ranged/trapping milestones, not every class feature. Ranger grants do not consume the selected feat slots above.',x,y,cw,10.2)-12
+assert y>36,('p2 left',y);print('p2 left',y)
+x=369;y=grid(['Level','Selected epic / destiny / legendary feat'],[[escape(v[0]),escape(v[1])] for v in FACTS['epic_feats']],x,top,[40,283],10.4)
+y=par('<b>Level 36:</b> Legendary Trick Shot is retained with Scion of Arborea at 30; Wiki slot conflict unresolved. Confirm the training slot accepts it. No substitute is selected.',x,y,cw,10.2)-12
+y=section('Skills: trained ranks at level 20',[
+ '<b>23:</b> Search, Spot, Disable Device, Use Magic Device (UMD), Open Lock and Tumble.',
+ '<b>Spellcraft:</b> 11 effective trained ranks; optional 11.5 purchased gives the same +11 bonus. Use the saved point for Heal or Balance if stopping at 11.',
+ 'Keep Search, Spot, Disable Device and UMD current. Scourge Open Lock/Tumble catch up by 11; secondary targets catch up by 12. Then keep the main skills at their legal caps.',
+ '<b>Secondary:</b> Jump 10, Listen 13. <b>Leftover:</b> Heal / Balance; no fixed split.',
+ 'Cross-class purchases cost two points per rank. Follow the linked per-level schedule rather than guessing from the final totals.'
+],x,y,cw,10.6)
+y=par('<link href="'+GUIDE_URL+'#skills" color="#9D441A"><b>Open the exact skill schedule ↗</b></link>',x,y,cw,11)-12
+y=par('R10 field experience informs this build. Repeat first-time Reaper XP each life; the online guide covers progression and play.',x,y,cw,10.2)
+y=section('Source qualifications',[
+ 'Fey Sight’s blindness immunity has a documented bug; do not rely on it. Pierce the Gloom 3 is the separate selected immunity source.',
+ 'Master the Acoustics uses the stricter 10-point tier gate because the Wiki row conflicts with its tier heading. Use the purchase-order links on the next page.',
+ 'The gear page retains both conflicting INT and Seeker cases and the unresolved Healing Amplification augment source.'
+],x,y-12,cw,10.2)
+assert y>36,('p2 right',y);print('p2 right',y)
 c.showPage()
-head('Endgame equipment','Hybrid Monolith / Sinew–Rocard  •  13 items  •  34 selected fills',3)
+
+head('Enhancements & destinies','Exact selected ranks  •  AP = action points  •  DP = destiny points',3)
+y=par('<b>Default Scourge DPS path:</b> HW 41 / DWS 12 / Harper 15 / AA 12. If keeping Harper’s +1 INT changes a modifier or trance breakpoint, use the conditional 41 / 12 / 17 / 10 path below. No fixed breakpoint is assumed.',28,956,664,10.6)-12
+def literal_tree(tree,title,x,y,w,kind):
+ y=par(title,x,y,w,11.2,13.3,True,terr)-5
+ nodes=FACTS['trees'][tree]
+ rows=[]
+ for n in sorted(nodes,key=lambda n:0 if n['tier'] in ('Core',0) else n['tier']):
+  tier='C' if n['tier'] in ('Core',0) else str(n['tier'])
+  rows.append([tier,escape(n['name']),str(n['selected'])+'/'+str(n['max_ranks']),str(n['cost'])])
+ return grid(['T','Pick','Rank',kind],rows,x,y,[18,w-72,30,24],9.1)
+cols=[28,197,366,535];cw=157;top=y
+bottoms=[]
+for x,group in zip(cols,[[('HW','Horizon Walker · 41 AP')],[('DWS','Deepwood Stalker · 12 AP'),('Harper','Harper Agent · 15 AP'),('AA','Arcane Archer · 12 AP')],[('Shiradi','Shiradi · 35 DP')],[('Shadowdancer','Shadowdancer · 27 DP'),('Fatesinger','Fatesinger · 14 DP')]]):
+ y=top
+ for tree,title in group:y=literal_tree(tree,title,x,y,cw,'DP' if tree in ('Shiradi','Shadowdancer','Fatesinger') else 'AP')
+ bottoms.append(y)
+y=min(bottoms)
+print('p3 tree bottoms',bottoms)
+y=section('Read the table',[
+ 'T = tier; C = core. Rank is selected / maximum. AP/DP is the total spent on that pick, not its per-rank price. These are finished ranks: follow the online purchase order for prerequisites.',
+ '<b>Conditional keep-INT path:</b> add Harper Training I / Ability Score: Intelligence (Core, 1/1, 2 AP); omit AA tier-3 Elemental Damage (1/1, 2 AP). Keep every other row. This removes two bonus imbue dice; no blanket INT advantage is assumed.',
+ '<b>Extra DP:</b> 77–79 Sonata to Serve 1–3; 80 Pianissimo 3; 81 Jack of All Trades 3; 82–83 Music of the Spider Queen 1–2; 84 Hear My Voice Friend; 85–87 The Great Ballads of War 1–3; 88 bank; 89 Resonance of Fate: Arcane Resonance; 90 Rhythm to Reign 1; 91 Lithe 3. Final 35 / 28 / 28.',
+ '<b>Finished imbue dice (bonus / active):</b> Neutral 14/15; Chaotic 16/17, including selected Long Shadow. Keep-INT path: subtract two. Before filigrees: Neutral 12/13; Chaotic 14/15.',
+ '<link href="'+GUIDE_URL+'#action-points-by-level" color="#9D441A">Enhancement purchase order ↗</link> · <link href="'+GUIDE_URL+'#destiny-points-by-level" color="#9D441A">Destiny purchase order ↗</link>'
+],28,y,664,10)
+assert y>36,('p3 bottom',y);print('p3 bottom',y)
+c.showPage()
+head('Endgame equipment','Hybrid Monolith / Sinew–Rocard  •  13 items  •  34 selected fills',4)
 rect(28,934,664,22,gold);par('SOLE MINOR ARTIFACT: ROCARD, CHAMPION’S CUFFS  •  FINISHED KIT ML 36',36,950,650,10.2,12.2,True)
 data={'items':FACTS['items']}
 order=['Main Hand','Armor','Helmet','Goggles','Necklace','Trinket','Cloak','Belt','Bracers','Gloves','Boots','Ring']
@@ -176,6 +197,6 @@ writer.add_metadata({'/Title':'INTiana Field Reference','/Subject':f'Guide {BUIL
 out=ROOT/'field-guide.pdf'
 with open(out,'wb') as f:writer.write(f)
 print(out)
-manifest={**FACTS,'generator_sha256':sha256(Path(__file__).read_bytes()).hexdigest(),'pdf_sha256':sha256(out.read_bytes()).hexdigest(),'pages':3,'return_url':GUIDE_URL}
+manifest={**FACTS,'generator_sha256':sha256(Path(__file__).read_bytes()).hexdigest(),'pdf_sha256':sha256(out.read_bytes()).hexdigest(),'pages':4,'return_url':GUIDE_URL}
 (ROOT/'field-guide-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 _TEMP.cleanup()
