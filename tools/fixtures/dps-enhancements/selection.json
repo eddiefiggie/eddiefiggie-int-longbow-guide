@@ -86,7 +86,7 @@
     },
     "h-int": {
       "tree": "Harper",
-      "label": "Harper Training I: Intelligence",
+      "label": "Harper Training I / Ability Score: Intelligence",
       "tier": "Core",
       "cost": 2,
       "gate": 5,
@@ -132,7 +132,7 @@
       "requires": [
         "d-core"
       ],
-      "max_ranks": 1
+      "max_ranks": 3
     },
     "d-sneak": {
       "tree": "DWS",
@@ -160,7 +160,7 @@
     },
     "d-boost": {
       "tree": "DWS",
-      "label": "Action Boost: Ranged Power",
+      "label": "Action Boost: Melee/Ranged Power Boost",
       "tier": 2,
       "cost": 2,
       "gate": 5,
@@ -182,7 +182,7 @@
     },
     "d-sniper": {
       "tree": "DWS",
-      "label": "Sniper Shot",
+      "label": "Called Shot: Sniper Shot",
       "tier": "Core",
       "cost": 1,
       "gate": 10,
@@ -206,7 +206,7 @@
     },
     "a-element": {
       "tree": "AA",
-      "label": "Elemental Arrows: Shock (or Frost)",
+      "label": "Elemental Arrows: Shock Arrows (or Frost Arrows)",
       "tier": 1,
       "cost": 2,
       "gate": 1,
@@ -232,7 +232,7 @@
     },
     "a-damage2": {
       "tree": "AA",
-      "label": "Elemental Damage II",
+      "label": "Elemental Arrows: Elemental Damage",
       "tier": 2,
       "cost": 2,
       "gate": 5,
@@ -269,7 +269,7 @@
     },
     "a-damage3": {
       "tree": "AA",
-      "label": "Elemental Damage III",
+      "label": "Elemental Arrows: Elemental Damage",
       "tier": 3,
       "cost": 2,
       "gate": 10,
@@ -455,7 +455,12 @@
       "level": 2,
       "ranger": 0,
       "requires": [],
-      "max_ranks": 1
+      "max_ranks": 3,
+      "rank_costs": [
+        1,
+        1,
+        2
+      ]
     },
     "w-two": {
       "tree": "HW",
@@ -470,7 +475,7 @@
     },
     "w-focus": {
       "tree": "HW",
-      "label": "Hunter’s Focus",
+      "label": "Hunter\u2019s Focus",
       "tier": 3,
       "cost": 1,
       "gate": 10,
@@ -514,7 +519,7 @@
     },
     "w-guidance": {
       "tree": "HW",
-      "label": "Walker’s Guidance",
+      "label": "Walker\u2019s Guidance",
       "tier": 4,
       "cost": 1,
       "gate": 20,
@@ -558,7 +563,7 @@
     },
     "w-iaf": {
       "tree": "HW",
-      "label": "Improved Archer’s Focus",
+      "label": "Improved Archer\u2019s Focus",
       "tier": 5,
       "cost": 2,
       "gate": 30,
@@ -590,6 +595,17 @@
         "w-corner"
       ],
       "max_ranks": 1
+    },
+    "w-navigator": {
+      "tree": "HW",
+      "label": "Skilled Navigator",
+      "tier": 2,
+      "cost": 1,
+      "gate": 5,
+      "level": 2,
+      "ranger": 0,
+      "requires": [],
+      "max_ranks": 3
     }
   },
   "paths": {
@@ -654,7 +670,8 @@
       ],
       [
         "w-protect",
-        "w-two",
+        "w-navigator",
+        "w-navigator",
         "w-dauntless"
       ],
       [
@@ -761,7 +778,8 @@
       ],
       [
         "w-protect",
-        "w-two",
+        "w-navigator",
+        "w-navigator",
         "w-dauntless"
       ],
       [
@@ -868,7 +886,8 @@
       ],
       [
         "w-protect",
-        "w-two",
+        "w-navigator",
+        "w-navigator",
         "w-dauntless"
       ],
       [
@@ -975,7 +994,8 @@
       ],
       [
         "w-protect",
-        "w-two",
+        "w-navigator",
+        "w-navigator",
         "w-dauntless"
       ],
       [

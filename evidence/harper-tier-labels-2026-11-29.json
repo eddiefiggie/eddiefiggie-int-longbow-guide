@@ -1,0 +1,29 @@
+{
+  "observed_date": "2026-11-29",
+  "base": "943e0919b04fee4ccbc7d3aa7f562d7c44355d01",
+  "provenance": "Coordinating root relayed direct current DDO Wiki observation in internal Chrome; not this task\u2019s own new browser observation or in-game verification.",
+  "source": "https://ddowiki.com/page/Harper_Agent_enhancements",
+  "source_warning": "Wiki page includes an Update81.4 stale-warning banner; the actual printed table supports the tier/core distinction.",
+  "finding": "Exact-base guide table, maintained catalog, planner and image already placed Strategic Combat II at Tier3. No current Core3 Strategic Combat label found. Add explicit navigation clarification; do not change purchases.",
+  "strategic_combat_i": {
+    "tier": 1,
+    "cost": 2,
+    "spent": 1,
+    "effect": "INT to hit"
+  },
+  "strategic_combat_ii": {
+    "tier": 3,
+    "cost": 2,
+    "spent": 10,
+    "effect": "INT to damage"
+  },
+  "actual_core_3": {
+    "name": "Agent of Good II",
+    "cost": 1,
+    "spent": 10,
+    "character_level": 6,
+    "requires": "Harper Training I",
+    "selected_ordinary": false
+  },
+  "leveling_audit": "Ordinary/Scourge DPS paths: 3 Harper spent at level1,7 at level2; at level3 Versatile Adept I rank3 brings8, Know the Angles costs2 bringing10, then Strategic Combat II costs2 bringing12. Versatile Adept II3 later brings15. Existing keep-INT Scourge adds Harper Training I at20 for17. No AP selections or gates changed."
+}
