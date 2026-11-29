@@ -28,8 +28,13 @@ class PlayerTrim(unittest.TestCase):
    m=re.search(r'<!-- '+re.escape(block)+r':start -->.*?<!-- '+re.escape(block)+r':end -->',s,re.S)
    self.assertIsNotNone(m,block);self.assertEqual(sha(m[0].encode()),digest,block)
   old=predecessor_html(s)
-  # Every previous table is retained byte for byte, in guide or farming reference.
+  # Every prior table stays literal after reversing only the authorized
+  # journey milestone wording; route choices are independently checked.
   combined=s+(ROOT/'endgame-acquisition.html').read_text()
+  corrections=json.loads((ROOT/'tools/fixtures/player-trim/journey-corrections.json').read_text())
+  for change in corrections['edits']:
+   self.assertIn(change['after'],combined)
+   combined=combined.replace(change['after'],change['before'])
   for row in re.findall(r'<table\b.*?</table>',old,re.S):self.assertIn(row,combined)
   self.assertTrue(set(d['old_ids'])<=set(re.findall(r'\bid="([^"]+)"',s)))
   self.assertTrue(set(d['old_links'])<=set(re.findall(r'href="([^"]+)"',combined)))
