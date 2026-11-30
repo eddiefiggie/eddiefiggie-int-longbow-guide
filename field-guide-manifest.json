@@ -152,7 +152,7 @@
       "Legendary Trick Shot"
     ]
   ],
-  "build": "11-29-26.14",
+  "build": "11-30-26.1",
   "sources": {
     "tools/fixtures/wisdom-loadout/selection.json": "1b4635bf70117fc9aad4790bdeae772f03cac75ae9c66351e7a8f81781026413",
     "tools/fixtures/dps-enhancements/selection.json": "2a25eb959df7d79eb7acc66dca18f6bead44f60913101a53e1ad6b93f609a655",
@@ -1572,8 +1572,30 @@
       "z-lithe"
     ]
   },
-  "generator_sha256": "43270641ea34ea91fbf26cd06d47a2b433eb92e8d54e7ab8867f040075f88db6",
-  "pdf_sha256": "46980ce5986d29b78b7f99aebc321ce3b2e5f7de9988a782123d4609c30cf55b",
+  "generator_sha256": "d1a912873c176dea7ca04bf1d2c49f4cdb6e05d43567780cc1657ef0faf1c21f",
+  "pdf_sha256": "8f4275d0e6fe6bd81ffb338053ac7de305e1d0ee6a4ddd1aac0a6e82afe1fe0f",
   "pages": 4,
-  "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/"
+  "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/",
+  "navigation": [
+    {
+      "label": "Cover",
+      "title": "Cover",
+      "page": 1
+    },
+    {
+      "label": "Start / feats",
+      "title": "Start, feats and skills",
+      "page": 2
+    },
+    {
+      "label": "Trees",
+      "title": "Enhancements and destinies",
+      "page": 3
+    },
+    {
+      "label": "Gear",
+      "title": "Endgame equipment",
+      "page": 4
+    }
+  ]
 }

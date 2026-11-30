@@ -38,6 +38,25 @@ def check_selected_rows(text,facts):
             assert normal(label) in row,('PDF host/socket/fill/ML',item['id'],label)
     return True
 
+def check_navigation(pdf):
+    titles=['Cover','Start, feats and skills','Enhancements and destinies','Endgame equipment']
+    assert len(pdf.outline)==4, 'PDF requires four section bookmarks'
+    for i,(outline,title) in enumerate(zip(pdf.outline,titles)):
+        assert outline['/Title']==title, 'PDF bookmark label'
+        assert pdf.get_destination_page_number(outline)==i, 'PDF bookmark destination'
+    assert pdf.page_mode=='/UseOutlines', 'PDF should open with bookmarks available'
+    for page in pdf.pages[1:]:
+        links=[a.get_object() for a in page.get('/Annots',[]) if a.get_object().get('/Dest') is not None]
+        assert len(links)==4, 'PDF requires four section tabs per reference page'
+        for i,(link,title) in enumerate(zip(links,titles)):
+            assert pdf.get_page_number(link['/Dest'][0].get_object())==i, 'PDF tab destination'
+            assert list(link['/Rect'])==[28+i*169,966,185+i*169,990], 'PDF tab hit area'
+            assert link.get('/Contents')=='Go to '+title+' (page '+str(i+1)+')', 'PDF tab accessible label'
+        text=page.extract_text()
+        for label in ('Cover','Start / feats','Trees','Gear'):
+            assert label in text, 'PDF visible section tab'
+    return True
+
 def check(root=ROOT):
     m=json.loads((root/'field-guide-manifest.json').read_text());facts=collect(root)
     for k,v in facts.items():assert m[k]==v, ('Stale PDF fact/source',k)
@@ -84,6 +103,7 @@ def check(root=ROOT):
         assert m['return_url'] in links,'Missing PDF return link'
         targets=[a.get_object() for a in page.get('/Annots',[]) if a.get_object().get('/A',{}).get('/URI')==m['return_url']]
         assert any(list(a['/Rect'])==[410,7,692,25] for a in targets),'PDF return button hit area'
+    check_navigation(pdf)
     html=(root/'index.html').read_text()
     assert re.search(r'<a href="field-guide.pdf" download>Download Field Guide \(PDF\)</a>',html),'Download button'
     assert html.index('Download Field Guide')<html.index('id="the-build-in-one-page"'),'Button must follow title'

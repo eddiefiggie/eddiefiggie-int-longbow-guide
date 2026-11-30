@@ -1,0 +1,205 @@
+{
+  "base": "4b28290d21460e9da48e6b9144762e593bc6d27a",
+  "build": "11-30-26.1",
+  "scope": "Approved PDF navigation/readability plus online reader UX; no build or gear selection changes",
+  "observed_utc": "2026-11-30T18:54:32.955650+00:00",
+  "pdf": {
+    "sha256": "8f4275d0e6fe6bd81ffb338053ac7de305e1d0ee6a4ddd1aac0a6e82afe1fe0f",
+    "pages": 4,
+    "reviewed_all_page_renders": true,
+    "cover_content_stream_unchanged": true,
+    "original_type_sizes_preserved": true,
+    "bookmarks": 4,
+    "internal_tabs": 12,
+    "return_links": 3,
+    "selected_facts_unchanged": true,
+    "renders": [
+      {
+        "path": "evidence/reader-navigation-2026-11-30/page-1.jpg",
+        "bytes": 602459,
+        "sha256": "f8154e22f9e9d04049bcdc693c3a5961d6f037d599acbcab5227236920c63e4f",
+        "git_blob": "e0a218ca739cceb7eda2ac63036de5c7dfae4504"
+      },
+      {
+        "path": "evidence/reader-navigation-2026-11-30/page-2.jpg",
+        "bytes": 384440,
+        "sha256": "b8f7f3edd429b73cb82221bd5f91f114363f445fccf8472f8cc677fb356e8196",
+        "git_blob": "57009c4c2ece0ad12186a09ff17103e5c504e693"
+      },
+      {
+        "path": "evidence/reader-navigation-2026-11-30/page-3.jpg",
+        "bytes": 438054,
+        "sha256": "15271f57eefd1f6cf6ff5e0dc3f867039951148e542005ac9496170473abf48f",
+        "git_blob": "79e048c50f8f889045ebcf588e723cff637fe081"
+      },
+      {
+        "path": "evidence/reader-navigation-2026-11-30/page-4.jpg",
+        "bytes": 482345,
+        "sha256": "bc51c7935f38817688f01693ba2a98cdb30f8f7fb827df8919deaf29d80d03d6",
+        "git_blob": "bb56f4e806c7e29db14985ca8089672650da0443"
+      }
+    ]
+  },
+  "browser": [
+    {
+      "width": 1440,
+      "jumps": [
+        {
+          "label": "Build",
+          "hash": "#the-build-in-one-page",
+          "top": 0.140625
+        },
+        {
+          "label": "Leveling",
+          "hash": "#levelling-roadmap",
+          "top": 0
+        },
+        {
+          "label": "Gear",
+          "hash": "#gear",
+          "top": 0.15625
+        },
+        {
+          "label": "How to Play",
+          "hash": "#playing-it",
+          "top": 0.015625
+        }
+      ],
+      "details": [
+        {
+          "id": "heroic-lives",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "third-tree-fatesinger-or-legendary-dreadnought-build-decision",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "rules-the-build-depends-on",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "critical-profile",
+          "closed": [],
+          "visible": true
+        }
+      ],
+      "contrast": {
+        "light": {
+          "fg": "rgb(243, 232, 208)",
+          "bg": "rgb(32, 52, 60)",
+          "ratio": 10.671126199591335
+        },
+        "dark": {
+          "fg": "rgb(240, 227, 200)",
+          "bg": "rgb(14, 26, 31)",
+          "ratio": 13.932296516385792
+        }
+      },
+      "gear": {
+        "tabindex": 0,
+        "role": "region",
+        "scrollLeft": 0,
+        "scrollWidth": 978,
+        "clientWidth": 978,
+        "slotPosition": "sticky"
+      },
+      "keyboard": "Leveling",
+      "pdf": {
+        "status": 200,
+        "exact": true
+      },
+      "overflow": false,
+      "printOpen": 0
+    },
+    {
+      "width": 390,
+      "jumps": [
+        {
+          "label": "Build",
+          "hash": "#the-build-in-one-page",
+          "top": 0.296875
+        },
+        {
+          "label": "Leveling",
+          "hash": "#levelling-roadmap",
+          "top": 0.03125
+        },
+        {
+          "label": "Gear",
+          "hash": "#gear",
+          "top": 0.328125
+        },
+        {
+          "label": "How to Play",
+          "hash": "#playing-it",
+          "top": 0.296875
+        }
+      ],
+      "details": [
+        {
+          "id": "heroic-lives",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "third-tree-fatesinger-or-legendary-dreadnought-build-decision",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "rules-the-build-depends-on",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "critical-profile",
+          "closed": [],
+          "visible": true
+        }
+      ],
+      "contrast": {
+        "light": {
+          "fg": "rgb(243, 232, 208)",
+          "bg": "rgb(32, 52, 60)",
+          "ratio": 10.671126199591335
+        },
+        "dark": {
+          "fg": "rgb(240, 227, 200)",
+          "bg": "rgb(14, 26, 31)",
+          "ratio": 13.932296516385792
+        }
+      },
+      "gear": {
+        "tabindex": 0,
+        "role": "region",
+        "scrollLeft": 36,
+        "scrollWidth": 900,
+        "clientWidth": 356,
+        "slotPosition": "sticky"
+      },
+      "keyboard": "Leveling",
+      "pdf": {
+        "status": 200,
+        "exact": true
+      },
+      "overflow": false,
+      "printOpen": 0
+    }
+  ],
+  "limitations": [
+    "Browser checks use local Chromium at desktop and 390px widths, not a physical phone.",
+    "PDF bookmarks and internal destinations checked structurally; native mobile PDF-reader UI and assistive technology not certified.",
+    "PDF is fixed-layout and requires zoom on a narrow phone; no smaller type introduced.",
+    "No new Wiki lookup or independent game-mechanics claims."
+  ],
+  "preservation": "All selected tables, IDs, source links and original reader text retained except the two exact reviewed route/link corrections in tools/fixtures/pdf-navigation/reviewed-prose.json; prior snapshots untouched.",
+  "review_corrections": [
+    "Roadmap identifies ordinary/class-life overview; Scourge Ranger1/Rogue2/Ranger3\u201320 reaches Ranger6 at character7, with direct matching feat/AP links.",
+    "Past 76 uses its exact fragment instead of an above/below reference.",
+    "Removed the newly introduced redundant generic gear lead; retained original links and tables."
+  ]
+}
