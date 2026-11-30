@@ -19,6 +19,10 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from xml.sax.saxutils import escape
 from pypdf import PdfReader, PdfWriter
+from pypdf.annotations import Link
+from pypdf.generic import NameObject, TextStringObject
+NAVIGATION=[("Cover", "Cover", 0), ("Start / feats", "Start, feats and skills", 1), ("Trees", "Enhancements and destinies", 2), ("Gear", "Endgame equipment", 3)]
+NAV_RECTS=[(28+i*169, 966, 185+i*169, 990) for i in range(4)]
 _TEMP=tempfile.TemporaryDirectory(prefix='intiana-field-guide-')
 BASE=_TEMP.name
 W,H=720,1080
@@ -32,9 +36,14 @@ def par(s,x,y,w,fs=10.1,leading=None,bold=False,col=ink):
  p=Paragraph(s,style); _,h=p.wrap(w,1000);p.drawOn(c,x,y-h);return y-h
 def rect(x,y,w,h,col):c.setFillColor(col);c.rect(x,y,w,h,stroke=0,fill=1)
 def head(title,subtitle,page):
- rect(0,0,W,H,cream);rect(0,H-108,W,108,navy);rect(0,H-111,W,3,terr)
+ rect(0,0,W,H,cream);rect(0,H-116,W,116,navy);rect(0,H-119,W,3,terr)
  c.setFillColor(gold);c.setFont('SansBold',11);c.drawString(28,H-24,'INTIANA  /  FIELD REFERENCE');c.drawRightString(W-28,H-24,BUILD_DATE.strftime('%d %b %Y').upper())
  c.setFillColor(white);c.setFont('Serif',30);c.drawString(28,H-62,title);c.setFont('Sans',11);c.drawString(29,H-84,subtitle)
+ for (label,_,target),(left,bottom,right,top) in zip(NAVIGATION,NAV_RECTS):
+  active=target==page-1
+  rect(left,bottom,right-left,top-bottom,gold if active else white)
+  c.setFillColor(ink);c.setFont('SansBold',10.5)
+  c.drawCentredString((left+right)/2,bottom+8,label+(' •' if active else ''))
  rect(28,28,W-56,0.7,line);c.setFillColor(ink);c.setFont('Sans',8);c.drawString(28,14,f'Guide {BUILD}  •  Aasimar Scourge')
  c.setFont('SansBold',8);c.drawRightString(390,14,f'{page}/4')
  rect(410,7,W-438,18,navy);c.setFillColor(white);c.setFont('SansBold',10)
@@ -71,13 +80,13 @@ def tree_rows(tree):
   rows.append((label,names))
  return rows
 
-def grid(headers, rows, x, y, widths, fs=10.2):
+def grid(headers, rows, x, y, widths, fs=10.2, automatic=False):
  styles=ParagraphStyle('grid',fontName='Sans',fontSize=fs,leading=fs*1.22,textColor=ink)
- hdr=ParagraphStyle('gridhead',fontName='SansBold',fontSize=fs,leading=fs*1.2,textColor=white)
+ hdr=ParagraphStyle('gridhead',fontName='SansBold',fontSize=fs,leading=fs*1.2,textColor=ink if automatic else white)
  cells=[[Paragraph(escape(v),hdr) for v in headers]]
  cells += [[Paragraph(str(v),styles) for v in row] for row in rows]
  t=Table(cells,colWidths=widths)
- ts=[('BACKGROUND',(0,0),(-1,0),navy),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('RIGHTPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('TOPPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('BOTTOMPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('LINEBELOW',(0,1),(-1,-1),.4,line)]
+ ts=[('BACKGROUND',(0,0),(-1,0),gold if automatic else navy),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('RIGHTPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('TOPPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('BOTTOMPADDING',(0,0),(-1,-1),2 if fs<10 else 4),('LINEBELOW',(0,1),(-1,-1),.4,line)]
  for row in range(2,len(cells),2):ts.append(('BACKGROUND',(0,row),(-1,row),soft))
  t.setStyle(TableStyle(ts));_,h=t.wrap(sum(widths),2000);t.drawOn(c,x,y-h)
  return y-h-10
@@ -89,17 +98,17 @@ y=section('Start here',[
  '<b>Tomes:</b> +8 assumed, applied in level-gated stages. Put every ability increase into INT. Use the online training schedule; gear and enhancement INT do not buy skill points.',
 ],28,956,664,11)
 top=y;cw=323;x=28
-y=grid(['Level','Selected heroic feat'],[[escape(v[0]),escape(v[1])] for v in FACTS['heroic_feats']],x,top,[40,283],10.7)
+y=grid(['Level','TRAIN — heroic feat'],[[escape(v[0]),escape(v[1])] for v in FACTS['heroic_feats']],x,top,[40,283],10.7)
 y=section('Recommended Favored Enemies',[
  '<b>Character 1:</b> Elf · <b>6:</b> Lawful Outsider · <b>11:</b> Construct · <b>16:</b> Chaotic Outsider.',
  'These are Ranger 1/5/10/15 selections. Do not spend one on racial Undead. HW grants Evil Outsider at 11; Shiradi grants Fey at 20. Avoid repeating a type already granted.'
 ],x,y,cw,10.5)
-y=grid(['Level','Automatically granted — do not spend a feat'],[
+y=grid(['Level','AUTO — granted, no feat slot spent'],[
  ['1','Favored Enemy: Undead (Scourge)'],['2','Trapfinding (Rogue 1)'],['3','Rapid Shot (Ranger 2)'],['5','Precise Shot (Ranger 4)'],['7','Manyshot (Ranger 6)'],['10','Evasion (Ranger 9)'],['12','Improved Precise Shot (Ranger 11)']
-],x,y,[40,283],10.2)
+],x,y,[40,283],10.2,automatic=True)
 y=par('Listed grants are the ranged/trapping milestones, not every class feature. Ranger grants do not consume the selected feat slots above.',x,y,cw,10.2)-12
 assert y>36,('p2 left',y);print('p2 left',y)
-x=369;y=grid(['Level','Selected epic / destiny / legendary feat'],[[escape(v[0]),escape(v[1])] for v in FACTS['epic_feats']],x,top,[40,283],10.4)
+x=369;y=grid(['Level','TRAIN — epic / destiny / legendary'],[[escape(v[0]),escape(v[1])] for v in FACTS['epic_feats']],x,top,[40,283],10.4)
 y=par('<b>Level 36:</b> Legendary Trick Shot is retained with Scion of Arborea at 30; Wiki slot conflict unresolved. Confirm the training slot accepts it. No substitute is selected.',x,y,cw,10.2)-12
 y=section('Skills: trained ranks at level 20',[
  '<b>23:</b> Search, Spot, Disable Device, Use Magic Device (UMD), Open Lock and Tumble.',
@@ -162,13 +171,13 @@ crafts={
  'The Unbreakable Divinity':'Nearly Complete: Insight INT +7<br/>25 Legendary Abyssal Gems',
  "The Volley's Aria":'Nearly Complete: Enhancement INT +16<br/>25 Legendary Abyssal Gems'}
 headersty=ParagraphStyle('th',fontName='SansBold',fontSize=9.4,leading=11,textColor=white)
-rows=[[Paragraph(t,headersty) for t in ('ITEM / SLOT','ML','SOCKET FILLS','CRAFT / CONSTRUCTION')]]
+rows=[[Paragraph(t,headersty) for t in ('ITEM / SLOT','ML','AUGMENT SLOTS / FILLS','CRAFTED CHOICES')]]
 for i in items:
  name=i['id'];sl='Bow' if i['slot']=='Main Hand' else i['slot']
  if i['minor_artifact']:sl+=' · ARTIFACT'
  ml=str(i['filled_ml'])+('*' if i['filled_ml']>i['base_ml'] else '')
  sockets='<br/>'.join('<b>'+escape(s['color'])+':</b> '+escape(s['fill'].replace('(Legendary)','(Leg.)'))+' ['+str(s['ml'])+']' for s in i['sockets'])
- rows.append([P('<b>'+escape(name)+'</b><br/>'+escape(sl)),P(ml,True),P(sockets),P('<b>'+crafts[name]+'</b>' if name in crafts else '—')])
+ rows.append([P('<b>'+escape(name)+'</b><br/>'+escape(sl)),P(ml,True),P(sockets),P('<b>CRAFT:</b><br/>'+crafts[name] if name in crafts else 'No craft selected')])
 t=Table(rows,colWidths=[158,34,274,198],hAlign='LEFT')
 styles=[('BACKGROUND',(0,0),(-1,0),navy),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),5),('RIGHTPADDING',(0,0),(-1,-1),4),('TOPPADDING',(0,0),(-1,-1),3),('BOTTOMPADDING',(0,0),(-1,-1),3),('LINEBELOW',(0,1),(-1,-1),0.45,line)]
 for n,i in enumerate(items,1):
@@ -193,10 +202,18 @@ c.showPage();c.save()
 writer=PdfWriter();old=PdfReader(ROOT/'tools/fixtures/field-guide/cover.pdf')
 writer.add_page(old.pages[0])
 for p in PdfReader(BASE+'/pages.pdf').pages:writer.add_page(p)
+for label,title,target in NAVIGATION:
+ writer.add_outline_item(title,target)
+for page_index in range(1,4):
+ for (label,title,target),area in zip(NAVIGATION,NAV_RECTS):
+  annotation=Link(rect=area,target_page_index=target)
+  annotation[NameObject('/Contents')]=TextStringObject('Go to '+title+' (page '+str(target+1)+')')
+  writer.add_annotation(page_number=page_index,annotation=annotation)
+writer.page_mode='/UseOutlines'
 writer.add_metadata({'/Title':'INTiana Field Reference','/Subject':f'Guide {BUILD} — endgame reference; R10 viability from player experience'})
 out=ROOT/'field-guide.pdf'
 with open(out,'wb') as f:writer.write(f)
 print(out)
-manifest={**FACTS,'generator_sha256':sha256(Path(__file__).read_bytes()).hexdigest(),'pdf_sha256':sha256(out.read_bytes()).hexdigest(),'pages':4,'return_url':GUIDE_URL}
+manifest={**FACTS,'generator_sha256':sha256(Path(__file__).read_bytes()).hexdigest(),'pdf_sha256':sha256(out.read_bytes()).hexdigest(),'pages':4,'return_url':GUIDE_URL,'navigation':[{'label':label,'title':title,'page':target+1} for label,title,target in NAVIGATION]}
 (ROOT/'field-guide-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 _TEMP.cleanup()

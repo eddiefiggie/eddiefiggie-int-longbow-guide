@@ -193,3 +193,21 @@ Current build 11-28-26.1 source update: see the [separately relayed direct Wiki 
 Run `PYTHONDONTWRITEBYTECODE=1 python3 tools/check_tree_sources.py` before the full suite and publication. The independent reviewed rows are in `tools/fixtures/tree-source-review/reference.json`; selected purchases remain separate. Refresh exact Wiki rows in internal Chrome when choices change. Missing receipts, names/selectors, rank caps, rank costs, progression, level/class prerequisites, image-source hashes or illegal purchase sequences block release. This checks source fidelity and modeled purchase legality, not in-game behavior.
 
 Regenerate current purchase views with `python3 tools/build_enhancement_plan.py`, `python3 tools/build_fatesinger_plan.py` and `python3 tools/build_destiny_planner.py`. For changed maps, serve the repo over local HTTP and run `node tools/capture_tree_maps.cjs http://127.0.0.1:8767` (Playwright and Chromium required for capture). The capture script writes seven real rendered images and their source/text/hash receipt. Then run the remaining applicable builders and snapshot builder, the required tree-source gate, focused checks and the full suite. Do not update image hashes without capturing and reviewing the changed rendered map.
+
+## Reader navigation — 11-30-26.1 candidate
+
+The four-page Scourge PDF has section bookmarks and clickable page tabs, explicit
+TRAIN/AUTO feat labels, unchanged rank/point columns, and labeled crafted choices
+and augment slots. The online guide keeps its cover, adds five front jump links,
+and moves the existing leveling roadmap ahead of the detailed explanations.
+Optional theory remains accessible through disclosures and direct fragment links.
+No selected build or gear facts change.
+
+Run `python3 -m unittest discover -s tools -p 'test_pdf_navigation.py' -v` and the
+existing PDF/tree/release gates. For a local browser check, serve this directory
+and run `node tools/check_reader_navigation.cjs http://127.0.0.1:8898/` with
+Playwright and Chromium installed. It tests desktop/390px jumps, direct disclosure
+links, keyboard table scrolling, light/dark contrast, print expansion, and exact
+PDF download bytes. PDF-reader navigation destinations are checked by
+`tools/check_field_guide.py`; a fixed-layout PDF still needs zoom on a phone.
+See [review evidence](evidence/reader-navigation-2026-11-30.json).
