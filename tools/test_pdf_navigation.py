@@ -49,6 +49,12 @@ class PdfNavigation(unittest.TestCase):
   import re
   old=subprocess.check_output(['git','show',BASE+':index.html']).decode()
   new=(ROOT/'index.html').read_text()
+  corrections=json.loads((ROOT/'tools/fixtures/pdf-navigation/reviewed-prose.json').read_text())
+  for c in corrections:
+   self.assertEqual(old.count(c['before']),1)
+   self.assertEqual(new.count(c['after']),1)
+   self.assertNotIn(c['before'],new)
+   old=old.replace(c['before'],c['after'])
   self.assertEqual(Counter(re.findall(r'<table\b.*?</table>',old,re.S)),Counter(re.findall(r'<table\b.*?</table>',new,re.S)))
   class Read(HTMLParser):
    def __init__(self):super().__init__();self.hidden=0;self.text=[];self.ids=[];self.links=[]
@@ -69,3 +75,18 @@ class PdfNavigation(unittest.TestCase):
   self.assertEqual(len(after.ids),len(set(after.ids)))
   self.assertLess(new.index('class="quick-jumps"'),new.index('class="cover"'))
   self.assertLess(new.index('<h2 id="levelling-roadmap"'),new.index('<h2 id="class-split"'))
+
+ def test_route_and_relative_link_regressions_rejected(self):
+  def validate(s):
+   corrections=json.loads((ROOT/'tools/fixtures/pdf-navigation/reviewed-prose.json').read_text())
+   for c in corrections:
+    assert s.count(c['after'])==1, 'Missing reviewed route/link correction'
+    assert c['before'] not in s, 'Stale route/link wording'
+   assert 'Start with your <a href="#gear-milestones">level milestone</a>' not in s
+  route=collect(ROOT)['skills']['routes']['scourge']
+  self.assertEqual(next(i for i in range(1,len(route)+1) if route[:i].count('Ranger')==6),7)
+  s=(ROOT/'index.html').read_text();validate(s)
+  mutations=[('Scourge starts Ranger 1 / Rogue 2 / Ranger 3–20','Scourge starts Rogue 1 / Ranger 2–20'),('reaches Ranger 6 at character level 7','reaches Ranger 6 at character level 8'),('href="#aasimar-scourge-feats">Scourge feats</a> and','href="#heroic-feats">Scourge feats</a> and'),('href="#action-points-by-level">AP purchase notes','href="#enhancements-80-ap">AP purchase notes'),('href="#past-76-priority-order-for-tomes-machrotechnic-and-epic-past-lives">Past 76 purchase order','href="#destiny-points-by-level">Past 76 purchase order')]
+  for a,b in mutations:
+   self.assertIn(a,s)
+   with self.subTest(before=a),self.assertRaises(AssertionError):validate(s.replace(a,b,1))

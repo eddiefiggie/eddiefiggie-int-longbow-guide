@@ -2,7 +2,7 @@
   "base": "4b28290d21460e9da48e6b9144762e593bc6d27a",
   "build": "11-30-26.1",
   "scope": "Approved PDF navigation/readability plus online reader UX; no build or gear selection changes",
-  "observed_utc": "2026-11-30T18:34:57.903899+00:00",
+  "observed_utc": "2026-11-30T18:54:32.955650+00:00",
   "pdf": {
     "sha256": "8f4275d0e6fe6bd81ffb338053ac7de305e1d0ee6a4ddd1aac0a6e82afe1fe0f",
     "pages": 4,
@@ -12,7 +12,33 @@
     "bookmarks": 4,
     "internal_tabs": 12,
     "return_links": 3,
-    "selected_facts_unchanged": true
+    "selected_facts_unchanged": true,
+    "renders": [
+      {
+        "path": "evidence/reader-navigation-2026-11-30/page-1.jpg",
+        "bytes": 602459,
+        "sha256": "f8154e22f9e9d04049bcdc693c3a5961d6f037d599acbcab5227236920c63e4f",
+        "git_blob": "e0a218ca739cceb7eda2ac63036de5c7dfae4504"
+      },
+      {
+        "path": "evidence/reader-navigation-2026-11-30/page-2.jpg",
+        "bytes": 384440,
+        "sha256": "b8f7f3edd429b73cb82221bd5f91f114363f445fccf8472f8cc677fb356e8196",
+        "git_blob": "57009c4c2ece0ad12186a09ff17103e5c504e693"
+      },
+      {
+        "path": "evidence/reader-navigation-2026-11-30/page-3.jpg",
+        "bytes": 438054,
+        "sha256": "15271f57eefd1f6cf6ff5e0dc3f867039951148e542005ac9496170473abf48f",
+        "git_blob": "79e048c50f8f889045ebcf588e723cff637fe081"
+      },
+      {
+        "path": "evidence/reader-navigation-2026-11-30/page-4.jpg",
+        "bytes": 482345,
+        "sha256": "bc51c7935f38817688f01693ba2a98cdb30f8f7fb827df8919deaf29d80d03d6",
+        "git_blob": "bb56f4e806c7e29db14985ca8089672650da0443"
+      }
+    ]
   },
   "browser": [
     {
@@ -170,5 +196,10 @@
     "PDF is fixed-layout and requires zoom on a narrow phone; no smaller type introduced.",
     "No new Wiki lookup or independent game-mechanics claims."
   ],
-  "preservation": "All original online reader text, table markup, IDs and source/navigation links retained; roadmap moved intact before detailed class/feat/tree explanations; prior snapshots untouched."
+  "preservation": "All selected tables, IDs, source links and original reader text retained except the two exact reviewed route/link corrections in tools/fixtures/pdf-navigation/reviewed-prose.json; prior snapshots untouched.",
+  "review_corrections": [
+    "Roadmap identifies ordinary/class-life overview; Scourge Ranger1/Rogue2/Ranger3\u201320 reaches Ranger6 at character7, with direct matching feat/AP links.",
+    "Past 76 uses its exact fragment instead of an above/below reference.",
+    "Removed the newly introduced redundant generic gear lead; retained original links and tables."
+  ]
 }
