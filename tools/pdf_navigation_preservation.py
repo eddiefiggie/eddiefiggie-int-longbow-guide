@@ -4,6 +4,8 @@ from hashlib import sha256
 import json
 ROOT=Path(__file__).resolve().parents[1]
 def predecessor(raw,path):
+    from metalline_preservation import predecessor as before_metalline
+    raw=before_metalline(raw,path)
     if path not in ('index.html','heroic-crafting-print.html') or b'build 11-30-26.1' not in raw:return raw
     d=json.loads((ROOT/'tools/fixtures/pdf-navigation/preservation.json').read_text())['files'][path]
     assert sha256(raw).hexdigest()==d['after_sha256'],('PDF navigation current bytes',path)

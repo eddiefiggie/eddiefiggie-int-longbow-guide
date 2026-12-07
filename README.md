@@ -1,3 +1,5 @@
+Current candidate **12-07-26.1** adds Metalline at 80 AP: ordinary 41/12/14/13; keep-INT Scourge 41/12/16/11. Retained Wiki rows validate the purchase sequence. Holy Strike remains unselected because its exact Wiki eligibility receipt is missing; Pierce Adamantine22 stays the fallback. See [source decision](evidence/metalline-baseline-2026-12-07.json). No new live Wiki lookup or gear/skills/destiny changes.
+
 Candidate **11-29-26.14** makes the Field Guide a literal Aasimar Scourge reference: four readable pages, exact selected ranks and costs, and unchanged gear. Conditional INT/feat/source cases remain explicit. See [PDF revision and QA](docs/knowledge-base/FIELD-GUIDE-11-29-26.14.md). Based on exact published .13 main `fe63cc71aa64d809e6267cc238c0dce208577c11`; not a deployment receipt.
 
 # INT Longbow Guide

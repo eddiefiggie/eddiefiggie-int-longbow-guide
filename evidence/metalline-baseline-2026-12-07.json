@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-07",
+  "base": "f0ccb52d9b5751b6cacca8f6385d402177787025",
+  "source_method": "Retained direct Wiki captures only. No new Wiki request while human-verification challenge remains unresolved.",
+  "metalline": {
+    "tree": "AA",
+    "name": "Metalline Arrows",
+    "selector": null,
+    "tier": "Core",
+    "max_ranks": 1,
+    "rank_costs": [
+      1
+    ],
+    "gate": 10,
+    "source_progression": 10,
+    "level": 1,
+    "ranger": 6,
+    "requires": [
+      "a-morphic"
+    ],
+    "source_excerpt": "Metalline Arrows: Arcane Archer Secondary Imbue Toggle: Your arrows bypass all metallic damage reduction. (SP Cost: 20, Cooldown: 10 seconds.)\n\nAP Cost: 1\tRanks: 1\tProgression: 10\tRequires: Morphic Arrows, Ranger level 6",
+    "source_binding": {
+      "path": "evidence/endgame-stacking/source-excerpts.json",
+      "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+      "key": "arcane-archer",
+      "quote_sha256": "3a41ace5eb25e0fb1b325523f9a8772551ce24587b568a85de17830d4ded09b9"
+    },
+    "source_tier_heading": ""
+  },
+  "vision": {
+    "tree": "Shiradi",
+    "name": "Vision",
+    "selector": null,
+    "tier": 0,
+    "max_ranks": 1,
+    "rank_costs": [
+      1
+    ],
+    "gate": 5,
+    "source_progression": 5,
+    "level": 23,
+    "requires": [
+      "s-core1"
+    ],
+    "source_excerpt": "Vision: Your attacks have Ghost Touch and you bypass 5% Dodge and Fortification. If you have the Holy Strike feat, double the Dodge and Fortification bypass.\n\nEDP Cost: 1\tRanks: 1\tProgression: 5\tRequires: Fey Favor, Character Level 23",
+    "source_binding": {
+      "path": "evidence/endgame-stacking/source-excerpts.json",
+      "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+      "key": "shiradi",
+      "quote_sha256": "e6f08fdb5f0147ebecc7da68c0570b1b2403e5ddfb31d1b4b36223f987aafc80"
+    },
+    "ranger": 0,
+    "source_tier_heading": ""
+  },
+  "holy_strike_eligibility": {
+    "status": "not established by retained exact Wiki evidence",
+    "decision": "Keep Pierce Adamantine at 22; do not select Holy Strike by inference. Vision interaction is explicitly supported independently. Official U51 corroboration is not a replacement for requested Wiki eligibility evidence."
+  },
+  "approved_totals": {
+    "ordinary": {
+      "HW": 41,
+      "DWS": 12,
+      "Harper": 14,
+      "AA": 13
+    },
+    "scourge_keep_int": {
+      "HW": 41,
+      "DWS": 12,
+      "Harper": 16,
+      "AA": 11
+    }
+  },
+  "delta": "Drop Versatile Adept II rank 3; buy Metalline at 20. Harper contribution -1 RP/-3 USP. No INT, trance or selected dice lost. AA core adds its native bow enhancement/implement effect, not included in the Harper-only delta.",
+  "tome": "Existing universal enhancement tome point may pay a Harper purchase, freeing one regular point to restore VA II rank3; ordinary81. No racial AP credited.",
+  "unchanged": [
+    "gear",
+    "skills",
+    "class routes",
+    "destiny purchases",
+    "other feats",
+    "element choices"
+  ],
+  "source_limits": [
+    "Retained evidence, not new source observation or in-game activation test.",
+    "Holy Strike eligibility remains pending exact Wiki receipt.",
+    "No claim of superior Cold or Electric damage against Demogorgon."
+  ],
+  "imbue_scaling": {
+    "wiki": "Retained Arcane Archer row: Frost and Shock 1d6 on hit, corresponding Spell Power.",
+    "official_corroboration": {
+      "url": "https://www.ddo.com/update-notes/ddo-update-63-release-notes",
+      "observed": "2026-12-07",
+      "method": "Official page read with web tool; no DDO Wiki network request",
+      "excerpt": "normalized to 1d6 dice at 100% spell power"
+    },
+    "scope": "Ordinary elemental imbue on qualifying bow hits; special Elemental Inferno and random Shiradi proc remain separate."
+  }
+}

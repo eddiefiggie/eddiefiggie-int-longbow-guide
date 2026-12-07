@@ -25,10 +25,17 @@ class PdfNavigation(unittest.TestCase):
  def test_facts_unchanged_from_approved_scourge_release(self):
   old=json.loads(subprocess.check_output(['git','show',BASE+':field-guide-manifest.json']))
   facts=collect(ROOT)
+  prior=json.loads(subprocess.check_output(['git','show','f0ccb52d9b5751b6cacca8f6385d402177787025:field-guide-manifest.json']))
+  # Explicit current allocation delta; all other canonical facts remain frozen.
+  for row in old['trees']['Harper']:
+   if row['id']=='h-va2':row['selected']-=1;row['cost']-=1
+  old['trees']['AA'].append({'id':'a-metalline','name':'Metalline Arrows','tier':'Core','selected':1,'max_ranks':1,'cost':1})
+  for row in old['epic_feats']:
+   if row[0]=='34':row[1]='Titan’s Blood with Cold Iron coverage; otherwise Pierce Cold Iron'
   for k,v in facts.items():
    if k not in ('build','sources'):self.assertEqual(v,old[k],k)
   for path,value in facts['sources'].items():
-   if path!='index.html':self.assertEqual(value,old['sources'][path],path)
+   if path not in ('index.html','tools/fixtures/dps-enhancements/selection.json','tools/fixtures/tree-source-review/reference.json'):self.assertEqual(value,old['sources'][path],path)
  def test_online_guide_exact_reviewed_ux_diff(self):
   for path in ('index.html','heroic-crafting-print.html'):
    raw=(ROOT/path).read_bytes()
@@ -48,7 +55,8 @@ class PdfNavigation(unittest.TestCase):
   from collections import Counter
   import re
   old=subprocess.check_output(['git','show',BASE+':index.html']).decode()
-  new=(ROOT/'index.html').read_text()
+  from metalline_preservation import predecessor as before_metalline
+  new=before_metalline((ROOT/'index.html').read_bytes(),'index.html').decode()
   corrections=json.loads((ROOT/'tools/fixtures/pdf-navigation/reviewed-prose.json').read_text())
   for c in corrections:
    self.assertEqual(old.count(c['before']),1)

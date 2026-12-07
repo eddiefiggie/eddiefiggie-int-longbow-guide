@@ -1,3 +1,4 @@
+from metalline_preservation import prior_bytes
 """Current skill schedules: source rules, arithmetic, rendering and scope."""
 import copy,hashlib,json,re,unittest
 from pathlib import Path
@@ -71,7 +72,7 @@ class SkillSync(unittest.TestCase):
  def test_historical_records_and_unrelated_selected_content_unchanged(self):
   protected=json.loads((ROOT/'tools/fixtures/skill-sync/protected.json').read_text())
   from reader_preservation import predecessor
-  for name,digest in protected.items():self.assertEqual(hashlib.sha256(predecessor((ROOT/name).read_bytes(),name)).hexdigest(),digest,name)
+  for name,digest in protected.items():self.assertEqual(hashlib.sha256(predecessor(prior_bytes(name),name)).hexdigest(),digest,name)
   from skill_integration import predecessor
   current=predecessor((ROOT/'index.html').read_bytes(),target='skills').decode();d=json.loads((ROOT/'tools/fixtures/skill-sync/preservation.json').read_text());old=predecessor_html(current)
   self.assertEqual(hashlib.sha256(current.encode()).hexdigest(),d['after_sha256']);self.assertEqual(hashlib.sha256(old.encode()).hexdigest(),d['before_sha256'])

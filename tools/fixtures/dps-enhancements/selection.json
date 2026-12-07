@@ -475,7 +475,7 @@
     },
     "w-focus": {
       "tree": "HW",
-      "label": "Hunter\u2019s Focus",
+      "label": "Hunter’s Focus",
       "tier": 3,
       "cost": 1,
       "gate": 10,
@@ -519,7 +519,7 @@
     },
     "w-guidance": {
       "tree": "HW",
-      "label": "Walker\u2019s Guidance",
+      "label": "Walker’s Guidance",
       "tier": 4,
       "cost": 1,
       "gate": 20,
@@ -563,7 +563,7 @@
     },
     "w-iaf": {
       "tree": "HW",
-      "label": "Improved Archer\u2019s Focus",
+      "label": "Improved Archer’s Focus",
       "tier": 5,
       "cost": 2,
       "gate": 30,
@@ -606,9 +606,602 @@
       "ranger": 0,
       "requires": [],
       "max_ranks": 3
+    },
+    "a-metalline": {
+      "tree": "AA",
+      "label": "Metalline Arrows",
+      "tier": "Core",
+      "cost": 1,
+      "gate": 10,
+      "level": 1,
+      "ranger": 6,
+      "requires": [
+        "a-morphic"
+      ],
+      "max_ranks": 1
     }
   },
   "paths": {
+    "ordinary": [
+      [
+        "h-core",
+        "h-hit"
+      ],
+      [
+        "h-enchant",
+        "h-va1",
+        "h-va1"
+      ],
+      [
+        "h-va1",
+        "h-kta",
+        "h-damage"
+      ],
+      [
+        "d-core",
+        "a-core",
+        "a-element"
+      ],
+      [
+        "d-stealth",
+        "d-stealth",
+        "d-stealth",
+        "d-defense"
+      ],
+      [
+        "d-sneak",
+        "d-finesse",
+        "d-boost"
+      ],
+      [
+        "d-survival",
+        "d-sniper",
+        "w-mark"
+      ],
+      [
+        "w-eye",
+        "w-eye",
+        "w-eye",
+        "w-open"
+      ],
+      [
+        "w-skills",
+        "w-skills",
+        "w-skills",
+        "w-improved"
+      ],
+      [
+        "w-dodge",
+        "w-dodge",
+        "w-dodge",
+        "w-haste"
+      ],
+      [
+        "w-training1",
+        "w-take",
+        "w-evil"
+      ],
+      [
+        "w-protect",
+        "w-navigator",
+        "w-navigator",
+        "w-dauntless"
+      ],
+      [
+        "w-focus",
+        "w-tenacious",
+        "w-tenacious",
+        "w-tenacious"
+      ],
+      [
+        "w-training2",
+        "w-corner",
+        "w-guidance"
+      ],
+      [
+        "w-scatter",
+        "w-fey",
+        "w-misty"
+      ],
+      [
+        "w-iaf",
+        "w-power",
+        "w-banish"
+      ],
+      [
+        "w-conjure",
+        "a-awareness",
+        "a-awareness"
+      ],
+      [
+        "w-door",
+        "h-va2",
+        "h-va2"
+      ],
+      [
+        "a-awareness",
+        "a-damage2"
+      ],
+      [
+        "w-horizon",
+        "a-morphic",
+        "a-inferno",
+        "a-damage3",
+        "a-metalline"
+      ]
+    ],
+    "scourge_keep_int": [
+      [
+        "h-core",
+        "h-hit"
+      ],
+      [
+        "h-enchant",
+        "h-va1",
+        "h-va1"
+      ],
+      [
+        "h-va1",
+        "h-kta",
+        "h-damage"
+      ],
+      [
+        "d-core",
+        "a-core",
+        "a-element"
+      ],
+      [
+        "d-stealth",
+        "d-stealth",
+        "d-stealth",
+        "d-defense"
+      ],
+      [
+        "d-sneak",
+        "d-finesse",
+        "d-boost"
+      ],
+      [
+        "d-survival",
+        "d-sniper",
+        "w-mark"
+      ],
+      [
+        "w-eye",
+        "w-eye",
+        "w-eye",
+        "w-open"
+      ],
+      [
+        "w-skills",
+        "w-skills",
+        "w-skills",
+        "w-improved"
+      ],
+      [
+        "w-dodge",
+        "w-dodge",
+        "w-dodge",
+        "w-haste"
+      ],
+      [
+        "w-training1",
+        "w-take",
+        "w-evil"
+      ],
+      [
+        "w-protect",
+        "w-navigator",
+        "w-navigator",
+        "w-dauntless"
+      ],
+      [
+        "w-focus",
+        "w-tenacious",
+        "w-tenacious",
+        "w-tenacious"
+      ],
+      [
+        "w-training2",
+        "w-corner",
+        "w-guidance"
+      ],
+      [
+        "w-scatter",
+        "w-fey",
+        "w-misty"
+      ],
+      [
+        "w-iaf",
+        "w-power",
+        "w-banish"
+      ],
+      [
+        "w-conjure",
+        "a-awareness",
+        "a-awareness"
+      ],
+      [
+        "w-door",
+        "h-va2",
+        "h-va2"
+      ],
+      [
+        "a-awareness",
+        "a-damage2"
+      ],
+      [
+        "w-horizon",
+        "a-morphic",
+        "a-inferno",
+        "h-int",
+        "a-metalline"
+      ]
+    ],
+    "scourge_dps": [
+      [
+        "h-core",
+        "h-hit"
+      ],
+      [
+        "h-enchant",
+        "h-va1",
+        "h-va1"
+      ],
+      [
+        "h-va1",
+        "h-kta",
+        "h-damage"
+      ],
+      [
+        "d-core",
+        "a-core",
+        "a-element"
+      ],
+      [
+        "d-stealth",
+        "d-stealth",
+        "d-stealth",
+        "d-defense"
+      ],
+      [
+        "d-sneak",
+        "d-finesse",
+        "d-boost"
+      ],
+      [
+        "d-survival",
+        "d-sniper",
+        "w-mark"
+      ],
+      [
+        "w-eye",
+        "w-eye",
+        "w-eye",
+        "w-open"
+      ],
+      [
+        "w-skills",
+        "w-skills",
+        "w-skills",
+        "w-improved"
+      ],
+      [
+        "w-dodge",
+        "w-dodge",
+        "w-dodge",
+        "w-haste"
+      ],
+      [
+        "w-training1",
+        "w-take",
+        "w-evil"
+      ],
+      [
+        "w-protect",
+        "w-navigator",
+        "w-navigator",
+        "w-dauntless"
+      ],
+      [
+        "w-focus",
+        "w-tenacious",
+        "w-tenacious",
+        "w-tenacious"
+      ],
+      [
+        "w-training2",
+        "w-corner",
+        "w-guidance"
+      ],
+      [
+        "w-scatter",
+        "w-fey",
+        "w-misty"
+      ],
+      [
+        "w-iaf",
+        "w-power",
+        "w-banish"
+      ],
+      [
+        "w-conjure",
+        "a-awareness",
+        "a-awareness"
+      ],
+      [
+        "w-door",
+        "h-va2",
+        "h-va2"
+      ],
+      [
+        "a-awareness",
+        "a-damage2"
+      ],
+      [
+        "w-horizon",
+        "a-morphic",
+        "a-inferno",
+        "a-damage3",
+        "a-metalline"
+      ]
+    ],
+    "racial_delayed_ranger": [
+      [
+        "h-core",
+        "h-hit"
+      ],
+      [
+        "h-enchant",
+        "h-va1",
+        "h-va1"
+      ],
+      [
+        "h-va1",
+        "h-kta",
+        "h-damage"
+      ],
+      [
+        "d-core",
+        "a-core",
+        "a-element"
+      ],
+      [
+        "d-stealth",
+        "d-stealth",
+        "d-stealth",
+        "d-defense"
+      ],
+      [
+        "d-sneak",
+        "d-finesse",
+        "d-boost"
+      ],
+      [
+        "d-survival",
+        "w-mark",
+        "w-eye"
+      ],
+      [
+        "d-sniper",
+        "w-eye",
+        "w-eye",
+        "w-open"
+      ],
+      [
+        "w-skills",
+        "w-skills",
+        "w-skills",
+        "w-improved"
+      ],
+      [
+        "w-dodge",
+        "w-dodge",
+        "w-dodge",
+        "w-haste"
+      ],
+      [
+        "w-training1",
+        "w-take",
+        "w-evil"
+      ],
+      [
+        "w-protect",
+        "w-navigator",
+        "w-navigator",
+        "w-dauntless"
+      ],
+      [
+        "w-focus",
+        "w-tenacious",
+        "w-tenacious",
+        "w-tenacious"
+      ],
+      [
+        "w-training2",
+        "w-corner",
+        "w-guidance"
+      ],
+      [
+        "w-scatter",
+        "w-fey",
+        "w-misty"
+      ],
+      [
+        "w-iaf",
+        "w-power",
+        "w-banish"
+      ],
+      [
+        "w-conjure",
+        "a-awareness",
+        "a-awareness"
+      ],
+      [
+        "w-door",
+        "h-va2",
+        "h-va2"
+      ],
+      [
+        "a-awareness",
+        "a-damage2"
+      ],
+      [
+        "w-horizon",
+        "a-morphic",
+        "a-inferno",
+        "a-damage3",
+        "a-metalline"
+      ]
+    ]
+  },
+  "ranger_levels": {
+    "ordinary": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "scourge_keep_int": [
+      1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "scourge_dps": [
+      1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "racial_delayed_ranger": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ]
+  },
+  "totals": {
+    "ordinary": {
+      "HW": 41,
+      "DWS": 12,
+      "Harper": 14,
+      "AA": 13
+    },
+    "scourge_keep_int": {
+      "HW": 41,
+      "DWS": 12,
+      "Harper": 16,
+      "AA": 11
+    }
+  },
+  "sources": [
+    {
+      "tree": "AA",
+      "url": "https://ddowiki.com/page/Arcane_Archer_enhancements",
+      "revision": 730899,
+      "observer": "Implementation agent, direct rendered internal Chrome",
+      "observed": "2026-11-29"
+    },
+    {
+      "tree": "Harper",
+      "url": "https://ddowiki.com/page/Harper_Agent_enhancements",
+      "revision": 723355,
+      "observer": "Implementation agent, direct rendered internal Chrome",
+      "observed": "2026-11-29"
+    },
+    {
+      "tree": "DWS",
+      "url": "https://ddowiki.com/page/Deepwood_Stalker_enhancements",
+      "revision": 723274,
+      "observer": "Implementation agent, direct rendered internal Chrome",
+      "observed": "2026-11-29"
+    },
+    {
+      "tree": "HW",
+      "url": "https://ddowiki.com/page/Horizon_Walker_enhancements",
+      "revision": 721857,
+      "observer": "Implementation agent, direct rendered internal Chrome",
+      "observed": "2026-11-29"
+    },
+    {
+      "tree": "Shiradi",
+      "url": "https://ddowiki.com/page/Shiradi_Champion",
+      "revision": 720961,
+      "observer": "Implementation agent, direct rendered internal Chrome",
+      "observed": "2026-11-29"
+    }
+  ],
+  "limits": [
+    "Source-checked purchase plan, not in-game training or DPS certification.",
+    "Scourge INT choice depends on actual modifier/trance breakpoints.",
+    "Images are screenshots of an original Guide planner visualization, not in-game or third-party planner captures."
+  ],
+  "no_metalline_paths": {
     "ordinary": [
       [
         "h-core",
@@ -1042,97 +1635,7 @@
       ]
     ]
   },
-  "ranger_levels": {
-    "ordinary": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9
-    ],
-    "scourge_keep_int": [
-      1,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-    ],
-    "scourge_dps": [
-      1,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
-    ],
-    "racial_delayed_ranger": [
-      0,
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-    ]
-  },
-  "totals": {
+  "no_metalline_totals": {
     "ordinary": {
       "HW": 41,
       "DWS": 12,
@@ -1146,46 +1649,11 @@
       "AA": 10
     }
   },
-  "sources": [
-    {
-      "tree": "AA",
-      "url": "https://ddowiki.com/page/Arcane_Archer_enhancements",
-      "revision": 730899,
-      "observer": "Implementation agent, direct rendered internal Chrome",
-      "observed": "2026-11-29"
-    },
-    {
-      "tree": "Harper",
-      "url": "https://ddowiki.com/page/Harper_Agent_enhancements",
-      "revision": 723355,
-      "observer": "Implementation agent, direct rendered internal Chrome",
-      "observed": "2026-11-29"
-    },
-    {
-      "tree": "DWS",
-      "url": "https://ddowiki.com/page/Deepwood_Stalker_enhancements",
-      "revision": 723274,
-      "observer": "Implementation agent, direct rendered internal Chrome",
-      "observed": "2026-11-29"
-    },
-    {
-      "tree": "HW",
-      "url": "https://ddowiki.com/page/Horizon_Walker_enhancements",
-      "revision": 721857,
-      "observer": "Implementation agent, direct rendered internal Chrome",
-      "observed": "2026-11-29"
-    },
-    {
-      "tree": "Shiradi",
-      "url": "https://ddowiki.com/page/Shiradi_Champion",
-      "revision": 720961,
-      "observer": "Implementation agent, direct rendered internal Chrome",
-      "observed": "2026-11-29"
-    }
-  ],
-  "limits": [
-    "Source-checked purchase plan, not in-game training or DPS certification.",
-    "Scourge INT choice depends on actual modifier/trance breakpoints.",
-    "Images are screenshots of an original Guide planner visualization, not in-game or third-party planner captures."
-  ]
+  "universal_tome_option": {
+    "point_tree": "Harper",
+    "at_level": 20,
+    "restore": "h-va2",
+    "ordinary_total": 81,
+    "racial_points_eligible": false
+  }
 }

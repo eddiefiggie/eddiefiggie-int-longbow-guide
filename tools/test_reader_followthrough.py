@@ -1,3 +1,4 @@
+from metalline_preservation import prior_bytes, predecessor as before_metalline
 """Narrow .6 cleanup: rejected prose, positive facts, immutable build/history."""
 import hashlib,json,re,unittest
 from pathlib import Path
@@ -24,7 +25,7 @@ class ReaderFollowthrough(unittest.TestCase):
    with self.subTest(x=x),self.assertRaises(AssertionError):validate(s.replace(x,'[removed]'))
  def test_history_sources_and_selections_unchanged(self):
   d=json.loads((ROOT/'evidence/reader-followthrough-2026-11-29.json').read_text())
-  for f,h in d['protected_files'].items():self.assertEqual(hashlib.sha256((ROOT/f).read_bytes()).hexdigest(),h,f)
+  for f,h in d['protected_files'].items():self.assertEqual(hashlib.sha256(prior_bytes(f)).hexdigest(),h,f)
   current=(ROOT/'index.html').read_text();before=predecessor_html(current)
   from player_trim_preservation import predecessor_html as before_trim
   s=before_trim(current)

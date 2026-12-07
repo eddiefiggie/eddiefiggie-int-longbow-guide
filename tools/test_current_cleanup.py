@@ -1,3 +1,4 @@
+from metalline_preservation import prior_bytes
 """Current reader path, unchanged selections and exact preserved release history."""
 import hashlib,json,re,unittest
 from html.parser import HTMLParser
@@ -20,7 +21,7 @@ def validate(s):
  for phrase in BANNED:assert phrase.casefold() not in t.casefold(),phrase
  row=re.search(r'<tr><td>35</td>.*?</tr>',s,re.S).group()
  assert '+3% dodge bypass' in row and '+3% dodge</td>' not in row
- for phrase in ('only rank 3 adds +1 Sneak Attack Die','Neither damage bonus needs a Listen save','only against a stunnable target','shared Epic Strike cooldown','41 HW / 12 DWS / 17 Harper / 10 AA','Technician 1 is the default at level 29','Jack 2 gives +2 all skills','Healing Amplification +63','one negative level on a Lawful wearer'):
+ for phrase in ('only rank 3 adds +1 Sneak Attack Die','Neither damage bonus needs a Listen save','only against a stunnable target','shared Epic Strike cooldown','41 HW / 12 DWS / 16 Harper / 11 AA','Technician 1 is the default at level 29','Jack 2 gives +2 all skills','Healing Amplification +63','one negative level on a Lawful wearer'):
   assert phrase in s,phrase
  return True
 class CurrentCleanup(unittest.TestCase):
@@ -36,7 +37,7 @@ class CurrentCleanup(unittest.TestCase):
   d=json.loads((ROOT/'evidence/current-cleanup-2026-11-29.json').read_text());current=(ROOT/'index.html').read_text()
   from reader_followthrough_preservation import predecessor_html as before_followthrough
   s=before_followthrough(current)
-  for path,digest in d['protected_files'].items():self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),digest,path)
+  for path,digest in d['protected_files'].items():self.assertEqual(hashlib.sha256(prior_bytes(path)).hexdigest(),digest,path)
   for block,digest in d['generated_blocks'].items():
    raw=re.search(r'<!-- '+re.escape(block)+r':start -->.*?<!-- '+re.escape(block)+r':end -->',s,re.S).group()
    self.assertEqual(hashlib.sha256(raw.encode()).hexdigest(),digest,block)
