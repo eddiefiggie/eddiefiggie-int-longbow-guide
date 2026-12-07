@@ -1,3 +1,4 @@
+from metalline_preservation import prior_bytes, predecessor as before_metalline
 """Concrete build choices, linked explanations and immutable purchase recipes."""
 from pathlib import Path
 from hashlib import sha256
@@ -54,7 +55,7 @@ class ReaderRecipe(unittest.TestCase):
    with self.subTest(phrase=phrase),self.assertRaises(AssertionError):check(s.replace(phrase,'wrong'))
  def test_purchase_data_history_and_images(self):
   d=json.loads((ROOT/'tools/fixtures/field-guide/protected.json').read_text())
-  for path,h in d.items():self.assertEqual(sha256((ROOT/path).read_bytes()).hexdigest(),h,path)
+  for path,h in d.items():self.assertEqual(sha256(prior_bytes(path)).hexdigest(),h,path)
  def test_required_release_checks_preserve_existing_checks(self):
   s=(ROOT/'.github/workflows/guide-checks.yml').read_text()
   for text in ('timeout-minutes: 25','tools/check_tree_sources.py',"python3 -m unittest discover -s tools -p 'test_*.py' -v",'tools/check_release_stamp.py','tools/check_field_guide.py','tools/requirements-field-guide.txt'):

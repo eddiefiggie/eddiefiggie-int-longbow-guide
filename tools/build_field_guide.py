@@ -128,7 +128,7 @@ assert y>36,('p2 right',y);print('p2 right',y)
 c.showPage()
 
 head('Enhancements & destinies','Exact selected ranks  •  AP = action points  •  DP = destiny points',3)
-y=par('<b>Default Scourge DPS path:</b> HW 41 / DWS 12 / Harper 15 / AA 12. If keeping Harper’s +1 INT changes a modifier or trance breakpoint, use the conditional 41 / 12 / 17 / 10 path below. No fixed breakpoint is assumed.',28,956,664,10.6)-12
+y=par('<b>Default Scourge DPS path:</b> HW 41 / DWS 12 / Harper 14 / AA 13. If keeping Harper’s +1 INT changes a modifier or trance breakpoint, use the conditional 41 / 12 / 16 / 11 path below. No fixed breakpoint is assumed. Metalline is bought last at 20; use it or Morphic, never both.',28,956,664,10.6)-12
 def literal_tree(tree,title,x,y,w,kind):
  y=par(title,x,y,w,11.2,13.3,True,terr)-5
  nodes=FACTS['trees'][tree]
@@ -139,7 +139,7 @@ def literal_tree(tree,title,x,y,w,kind):
  return grid(['T','Pick','Rank',kind],rows,x,y,[18,w-72,30,24],9.1)
 cols=[28,197,366,535];cw=157;top=y
 bottoms=[]
-for x,group in zip(cols,[[('HW','Horizon Walker · 41 AP')],[('DWS','Deepwood Stalker · 12 AP'),('Harper','Harper Agent · 15 AP'),('AA','Arcane Archer · 12 AP')],[('Shiradi','Shiradi · 35 DP')],[('Shadowdancer','Shadowdancer · 27 DP'),('Fatesinger','Fatesinger · 14 DP')]]):
+for x,group in zip(cols,[[('HW','Horizon Walker · 41 AP')],[('DWS','Deepwood Stalker · 12 AP'),('Harper','Harper Agent · 14 AP'),('AA','Arcane Archer · 13 AP')],[('Shiradi','Shiradi · 35 DP')],[('Shadowdancer','Shadowdancer · 27 DP'),('Fatesinger','Fatesinger · 14 DP')]]):
  y=top
  for tree,title in group:y=literal_tree(tree,title,x,y,cw,'DP' if tree in ('Shiradi','Shadowdancer','Fatesinger') else 'AP')
  bottoms.append(y)
@@ -147,7 +147,7 @@ y=min(bottoms)
 print('p3 tree bottoms',bottoms)
 y=section('Read the table',[
  'T = tier; C = core. Rank is selected / maximum. AP/DP is the total spent on that pick, not its per-rank price. These are finished ranks: follow the online purchase order for prerequisites.',
- '<b>Conditional keep-INT path:</b> add Harper Training I / Ability Score: Intelligence (Core, 1/1, 2 AP); omit AA tier-3 Elemental Damage (1/1, 2 AP). Keep every other row. This removes two bonus imbue dice; no blanket INT advantage is assumed.',
+ '<b>Conditional keep-INT path:</b> add Harper Training I / Ability Score: Intelligence (Core, 1/1, 2 AP); omit AA tier-3 Elemental Damage (1/1, 2 AP). Keep every other row, including Metalline. This removes two bonus imbue dice; no blanket INT advantage is assumed.',
  '<b>Extra DP:</b> 77–79 Sonata to Serve 1–3; 80 Pianissimo 3; 81 Jack of All Trades 3; 82–83 Music of the Spider Queen 1–2; 84 Hear My Voice Friend; 85–87 The Great Ballads of War 1–3; 88 bank; 89 Resonance of Fate: Arcane Resonance; 90 Rhythm to Reign 1; 91 Lithe 3. Final 35 / 28 / 28.',
  '<b>Finished imbue dice (bonus / active):</b> Neutral 14/15; Chaotic 16/17, including selected Long Shadow. Keep-INT path: subtract two. Before filigrees: Neutral 12/13; Chaotic 14/15.',
  '<link href="'+GUIDE_URL+'#action-points-by-level" color="#9D441A">Enhancement purchase order ↗</link> · <link href="'+GUIDE_URL+'#destiny-points-by-level" color="#9D441A">Destiny purchase order ↗</link>'

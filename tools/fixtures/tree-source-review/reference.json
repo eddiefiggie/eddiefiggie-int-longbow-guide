@@ -2593,6 +2593,31 @@
       },
       "ranger": 0,
       "source_tier_heading": "Tier Two[edit]\n\nRequires character level 2, 5 APs spent in tree"
+    },
+    "a-metalline": {
+      "tree": "AA",
+      "name": "Metalline Arrows",
+      "selector": null,
+      "tier": "Core",
+      "max_ranks": 1,
+      "rank_costs": [
+        1
+      ],
+      "gate": 10,
+      "source_progression": 10,
+      "level": 1,
+      "ranger": 6,
+      "requires": [
+        "a-morphic"
+      ],
+      "source_excerpt": "Metalline Arrows: Arcane Archer Secondary Imbue Toggle: Your arrows bypass all metallic damage reduction. (SP Cost: 20, Cooldown: 10 seconds.)\n\nAP Cost: 1\tRanks: 1\tProgression: 10\tRequires: Morphic Arrows, Ranger level 6",
+      "source_binding": {
+        "path": "evidence/endgame-stacking/source-excerpts.json",
+        "sha256": "29fc46587d42a96912ac2ca67d85f61698cb6b3fd6c9fbfad6ee989cd56819a8",
+        "key": "arcane-archer",
+        "quote_sha256": "3a41ace5eb25e0fb1b325523f9a8772551ce24587b568a85de17830d4ded09b9"
+      },
+      "source_tier_heading": ""
     }
   },
   "unresolved": []

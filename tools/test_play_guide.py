@@ -1,3 +1,4 @@
+from metalline_preservation import prior_bytes, predecessor as before_metalline
 """Current tactical copy plus exact unchanged build/reference contracts."""
 from pathlib import Path
 from hashlib import sha256
@@ -9,7 +10,7 @@ def validate(s,d):
  ids=re.findall(r'\bid="([^"]+)"',s)
  assert len(ids)==len(set(ids)) and set(d['old_ids'])<=set(ids),'anchors'
  assert set(d['source_links'])<=set(re.findall(r'href="(https:[^"]+)"',s)),'source links'
- tables=Counter(sha256(x.encode()).hexdigest() for x in re.findall(r'<table\b.*?</table>',s,re.S))
+ tables=Counter(sha256(x.encode()).hexdigest() for x in re.findall(r'<table\b.*?</table>',before_metalline(s.encode(),'index.html').decode(),re.S))
  for key,count in Counter(d['protected_tables']).items():assert tables[key]>=count,'canonical table changed'
  for anchor in ('critical-profile','doubleshot-at-cap','synergy-audit'):
   assert re.search(r'<details class="reference-detail"><summary>[^<]+</summary>\s*(?:<!--[^>]*-->\s*)?<h[23] id="'+anchor+r'"',s),anchor
@@ -31,7 +32,7 @@ class PlayGuide(unittest.TestCase):
   table=re.findall(r'<table\b.*?</table>',self.s,re.S)[1]
   with self.assertRaises(AssertionError):validate(self.s.replace(table,table.replace('Elf','Wrong choice',1)),self.d)
  def test_selections_evidence_and_history_unchanged(self):
-  for path,h in self.d['protected_inputs'].items():self.assertEqual(sha256((ROOT/path).read_bytes()).hexdigest(),h,path)
+  for path,h in self.d['protected_inputs'].items():self.assertEqual(sha256(prior_bytes(path)).hexdigest(),h,path)
  def test_exact_outer_restoration(self):
   d=json.loads((ROOT/'tools/fixtures/play13/preservation.json').read_text())
   for p,v in d['files'].items():

@@ -145,18 +145,18 @@
     ],
     [
       "34",
-      "Pierce Cold Iron, or Titan\u2019s Blood"
+      "Titan\u2019s Blood with Cold Iron coverage; otherwise Pierce Cold Iron"
     ],
     [
       "36",
       "Legendary Trick Shot"
     ]
   ],
-  "build": "11-30-26.1",
+  "build": "12-07-26.1",
   "sources": {
     "tools/fixtures/wisdom-loadout/selection.json": "1b4635bf70117fc9aad4790bdeae772f03cac75ae9c66351e7a8f81781026413",
-    "tools/fixtures/dps-enhancements/selection.json": "2a25eb959df7d79eb7acc66dca18f6bead44f60913101a53e1ad6b93f609a655",
-    "tools/fixtures/tree-source-review/reference.json": "623d5a270ddff7a4af32a452731b4652dd7cfe9de1a2cdfb166997df25b00da8",
+    "tools/fixtures/dps-enhancements/selection.json": "d03d5505bc48a9fbe3b77612f2c485f736c7d6a79ef04f9ed772e9aa9a0873f3",
+    "tools/fixtures/tree-source-review/reference.json": "687fc5487a8450f50c4a59b21812086763f54c9aa07688ed8e43f6d3fd7e74d8",
     "tools/fixtures/tree-source-review/destiny-purchases.json": "d5ad892c879d1183a542d9ee5c2c31f74a5cab53c82c21afdf3c1dcad553a7b0",
     "tools/fixtures/skill-sync/selection.json": "2062d0e85bf370ea18be079e1487ee1d9dfb328a435bdf6d2dc8a15f9f5a53ba",
     "evidence/hybrid-component-transfer-2026-11-28.json": "f80adc343c4b7640e050e52cb8cf7be8e9c9356a68563605782ec53e5adf9623",
@@ -748,9 +748,9 @@
         "id": "h-va2",
         "name": "Versatile Adept II",
         "tier": 3,
-        "selected": 3,
+        "selected": 2,
         "max_ranks": 3,
-        "cost": 3
+        "cost": 2
       }
     ],
     "DWS": [
@@ -875,6 +875,14 @@
         "selected": 1,
         "max_ranks": 1,
         "cost": 2
+      },
+      {
+        "id": "a-metalline",
+        "name": "Metalline Arrows",
+        "tier": "Core",
+        "selected": 1,
+        "max_ranks": 1,
+        "cost": 1
       }
     ],
     "HW": [
@@ -1572,8 +1580,8 @@
       "z-lithe"
     ]
   },
-  "generator_sha256": "d1a912873c176dea7ca04bf1d2c49f4cdb6e05d43567780cc1657ef0faf1c21f",
-  "pdf_sha256": "8f4275d0e6fe6bd81ffb338053ac7de305e1d0ee6a4ddd1aac0a6e82afe1fe0f",
+  "generator_sha256": "8494ed60f7046ea9295db8f6d947af0b31633c9eed4bf3f76068c11db8e666b2",
+  "pdf_sha256": "de8a42c6a6ab24784bef5888c18f80799584bf083c227e642f1b0e2566316d23",
   "pages": 4,
   "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/",
   "navigation": [

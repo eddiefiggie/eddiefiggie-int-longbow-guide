@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-07",
+  "browser": [
+    {
+      "width": 1440,
+      "jumps": [
+        {
+          "label": "Build",
+          "hash": "#the-build-in-one-page",
+          "top": 0.140625
+        },
+        {
+          "label": "Leveling",
+          "hash": "#levelling-roadmap",
+          "top": 0
+        },
+        {
+          "label": "Gear",
+          "hash": "#gear",
+          "top": -0.25
+        },
+        {
+          "label": "How to Play",
+          "hash": "#playing-it",
+          "top": -0.390625
+        }
+      ],
+      "details": [
+        {
+          "id": "heroic-lives",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "third-tree-fatesinger-or-legendary-dreadnought-build-decision",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "rules-the-build-depends-on",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "critical-profile",
+          "closed": [],
+          "visible": true
+        }
+      ],
+      "contrast": {
+        "light": {
+          "fg": "rgb(243, 232, 208)",
+          "bg": "rgb(32, 52, 60)",
+          "ratio": 10.671126199591335
+        },
+        "dark": {
+          "fg": "rgb(240, 227, 200)",
+          "bg": "rgb(14, 26, 31)",
+          "ratio": 13.932296516385792
+        }
+      },
+      "gear": {
+        "tabindex": 0,
+        "role": "region",
+        "scrollLeft": 0,
+        "scrollWidth": 978,
+        "clientWidth": 978,
+        "slotPosition": "sticky"
+      },
+      "keyboard": "Leveling",
+      "pdf": {
+        "status": 200,
+        "exact": true
+      },
+      "overflow": false,
+      "printOpen": 0
+    },
+    {
+      "width": 390,
+      "jumps": [
+        {
+          "label": "Build",
+          "hash": "#the-build-in-one-page",
+          "top": 0.296875
+        },
+        {
+          "label": "Leveling",
+          "hash": "#levelling-roadmap",
+          "top": 0.03125
+        },
+        {
+          "label": "Gear",
+          "hash": "#gear",
+          "top": -0.421875
+        },
+        {
+          "label": "How to Play",
+          "hash": "#playing-it",
+          "top": -0.453125
+        }
+      ],
+      "details": [
+        {
+          "id": "heroic-lives",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "third-tree-fatesinger-or-legendary-dreadnought-build-decision",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "rules-the-build-depends-on",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "critical-profile",
+          "closed": [],
+          "visible": true
+        }
+      ],
+      "contrast": {
+        "light": {
+          "fg": "rgb(243, 232, 208)",
+          "bg": "rgb(32, 52, 60)",
+          "ratio": 10.671126199591335
+        },
+        "dark": {
+          "fg": "rgb(240, 227, 200)",
+          "bg": "rgb(14, 26, 31)",
+          "ratio": 13.932296516385792
+        }
+      },
+      "gear": {
+        "tabindex": 0,
+        "role": "region",
+        "scrollLeft": 29,
+        "scrollWidth": 900,
+        "clientWidth": 356,
+        "slotPosition": "sticky"
+      },
+      "keyboard": "Leveling",
+      "pdf": {
+        "status": 200,
+        "exact": true
+      },
+      "overflow": false,
+      "printOpen": 0
+    }
+  ],
+  "pdf_sha256": "de8a42c6a6ab24784bef5888c18f80799584bf083c227e642f1b0e2566316d23",
+  "pdf_pages": 4,
+  "visual_review": "Four-page layout retained; page2 feat conditions, page3 14/13 AP plus Metalline, page4 exact gear checked; no overflow. Cover unchanged.",
+  "limits": "Headless Chromium at desktop/390px; native mobile PDF viewer and in-game activation not tested."
+}

@@ -139,10 +139,10 @@ def check_fatesinger(data,ref):
   label=q['selector'] or q['name'];require(p['name']==label,'f-'+k,'name/selector',p['name'],label)
 
 EXPECTED_CAPTURES={
- 'img/hw-rank-clarification.png':'#tree-hw',
- 'img/dws-rank-clarification.png':'#tree-dws',
- 'img/harper-tier-clarification.png':'#tree-harper',
- 'img/aa-current-tree.png':'#tree-aa',
+ 'img/12-07-26.1-hw-tree.png':'#tree-hw',
+ 'img/12-07-26.1-dws-tree.png':'#tree-dws',
+ 'img/12-07-26.1-harper-tree.png':'#tree-harper',
+ 'img/12-07-26.1-aa-tree.png':'#tree-aa',
  'img/11-29-26.4-shiradi-tree.png':'#tree-shiradi',
  'img/11-29-26.4-shadowdancer-tree.png':'#tree-shadowdancer',
  'img/11-29-26.4-fatesinger-tree.png':'#tree-fatesinger',

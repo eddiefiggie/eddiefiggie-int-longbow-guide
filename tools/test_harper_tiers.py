@@ -11,7 +11,7 @@ class HarperTiers(unittest.TestCase):
    p=d['catalog'][key];self.assertEqual((p['tier'],p['cost'],p['gate']),(tier,cost,gate))
   for path in d['paths']:
    rows=validate(d,path);self.assertEqual(rows[2]['spent']['Harper'],12)
-   self.assertEqual(rows[-1]['spent']['Harper'],17 if path=='scourge_keep_int' else 15)
+   self.assertEqual(rows[-1]['spent']['Harper'],16 if path=='scourge_keep_int' else 14)
   for path in d['paths']:
    ks=[k for row in d['paths'][path] for k in row]
    cores={k for k in ks if d['catalog'][k]['tree']=='Harper' and d['catalog'][k]['tier']=='Core'}
@@ -24,8 +24,8 @@ class HarperTiers(unittest.TestCase):
   self.assertEqual(planner(d),(ROOT/'enhancement-planner.html').read_text())
   for text in ('<td>Tier 1</td><td>Strategic Combat I','<td>Tier 3</td><td>Strategic Combat II','Core 3 is Agent of Good II','Strategic Combat II (Tier 3)','Strategic Combat I (Tier 1)'):
    self.assertIn(text,s)
-  self.assertIn('not selected in the ordinary 15-AP plan',planner(d))
-  self.assertTrue((ROOT/'img/harper-tier-clarification.png').read_bytes().startswith(b'\x89PNG'))
+  self.assertIn('not selected in the ordinary 14-AP plan',planner(d))
+  self.assertTrue((ROOT/'img/12-07-26.1-harper-tree.png').read_bytes().startswith(b'\x89PNG'))
   r=json.loads((ROOT/'evidence/harper-tier-labels-2026-11-29.json').read_text());self.assertEqual(r['actual_core_3']['requires'],'Harper Training I');self.assertFalse(r['actual_core_3']['selected_ordinary'])
  def test_exact_preservation(self):
   from quarry_preservation import predecessor_html as before_quarry

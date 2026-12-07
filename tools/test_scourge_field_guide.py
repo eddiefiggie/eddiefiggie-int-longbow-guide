@@ -1,3 +1,4 @@
+from metalline_preservation import prior_bytes
 """Scourge PDF rows must match actual selections, levels, tiers and hosts."""
 from pathlib import Path
 from hashlib import sha256
@@ -17,7 +18,7 @@ class ScourgeFieldGuide(unittest.TestCase):
   self.assertEqual(self.f['ap_path'],'scourge_dps')
   self.assertEqual([(r[0],r[1]) for r in self.f['heroic_feats']][-3:],[('12','Weapon Finesse'),('15','Weapon Focus: Ranged'),('18','Power Critical')])
   self.assertEqual(Counter(self.f['skills']['routes']['scourge']),{'Ranger':19,'Rogue':1})
-  self.assertEqual({t:sum(n['cost'] for n in ns) for t,ns in self.f['trees'].items()},{'HW':41,'DWS':12,'Harper':15,'AA':12,'Shiradi':35,'Shadowdancer':27,'Fatesinger':14})
+  self.assertEqual({t:sum(n['cost'] for n in ns) for t,ns in self.f['trees'].items()},{'HW':41,'DWS':12,'Harper':14,'AA':13,'Shiradi':35,'Shadowdancer':27,'Fatesinger':14})
   self.assertTrue(check_selected_rows(self.text,self.f))
  def test_skill_timing_comes_from_actual_scourge_schedule(self):
   from skill_sync import schedule,validate
@@ -45,7 +46,7 @@ class ScourgeFieldGuide(unittest.TestCase):
    self.assertIn(old,self.text)
    with self.subTest(old=old),self.assertRaises(AssertionError):check_selected_rows(self.text.replace(old,new,1),self.f)
  def test_conditions_grants_and_no_other_route(self):
-  for s in ('Scourge adds +2 WIS after point buy','cost 32 points; leave the other four flexible','12 Improved Precise Shot (Ranger 11)','1 Favored Enemy: Undead (Scourge)','optional 11.5 purchased','41 / 12 / 17 / 10','Wiki slot conflict unresolved','Master the Acoustics uses the stricter 10-point tier gate','Fey Sight’s blindness immunity has a documented bug'):
+  for s in ('Scourge adds +2 WIS after point buy','cost 32 points; leave the other four flexible','12 Improved Precise Shot (Ranger 11)','1 Favored Enemy: Undead (Scourge)','optional 11.5 purchased','41 / 12 / 16 / 11','Wiki slot conflict unresolved','Master the Acoustics uses the stricter 10-point tier gate','Fey Sight’s blindness immunity has a documented bug'):
    self.assertIn(normal(s),self.text)
   for s in ('Rogue 11 / Ranger 9','Shadar-kai','Fighter past-life exception','three Plucks'):
    self.assertNotIn(s,self.text)
@@ -64,4 +65,4 @@ class ScourgeFieldGuide(unittest.TestCase):
    self.assertEqual(sha256(predecessor(raw,path)).hexdigest(),v['before_sha256'])
    with self.assertRaises(AssertionError):predecessor(raw+b'\n',path)
   d=json.loads((ROOT/'evidence/field-guide-2026-11-29-14.json').read_text())
-  for path,h in d['protected_inputs'].items():self.assertEqual(sha256((ROOT/path).read_bytes()).hexdigest(),h,path)
+  for path,h in d['protected_inputs'].items():self.assertEqual(sha256(prior_bytes(path)).hexdigest(),h,path)

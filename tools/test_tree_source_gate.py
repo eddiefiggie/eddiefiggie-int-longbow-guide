@@ -47,8 +47,12 @@ class ReviewedTreeGate(unittest.TestCase):
   prior=json.loads((ROOT/'tools/fixtures/tree-source-review/prior-purchases.json').read_text());d=load()
   for path,rows in prior['enhancements']['paths'].items():
    expected=[[v for key in row for v in (['w-navigator']*2 if key=='w-two' else [key])] for row in rows]
+   expected[17].remove('h-va2');expected[19].append('a-metalline')
    self.assertEqual(d['paths'][path],expected)
-  for key in ('totals','ranger_levels'):self.assertEqual(d[key],prior['enhancements'][key])
+  self.assertEqual(d['ranger_levels'],prior['enhancements']['ranger_levels'])
+  for path,totals in prior['enhancements']['totals'].items():
+   expected=dict(totals);expected['Harper']-=1;expected['AA']+=1
+   self.assertEqual(d['totals'][path],expected)
   from build_fatesinger_plan import load as fl
   expected=copy.deepcopy(prior['fatesinger'])
   expected['purchases']['25']=['jack' if k=='music' else k for k in expected['purchases']['25']]

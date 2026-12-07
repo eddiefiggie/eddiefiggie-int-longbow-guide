@@ -1,3 +1,4 @@
+from metalline_preservation import prior_bytes
 """Quarry damage/control distinction and unchanged purchases/history."""
 import hashlib,json,unittest
 from pathlib import Path
@@ -14,4 +15,4 @@ class QuarryNoteTests(unittest.TestCase):
   self.assertEqual(hashlib.sha256(before_cleanup(s).encode()).hexdigest(),d['after_sha256'])
   self.assertEqual(hashlib.sha256(predecessor_html(s).encode()).hexdigest(),d['before_sha256'])
   r=json.loads((ROOT/'evidence/quarry-note-2026-11-29.json').read_text())
-  for path,sha in r['unchanged_sha256'].items():self.assertEqual(hashlib.sha256((ROOT/path).read_bytes()).hexdigest(),sha,path)
+  for path,sha in r['unchanged_sha256'].items():self.assertEqual(hashlib.sha256(prior_bytes(path)).hexdigest(),sha,path)

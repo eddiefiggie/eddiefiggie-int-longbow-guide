@@ -1,3 +1,4 @@
+from metalline_preservation import prior_bytes
 """Current editorial contracts plus immutable purchases and complete moved catalog."""
 import hashlib,json,re,unittest
 from pathlib import Path
@@ -26,7 +27,7 @@ class PlayerTrim(unittest.TestCase):
   from skill_sync_preservation import predecessor_html as before_skills
   s=before_skills(current)
   from reader_preservation import predecessor
-  for path,digest in d['protected_files'].items():self.assertEqual(sha(predecessor((ROOT/path).read_bytes(),path)),digest,path)
+  for path,digest in d['protected_files'].items():self.assertEqual(sha(predecessor(prior_bytes(path),path)),digest,path)
   for block,digest in d['generated_blocks'].items():
    m=re.search(r'<!-- '+re.escape(block)+r':start -->.*?<!-- '+re.escape(block)+r':end -->',s,re.S)
    self.assertIsNotNone(m,block);self.assertEqual(sha(m[0].encode()),digest,block)
