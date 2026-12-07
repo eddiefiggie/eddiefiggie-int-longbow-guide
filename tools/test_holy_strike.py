@@ -23,6 +23,19 @@ class HolyStrike(unittest.TestCase):
    bad=json.loads(json.dumps(r));key='Prerequisite' if text=='Level 22' else 'Category';bad['exact_text'][key]='unknown'
    with self.assertRaises(AssertionError):validate(html,bad)
   with self.assertRaises(AssertionError):validate(html.replace('<td>Holy Strike</td>','<td>Pierce Adamantine</td>'),r)
+ def test_alternative_feat_levels_and_pdf(self):
+  html=(ROOT/'index.html').read_text()
+  note=re.search(r'<p id="hybrid-conditional-feats">.*?</p>',html)[0]
+  def check(text):
+   assert 'At level 34, Titan’s Blood gives +10% Legendary HP' in text
+   assert 'Epic Spell Power gives +20 to the selected element.' in text
+   assert '; Titan’s Blood' not in text
+  check(note)
+  with self.assertRaises(AssertionError):check(note.replace('At level 34,','At level 22,'))
+  from field_guide_data import collect
+  rows=dict(collect(ROOT)['epic_feats'])
+  self.assertEqual(rows['22'],'Holy Strike')
+  self.assertEqual(rows['34'],'Titan’s Blood with Cold Iron coverage; otherwise Pierce Cold Iron')
  def test_pdf_and_preserved_plans(self):
   text=' '.join(p.extract_text() for p in PdfReader(ROOT/'field-guide.pdf').pages)
   for fragment in ('Holy Strike','10% dodge and fortification bypass each','Pierce Adamantine instead'):self.assertIn(fragment,text)
