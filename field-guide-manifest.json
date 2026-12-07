@@ -113,7 +113,7 @@
     ],
     [
       "22",
-      "Pierce Adamantine"
+      "Holy Strike"
     ],
     [
       "24",
@@ -152,7 +152,7 @@
       "Legendary Trick Shot"
     ]
   ],
-  "build": "12-07-26.1",
+  "build": "12-07-26.2",
   "sources": {
     "tools/fixtures/wisdom-loadout/selection.json": "1b4635bf70117fc9aad4790bdeae772f03cac75ae9c66351e7a8f81781026413",
     "tools/fixtures/dps-enhancements/selection.json": "d03d5505bc48a9fbe3b77612f2c485f736c7d6a79ef04f9ed772e9aa9a0873f3",
@@ -1580,8 +1580,8 @@
       "z-lithe"
     ]
   },
-  "generator_sha256": "8494ed60f7046ea9295db8f6d947af0b31633c9eed4bf3f76068c11db8e666b2",
-  "pdf_sha256": "de8a42c6a6ab24784bef5888c18f80799584bf083c227e642f1b0e2566316d23",
+  "generator_sha256": "5334559b54286df0220c3be341d24a1cfa833ec986253b0db2a839fdd234e6cb",
+  "pdf_sha256": "0388479e92858d471bed55e5ee463daca3dadb3000d128aad2dc14364f4e6055",
   "pages": 4,
   "return_url": "https://eddiefiggie.github.io/eddiefiggie-int-longbow-guide/",
   "navigation": [

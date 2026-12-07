@@ -1,14 +1,14 @@
 {
-  "build": "12-07-26.1",
+  "build": "12-07-26.2",
   "files": {
     "destiny-planner.html": "65a5c89dd4660f6fdf6efe57173a308e30fee6c9a417d044a5500d8b35e675cc",
     "endgame-acquisition.html": "d37b621d74f5a3116a1cd0843c837b8287d65c597acdb6c7ff709697fc558ae3",
     "endgame-stacking-audit.html": "e02af3161079efe654a07d00457ed1ed080fa47e8dbb6c9346147fcc689b1774",
     "enhancement-planner.html": "f7a6d55f3c7dd707e76c7c5750261902f528d6b88e16d4c62bccf74ab15f2093",
     "fatesinger-planner.html": "397463aa56ef96534b751aa0b4054b606fbaedb2e202279c24cd3646e467a7fd",
-    "field-guide-manifest.json": "2aa1dce8091fd59e02504e1bf3e6062fbc99c6270de52084d49fd45790910b86",
-    "field-guide.pdf": "de8a42c6a6ab24784bef5888c18f80799584bf083c227e642f1b0e2566316d23",
-    "heroic-crafting-print.html": "883cf830d4b7ad74baddf57a1da5f9a3a1fbf7d56ccc933dfe8765f7b1e34826",
+    "field-guide-manifest.json": "e6dc572dd8dfd5375067f783ec9755570f50db2bb8c5ecb7cf40d11aada8c0e3",
+    "field-guide.pdf": "0388479e92858d471bed55e5ee463daca3dadb3000d128aad2dc14364f4e6055",
+    "heroic-crafting-print.html": "0e019aa2a681855c2c9d0379437e8176fea09156466e29797b94ce1df3704228",
     "img/11-29-26.4-fatesinger-tree.png": "752f1a24a5a0ab1aeedcf145e5c57a9a8f643cfcb74d7f04916b89982ff65971",
     "img/11-29-26.4-shadowdancer-tree.png": "865c87e36c43ac9d7f69a7c649e34a3c9ae6aa1b8e34626d3b1f7b1bbd0eda5b",
     "img/11-29-26.4-shiradi-tree.png": "169ab57c6d62bb80d4cd10f571a7407230cada4adeb36f434e18265f88ea2873",
@@ -17,7 +17,7 @@
     "img/12-07-26.1-harper-tree.png": "971f42e8e6300de0c4c5e890adb9aa9f510a0be2cd0e1f79795f125aeb7a0b71",
     "img/12-07-26.1-hw-tree.png": "0281759149ac93f90f68590dd9dcbd9d2bab990b53563ec694bdda5f2731050f",
     "img/cover.jpg": "b6f2728165dbba0af0bfe1bbbf66ebd4db4df5fd75aef4e42fb8a91ebad91185",
-    "index.html": "1ac5c9ed9f22df6affbf53201e99feed85cc8f697512d1c4e1a91bc87eb6bd2a",
+    "index.html": "ae966e9d6edbdb4912c24c4398c6189b32d71886410704008e66db74c9101187",
     "leveling-gear-print.html": "2a69af5c8d05d2782c9201bd09a069a37de13a06fbe76b4124a7dc7ef384c67d"
   }
 }

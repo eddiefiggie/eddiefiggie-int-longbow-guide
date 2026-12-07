@@ -7,6 +7,8 @@ ROOT=Path(__file__).resolve().parents[1]
 @lru_cache(maxsize=2)
 def _decode(raw):return json.loads(raw)
 def predecessor(raw,path):
+ from holy_strike_preservation import predecessor as before_holy_strike
+ raw=before_holy_strike(raw,path)
  files=_decode((ROOT/'tools/fixtures/metalline/preservation.json').read_bytes())['files']
  if path not in files:return raw
  d=files[path]

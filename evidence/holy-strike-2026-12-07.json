@@ -1,0 +1,34 @@
+{
+  "observation_utc": "2026-12-07T23:28:00Z",
+  "observer": "Coordinating root, direct internal cloud Chrome; receipt relayed to implementation agent",
+  "current_page": "https://ddowiki.com/page/Holy_Strike",
+  "displayed_revision": 678926,
+  "displayed_last_modified": "10:51, 17 March 2026 (Update 78.1)",
+  "historical_view_access": "Not accessed: opening the displayed permanent link separately required login. Current page was directly observed.",
+  "displayed_permalink": "https://ddowiki.com/index.php?title=Holy_Strike&oldid=678926",
+  "exact_text": {
+    "Usage": "Passive",
+    "Prerequisite": "Level 22",
+    "Description": "Your weapons gain Ghost Touch. Your vorpal strikes deal 10d6 untyped damage vs. Evil enemies.",
+    "Feat synergy": "This feat increases the effects of Shiradi Champion: Vision.",
+    "Category": "Epic Destiny feats"
+  },
+  "interaction_evidence": {
+    "Shiradi_Champion": {
+      "revision": 720961,
+      "receipt": "tools/fixtures/tree-source-review/reference.json",
+      "node": "s-core2",
+      "text": "Vision: Your attacks have Ghost Touch and you bypass 5% Dodge and Fortification. If you have the Holy Strike feat, double the Dodge and Fortification bypass."
+    },
+    "Fortification": {
+      "revision": 723727,
+      "receipt": "evidence/endgame-stacking/source-excerpts.json",
+      "corroboration": "5% or 10% with Holy Strike"
+    }
+  },
+  "decision": "Holy Strike level22 for ordinary and Scourge; Vision at23 gives 10% each bypass. Pierce Adamantine remains fallback without material bypass. No AP, gear, class, skill or destiny changes.",
+  "limits": [
+    "Relayed direct source observation, not implementation-agent browsing or in-game activation verification.",
+    "Preserve historical missing-eligibility decision in the prior release receipt."
+  ]
+}

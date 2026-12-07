@@ -31,6 +31,7 @@ class PdfNavigation(unittest.TestCase):
    if row['id']=='h-va2':row['selected']-=1;row['cost']-=1
   old['trees']['AA'].append({'id':'a-metalline','name':'Metalline Arrows','tier':'Core','selected':1,'max_ranks':1,'cost':1})
   for row in old['epic_feats']:
+   if row[0]=='22':row[1]='Holy Strike'
    if row[0]=='34':row[1]='Titan’s Blood with Cold Iron coverage; otherwise Pierce Cold Iron'
   for k,v in facts.items():
    if k not in ('build','sources'):self.assertEqual(v,old[k],k)

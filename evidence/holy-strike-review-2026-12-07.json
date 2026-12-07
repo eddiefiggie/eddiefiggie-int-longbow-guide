@@ -1,0 +1,158 @@
+{
+  "build": "12-07-26.2",
+  "base": "37d49c6b26d90c6250b40f036891a776e75dfa8e",
+  "browser": [
+    {
+      "width": 1440,
+      "jumps": [
+        {
+          "label": "Build",
+          "hash": "#the-build-in-one-page",
+          "top": 0.140625
+        },
+        {
+          "label": "Leveling",
+          "hash": "#levelling-roadmap",
+          "top": 0
+        },
+        {
+          "label": "Gear",
+          "hash": "#gear",
+          "top": 0.453125
+        },
+        {
+          "label": "How to Play",
+          "hash": "#playing-it",
+          "top": 0.3125
+        }
+      ],
+      "details": [
+        {
+          "id": "heroic-lives",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "third-tree-fatesinger-or-legendary-dreadnought-build-decision",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "rules-the-build-depends-on",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "critical-profile",
+          "closed": [],
+          "visible": true
+        }
+      ],
+      "contrast": {
+        "light": {
+          "fg": "rgb(243, 232, 208)",
+          "bg": "rgb(32, 52, 60)",
+          "ratio": 10.671126199591335
+        },
+        "dark": {
+          "fg": "rgb(240, 227, 200)",
+          "bg": "rgb(14, 26, 31)",
+          "ratio": 13.932296516385792
+        }
+      },
+      "gear": {
+        "tabindex": 0,
+        "role": "region",
+        "scrollLeft": 0,
+        "scrollWidth": 978,
+        "clientWidth": 978,
+        "slotPosition": "sticky"
+      },
+      "keyboard": "Leveling",
+      "pdf": {
+        "status": 200,
+        "exact": true
+      },
+      "overflow": false,
+      "printOpen": 0
+    },
+    {
+      "width": 390,
+      "jumps": [
+        {
+          "label": "Build",
+          "hash": "#the-build-in-one-page",
+          "top": 0.296875
+        },
+        {
+          "label": "Leveling",
+          "hash": "#levelling-roadmap",
+          "top": 0.03125
+        },
+        {
+          "label": "Gear",
+          "hash": "#gear",
+          "top": 0.078125
+        },
+        {
+          "label": "How to Play",
+          "hash": "#playing-it",
+          "top": 0.046875
+        }
+      ],
+      "details": [
+        {
+          "id": "heroic-lives",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "third-tree-fatesinger-or-legendary-dreadnought-build-decision",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "rules-the-build-depends-on",
+          "closed": [],
+          "visible": true
+        },
+        {
+          "id": "critical-profile",
+          "closed": [],
+          "visible": true
+        }
+      ],
+      "contrast": {
+        "light": {
+          "fg": "rgb(243, 232, 208)",
+          "bg": "rgb(32, 52, 60)",
+          "ratio": 10.671126199591335
+        },
+        "dark": {
+          "fg": "rgb(240, 227, 200)",
+          "bg": "rgb(14, 26, 31)",
+          "ratio": 13.932296516385792
+        }
+      },
+      "gear": {
+        "tabindex": 0,
+        "role": "region",
+        "scrollLeft": 38,
+        "scrollWidth": 900,
+        "clientWidth": 356,
+        "slotPosition": "sticky"
+      },
+      "keyboard": "Leveling",
+      "pdf": {
+        "status": 200,
+        "exact": true
+      },
+      "overflow": false,
+      "printOpen": 0
+    }
+  ],
+  "pdf_sha256": "0388479e92858d471bed55e5ee463daca3dadb3000d128aad2dc14364f4e6055",
+  "visual_review": "All four rendered pages inspected. Page2 Holy Strike and material fallback readable, no overflow. Cover unchanged; four-page layout, bookmarks, internal navigation and return links preserved.",
+  "source_limit": "Uses root direct current Wiki receipt relayed Dec7 23:28 UTC. Historical permalink separately required login. No in-game activation claim.",
+  "tests": "Focused Holy Strike, Metalline, navigation and destiny tests passed; PDF/source/date gates passed. Full local and hosted suites recorded in PR after completion."
+}
