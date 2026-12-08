@@ -31,8 +31,8 @@ class MetallineBaseline(unittest.TestCase):
   self.assertFalse(d['universal_tome_option']['racial_points_eligible'])
  def test_feat_gate_and_unchanged_gear_skills_destinies(self):
   s=(ROOT/'index.html').read_text()
-  self.assertIn('Level 22: keep Pierce Adamantine for now.',s)
-  self.assertIn('an exact retained Wiki eligibility row for Holy Strike is missing',s)
+  self.assertIn('Level 22: Holy Strike.',s)
+  self.assertNotIn('an exact retained Wiki eligibility row for Holy Strike is missing',s)
   self.assertIn('Morphic and Metalline are mutually exclusive',s)
   for p in ('tools/fixtures/wisdom-loadout/selection.json','tools/fixtures/skill-sync/selection.json','tools/fixtures/tree-source-review/destiny-purchases.json'):
    self.assertEqual((ROOT/p).read_bytes(),subprocess.check_output(['git','show','f0ccb52d9b5751b6cacca8f6385d402177787025:'+p]))

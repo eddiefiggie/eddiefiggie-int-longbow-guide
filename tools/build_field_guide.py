@@ -109,6 +109,7 @@ y=grid(['Level','AUTO — granted, no feat slot spent'],[
 y=par('Listed grants are the ranged/trapping milestones, not every class feature. Ranger grants do not consume the selected feat slots above.',x,y,cw,10.2)-12
 assert y>36,('p2 left',y);print('p2 left',y)
 x=369;y=grid(['Level','TRAIN — epic / destiny / legendary'],[[escape(v[0]),escape(v[1])] for v in FACTS['epic_feats']],x,top,[40,283],10.4)
+y=par('<b>Level 22:</b> Holy Strike; use Pierce Adamantine instead without active Metalline or explicit bow bypass. Vision at 23 doubles to 10% dodge and fortification bypass each.',x,y,cw,10.2)-10
 y=par('<b>Level 36:</b> Legendary Trick Shot is retained with Scion of Arborea at 30; Wiki slot conflict unresolved. Confirm the training slot accepts it. No substitute is selected.',x,y,cw,10.2)-12
 y=section('Skills: trained ranks at level 20',[
  '<b>23:</b> Search, Spot, Disable Device, Use Magic Device (UMD), Open Lock and Tumble.',
