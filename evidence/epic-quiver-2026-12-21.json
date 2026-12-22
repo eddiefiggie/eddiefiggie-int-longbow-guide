@@ -1,0 +1,21 @@
+{
+  "item": "Epic Quiver of Alacrity",
+  "minimum_level": 20,
+  "item_type": "Quiver / Quiver",
+  "observed_utc": "2026-12-22T00:36Z",
+  "canonical_page": "https://ddowiki.com/page/Item:Epic_Quiver_of_Alacrity",
+  "visible_permanent_link": "https://ddowiki.com/index.php?title=Item:Epic_Quiver_of_Alacrity&oldid=717902",
+  "observed_fields": [
+    {
+      "position_zero_based": 0,
+      "field": "Concentration -50",
+      "tooltip": "Concentration -50: Passive: -50 penalty to the Concentration skill."
+    },
+    {
+      "position_zero_based": 3,
+      "field": "Insightful Sneak Attack Bonus +4",
+      "tooltip": "Insightful Sneak Attack Bonus +4 : Provides a +4 Insightful modifier to your attack bonus and a +6 Insightful bonus to damage for any attack that would qualify as a Sneak Attack, even if the wielder is not a Rogue."
+    }
+  ],
+  "scope": "Document the native ML20 item fields only. No new stacking or net DPS claim, no unconditional Accuracy or Deadly, no heroic quiver change, and no change to selected equipment."
+}

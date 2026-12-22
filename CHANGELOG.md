@@ -2,6 +2,12 @@
 
 Build numbers are MM-DD-YY.x, x being the build iteration for that date. Draft and published status are stated separately. Earlier entries used v-numbers; v44 was 10-29-26.7.
 
+## Build 12-21-26.1 (maintenance)
+
+- Match the 80 AP summary to the approved Scourge DPS allocation and preserve the keep-INT and former no-Metalline variants.
+- Put the first Epic Completionist +1 Destiny Point at life 39; keep the 12-Divine +36 PRR milestone at life 45.
+- Document the Level 20 Epic Quiver of Alacrity's conditional Insightful sneak attack bonuses and −50 Concentration penalty without modifying the outfit or unconditional totals.
+
 ## Build 11-29-26.8 (ruby mechanics clarification)
 
 - Notes the distinction between ML36 10d6 weapon-hit rubies and +166 Equipment elemental Spell Power rubies. Volley’s Aria already reports +169 Equipment Cold/Electric.

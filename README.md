@@ -1,4 +1,6 @@
-Current candidate **12-07-26.2** selects Holy Strike at level 22 after the direct Wiki eligibility receipt, with Vision doubling to 10% dodge and fortification bypass at 23. Keep Pierce Adamantine as the material-DR fallback. AP plans, gear, skills and destinies are unchanged. See [source receipt](evidence/holy-strike-2026-12-07.json).
+Build **12-21-26.1** synchronizes the approved 80 AP summary, corrects the first Epic Completionist milestone to life 39, and documents the Level 20 Epic Quiver of Alacrity’s conditional effects. Gear, feats, enhancement purchases and destiny plans are unchanged.
+
+Previous build **12-07-26.2** selects Holy Strike at level 22 after the direct Wiki eligibility receipt, with Vision doubling to 10% dodge and fortification bypass at 23. Keep Pierce Adamantine as the material-DR fallback. AP plans, gear, skills and destinies are unchanged. See [source receipt](evidence/holy-strike-2026-12-07.json).
 
 Candidate **11-29-26.14** makes the Field Guide a literal Aasimar Scourge reference: four readable pages, exact selected ranks and costs, and unchanged gear. Conditional INT/feat/source cases remain explicit. See [PDF revision and QA](docs/knowledge-base/FIELD-GUIDE-11-29-26.14.md). Based on exact published .13 main `fe63cc71aa64d809e6267cc238c0dce208577c11`; not a deployment receipt.
 

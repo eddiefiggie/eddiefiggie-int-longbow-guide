@@ -1,0 +1,52 @@
+{
+  "files": {
+    "index.html": {
+      "before_sha256": "58787b000e343ae25c31ca51cba97adff9d5fb8e44475d8f63f5747987939946",
+      "after_sha256": "70f467a51a4e9caa3c17529b28335d7842d7f620a601fa30e3782ff3c52fa354",
+      "hunks": [
+        {
+          "before": "<span class=\"build-stamp\">Last updated 7 December 2026</span><span class=\"build-date\">build 12-07-26.2</span>",
+          "after": "<span class=\"build-stamp\">Last updated 21 December 2026</span><span class=\"build-date\">build 12-21-26.1</span>"
+        },
+        {
+          "before": "Arcane Archer supplies the elemental imbue and Morphic Arrows for bludgeoning and slashing DR. Follow the <a href=\"#action-points-by-level\">AP purchase order</a> to meet the gates below.",
+          "after": "Arcane Archer supplies the elemental imbue and the Morphic and Metalline bypass options. This table shows the selected ordinary and Scourge DPS path. Follow the <a href=\"#action-points-by-level\">AP purchase order</a>, or see the <a href=\"#metalline-baseline\">conditional keep-INT Scourge split (41/12/16/11)</a>."
+        },
+        {
+          "before": "<strong>Harper Agent</strong></td><td><strong>15</strong>",
+          "after": "<strong>Harper Agent</strong></td><td><strong>14</strong>"
+        },
+        {
+          "before": "<strong>Arcane Archer</strong></td><td><strong>12</strong></td><td>6 before tier-2 Elemental Damage; 8 before Morphic; 10 before tier-3 Elemental Damage (requires Ranger 3 and tier 2)",
+          "after": "<strong>Arcane Archer</strong></td><td><strong>13</strong></td><td>Tier-3 Elemental Damage requires Ranger 3, tier 2 and 10 AA spent. Buy Metalline last: requires Morphic, Ranger 6 and 10 AA spent."
+        },
+        {
+          "before": "Epic Quiver of Alacrity</a> — 20 → 20</td><td>Native effects; no selected crafting or augments.",
+          "after": "Epic Quiver of Alacrity</a> — 20 → 20</td><td><a href=\"https://ddowiki.com/index.php?title=Item:Epic_Quiver_of_Alacrity&amp;oldid=717902\">Wiki tooltip</a>: +4 Insightful to attack and +6 Insightful to damage on qualifying sneak attacks, including non-Rogues. Equipping it also applies −50 Concentration. These bonuses are not part of unconditional Accuracy or Deadly totals. No selected crafting or augments."
+        },
+        {
+          "before": "+21 PRR from Divine so far</td></tr>",
+          "after": "+21 PRR from Divine by life 40. After life 39 (second Drow), the 12th Epic past-life reward unlocks <strong>Epic Completionist: +1 Destiny Point</strong> (3 Primal, 3 Arcane, 6 Divine; <a href=\"https://www.ddo.com/update-notes/ddo-update-51-release-notes-page-1\">U51 rule</a>).</td></tr>"
+        },
+        {
+          "before": "<strong>Divine complete: +36 PRR</strong>; twelve epic lives, <strong>Epic Completionist: +1 destiny point</strong>",
+          "after": "<strong>Divine complete: +36 PRR</strong> at 12 Divine and 18 total Epic past-life rewards"
+        },
+        {
+          "before": "life 37 (Tier B complete). Blocks 12-14",
+          "after": "life 37 (Tier B complete), life 39 (first Epic Completionist point only). Blocks 12-14"
+        }
+      ]
+    },
+    "heroic-crafting-print.html": {
+      "before_sha256": "0e019aa2a681855c2c9d0379437e8176fea09156466e29797b94ce1df3704228",
+      "after_sha256": "b21eb4d04316d77e40fdfafb26c0c976a5b4a778d99f273b02137b147a769e24",
+      "hunks": [
+        {
+          "before": "build 12-07-26.2 · Reference extract",
+          "after": "build 12-21-26.1 · Reference extract"
+        }
+      ]
+    }
+  }
+}
