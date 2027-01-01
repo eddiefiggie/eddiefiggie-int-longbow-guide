@@ -1,0 +1,28 @@
+{
+  "files": {
+    "index.html": {
+      "before_sha256": "70f467a51a4e9caa3c17529b28335d7842d7f620a601fa30e3782ff3c52fa354",
+      "after_sha256": "d86c950c0f0b22a9a96448a83a26306bb96179ac47350f7c0552ccce87c8f8d4",
+      "hunks": [
+        {
+          "before": "<span class=\"build-stamp\">Last updated 21 December 2026</span><span class=\"build-date\">build 12-21-26.1</span>",
+          "after": "<span class=\"build-stamp\">Last updated 1 January 2027</span><span class=\"build-date\">build 01-01-27.1</span>"
+        },
+        {
+          "before": "<!-- wisdom-loadout-recipe:end -->\n",
+          "after": "<!-- wisdom-loadout-recipe:end -->\n<section id=\"endgame-armor-alternatives\" aria-labelledby=\"endgame-armor-alternatives-title\">\n<h4 id=\"endgame-armor-alternatives-title\">Endgame armor choices: Downcast or Gravekeeper’s Vest</h4>\n<p><strong>Keep the selected Downcast Vest for the offensive build; use Gravekeeper’s Vest as a valid defensive/trapper alternative.</strong> Both are ML34 light armor. This comparison changes no selected gear, totals, farming rows, or augment placements.</p>\n<div class=\"tw\" tabindex=\"0\" role=\"region\" aria-label=\"Endgame armor tradeoffs\"><table><caption>Armor tradeoffs before augments</caption><thead><tr><th scope=\"col\">Armor</th><th scope=\"col\">Native benefits and crafting</th><th scope=\"col\">Why choose it</th></tr></thead><tbody>\n<tr><th scope=\"row\"><a href=\"https://ddowiki.com/page/Item:Legendary_Downcast_Vest\">Legendary Downcast Vest</a></th><td>+15 Competence resistance to Acid, Cold, Fire and Electricity. Four Viktranium slots: Melancholic and Dolorous (Armor), Miserable and Woeful (Accessory).</td><td>Selected offensive recipe: +160% Enhancement Fortification, +2 Profane Sneak Attack Dice, +5 Legendary Armor-Piercing and +3 Quality Seeker. The extra Woeful slot allows the Seeker craft.</td></tr>\n<tr><th scope=\"row\"><a href=\"https://ddowiki.com/page/Item:Legendary_Gravekeeper%27s_Vest\">Legendary Gravekeeper’s Vest</a></th><td>+15 Natural Armor to AC and Good Luck +5 to saves and skills. Three Viktranium slots: Melancholic and Dolorous (Armor), Miserable (Accessory).</td><td>Strong for trapping, saves and defensive flexibility. Keep the same Fortification and Sneak Attack Dice choices and choose the same Miserable Armor-Piercing craft, or a different Miserable benefit such as Rebellion instead. No Woeful slot for Quality Seeker.</td></tr>\n</tbody></table></div>\n<p>Both have Green, Colorless and Sun sockets; do not copy a finished augment plan without checking other gear. Compared with the selected +3 Good Luck augment, native Good Luck +5 can contribute two more Luck to saves and skills if no higher same-type bonus applies. Natural Armor and Competence resistance may overlap other sources. The armor’s maximum Dexterity bonus and the finished character’s Dodge cap must be checked separately. No combined DPS, effective defense, skill or cap totals are claimed for the alternative. The exact current selected Downcast recipe remains unchanged. <a href=\"docs/knowledge-base/ARMOR-ALTERNATIVE-2027-01-01.md\">Source and comparison notes</a>.</p>\n</section>\n\n"
+        }
+      ]
+    },
+    "heroic-crafting-print.html": {
+      "before_sha256": "b21eb4d04316d77e40fdfafb26c0c976a5b4a778d99f273b02137b147a769e24",
+      "after_sha256": "2a9b5fe987c2f90ee292163597db6e13e7ad2b6c33a2ab2f622466e8de9d827f",
+      "hunks": [
+        {
+          "before": "build 12-21-26.1 · Reference extract",
+          "after": "build 01-01-27.1 · Reference extract"
+        }
+      ]
+    }
+  }
+}

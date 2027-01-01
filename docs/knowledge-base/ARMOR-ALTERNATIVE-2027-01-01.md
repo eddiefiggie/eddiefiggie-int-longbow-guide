@@ -1,0 +1,15 @@
+# Endgame armor alternatives — January 1, 2027
+
+The selected level-36 INTiana recipe remains Legendary Downcast Vest. Legendary Gravekeeper’s Vest is an alternative, not a second equipped armor or a changed solver recommendation.
+
+## Source boundaries
+
+- [Legendary Downcast Vest](https://ddowiki.com/page/Item:Legendary_Downcast_Vest), retained item revision 685325 and [Nov 29 source audit](../../evidence/wiki-audit-2026-11-29.json): ML34, light armor, base MDB20, Melancholic/Dolorous Armor and Miserable/Woeful Accessory sockets. The Optimizer’s retained [Wiki elemental resistance record](https://github.com/eddiefiggie/ddo-loadout-optimizer/blob/fecbc86f6cbcf6aa7b16bb847c1b3a75f2835530/data/seed/compendium/elemental_resistance.json) records +15 Competence Acid, Cold, Fire and Electrical resistance, no Sonic.
+- [Legendary Gravekeeper’s Vest](https://ddowiki.com/page/Item:Legendary_Gravekeeper%27s_Vest), retained direct [Wiki defensive record](https://github.com/eddiefiggie/ddo-loadout-optimizer/blob/fecbc86f6cbcf6aa7b16bb847c1b3a75f2835530/data/seed/compendium/defensive_effects.csv) revision 685357: ML34 light armor, Good Luck +5. An in-game item tooltip read Jan 1 corroborates +15 Natural Armor to AC, Good Luck +5 to saves and skills, +15 Enhancement Armor Class, and the Melancholic Armor, Dolorous Armor, Miserable Accessory, Green, Colorless and Sun sockets. This corroborating observation is not a new direct Wiki capture, and no character or inventory details are retained. Current Wiki pages were not freshly accessible through search; no new mechanic is inferred from another catalog. Gravekeeper's exact base MDB is not asserted here.
+- [Viktranium Experiment crafting](https://ddowiki.com/page/Viktranium_Experiment_crafting) and the [existing selected recipe/source audit](../../evidence/wiki-audit-2026-11-29.json) establish the four selected recipes and socket families. The shared Miserable accessory socket can take the same Armor-Piercing choice. The extra Woeful accessory socket is exclusive to Downcast in this pair; Quality Seeker +3 is the selected extra craft.
+
+## Decision and limits
+
+Gravekeeper's native Luck gives the trapper a reason to keep it. The selected gear recipe credits +3 Luck, so +5 could be two more Luck to applicable saves and skills instead of stacking, subject to other sources. Natural Armor +15 may be redundant if another item supplies an equal or larger bonus. The extra Woeful craft on Downcast is its distinct offensive advantage; do not claim that the +5 Legendary Armor-Piercing is exclusive to Downcast, because both have the Miserable socket. Rebellion and Armor-Piercing are different choices for the same Miserable socket, not simultaneous benefits. Both retain the ability to craft the same Melancholic Plating and Dolorous Silencer.
+
+No whole-kit DPS, effective AC, survivability, trap skill or Dodge-cap calculation is claimed for this alternate. Test actual equipped character effects before replacing armor or crafting. The selected gear rows, equipment priorities, augment recipe, farming list, feat/skill/enhancement/destiny selection and model totals remain unchanged.

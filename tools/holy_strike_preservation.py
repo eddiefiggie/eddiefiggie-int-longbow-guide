@@ -7,6 +7,17 @@ ROOT=Path(__file__).resolve().parents[1]
 @lru_cache(maxsize=2)
 def _decode(raw):return json.loads(raw)
 def predecessor(raw,path):
+ # Restore the exact approved armor-note delta only in predecessor views.
+ armor=_decode((ROOT/'tools/fixtures/armor-alternative-01-01-27.1/preservation.json').read_bytes())['files']
+ if path in armor and b'build 01-01-27.1' in raw:
+  checked=armor[path]
+  assert sha256(raw).hexdigest()==checked['after_sha256'], ('armor note current bytes',path)
+  text=raw.decode()
+  for h in reversed(checked['hunks']):
+   assert text.count(h['after'])==1, ('armor note context',path)
+   text=text.replace(h['after'],h['before'],1)
+  raw=text.encode()
+  assert sha256(raw).hexdigest()==checked['before_sha256'], ('armor note predecessor bytes',path)
  # Peel off this exact later maintenance delta before older snapshots.
  maintenance=_decode((ROOT/'tools/fixtures/guide-maintenance-12-21-26.1/preservation.json').read_bytes())['files']
  if path in maintenance and b'build 12-21-26.1' in raw:
