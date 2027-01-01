@@ -1,3 +1,5 @@
+Build **01-01-27.1** adds an endgame note comparing Downcast Vest and Gravekeeper’s Vest for offensive and defensive/trapper uses. The selected recipe, gear totals, feats and purchase plans are unchanged. See [armor comparison and sources](docs/knowledge-base/ARMOR-ALTERNATIVE-2027-01-01.md).
+
 Build **12-21-26.1** synchronizes the approved 80 AP summary, corrects the first Epic Completionist milestone to life 39, and documents the Level 20 Epic Quiver of Alacrity’s conditional effects. Gear, feats, enhancement purchases and destiny plans are unchanged.
 
 Previous build **12-07-26.2** selects Holy Strike at level 22 after the direct Wiki eligibility receipt, with Vision doubling to 10% dodge and fortification bypass at 23. Keep Pierce Adamantine as the material-DR fallback. AP plans, gear, skills and destinies are unchanged. See [source receipt](evidence/holy-strike-2026-12-07.json).

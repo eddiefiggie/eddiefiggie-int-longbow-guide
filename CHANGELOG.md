@@ -2,6 +2,10 @@
 
 Build numbers are MM-DD-YY.x, x being the build iteration for that date. Draft and published status are stated separately. Earlier entries used v-numbers; v44 was 10-29-26.7.
 
+## Build 01-01-27.1 (endgame armor note)
+
+- Document the Gravekeeper’s Vest alternative, the shared Miserable slot, Downcast’s extra Woeful slot and conditional Luck/defense tradeoffs without changing the selected gear recipe or calculated totals.
+
 ## Build 12-21-26.1 (maintenance)
 
 - Match the 80 AP summary to the approved Scourge DPS allocation and preserve the keep-INT and former no-Metalline variants.
